@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mechanics — SoloCraft</title>
+<meta name="description" content="The small changes SoloCraft makes to the game: picking up boats and minecarts, the smart hoe, throwables, filter hoppers, item history, backpacks and poses.">
+<meta name="theme-color" content="#f5f3ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoloCraft">
+<meta property="og:title" content="Mechanics — SoloCraft">
+<meta property="og:description" content="The small changes SoloCraft makes to the game: picking up boats and minecarts, the smart hoe, throwables, filter hoppers, item history, backpacks and poses.">
+<meta property="og:image" content="https://solocraftmc.uk/assets/brand/card.jpg">
+<link rel="canonical" href="https://solocraftmc.uk/en/wiki/mechanics/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/img/icon.png">
+<link rel="alternate" hreflang="ru" href="https://solocraftmc.uk/wiki/mechanics/">
+<link rel="alternate" hreflang="uk" href="https://solocraftmc.uk/uk/wiki/mechanics/">
+<link rel="alternate" hreflang="be" href="https://solocraftmc.uk/be/wiki/mechanics/">
+<link rel="alternate" hreflang="en" href="https://solocraftmc.uk/en/wiki/mechanics/">
+<link rel="alternate" hreflang="pl" href="https://solocraftmc.uk/pl/wiki/mechanics/">
+<link rel="alternate" hreflang="x-default" href="https://solocraftmc.uk/wiki/mechanics/">
+<script>(function(){var L=["uk", "be", "en", "pl"],K="solocraft-lang",s;try{s=window.localStorage}catch(e){return}document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[hreflang]");if(a){try{s.setItem(K,a.getAttribute("hreflang"))}catch(e){}}},true);var p=location.pathname;if(p==="/404"||L.indexOf(p.split("/")[1])>=0)return;var want=null;try{want=s.getItem(K)}catch(e){}if(!want){var list=navigator.languages||[navigator.language||""];for(var i=0;i<list.length&&!want;i++){var c=String(list[i]).toLowerCase().split("-")[0];if(c==="ru")want="ru";else if(L.indexOf(c)>=0)want=c}want=want||"ru";try{s.setItem(K,want)}catch(e){}}if(want==="ru")return;location.replace("/"+want+p+location.search+location.hash)})();</script>
+<link rel="preload" href="/assets/fonts/plex-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/win/windows.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="in">
+  <a class="brand" href="/en/"><img src="/assets/brand/mark.webp" alt="" width="42" height="38">SoloCraft</a>
+  <nav aria-label="Main menu"><a href="/en/start/">Getting started</a><a href="/en/wiki/season/">Season</a><a href="/en/wiki/" aria-current="page">Wiki</a><a href="/en/rules/">Rules</a><a href="/en/changelog/">Changelog</a></nav>
+  <span class="grow"></span>
+  <details class="lang"><summary aria-label="Language">English</summary><div><a href="/wiki/mechanics/" hreflang="ru" lang="ru">Русский</a><a href="/uk/wiki/mechanics/" hreflang="uk" lang="uk">Українська</a><a href="/be/wiki/mechanics/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/mechanics/" hreflang="en" lang="en" aria-current="true">English</a><a href="/pl/wiki/mechanics/" hreflang="pl" lang="pl">Polski</a></div></details>
+  <button class="address" type="button" data-copy="solocraft.dat.gg" data-done="copied"><span>solocraft.dat.gg</span><small>copy</small></button>
+  <details class="burger"><summary>Menu</summary><div><a href="/en/start/">Getting started</a><a href="/en/wiki/season/">Season</a><a href="/en/wiki/" aria-current="page">Wiki</a><a href="/en/rules/">Rules</a><a href="/en/changelog/">Changelog</a><div class="langs"><a href="/wiki/mechanics/" hreflang="ru" lang="ru">Русский</a><a href="/uk/wiki/mechanics/" hreflang="uk" lang="uk">Українська</a><a href="/be/wiki/mechanics/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/mechanics/" hreflang="en" lang="en" aria-current="true">English</a><a href="/pl/wiki/mechanics/" hreflang="pl" lang="pl">Polski</a></div></div></details>
+</div></header>
+<div class="shell"><aside class="side" aria-label="Wiki sections"><p class="group">Basics</p><a href="/en/wiki/"><img src="/assets/ico/wiki.png" alt="" width="24" height="24">Overview</a><a href="/en/wiki/season/"><img src="/assets/ico/season.png" alt="" width="24" height="24">Season and events</a><a href="/en/wiki/posad/"><img src="/assets/ico/posad.png" alt="" width="24" height="24">Camp, trading village and fair</a><a href="/en/wiki/world/"><img src="/assets/ico/world.png" alt="" width="24" height="24">World and climate</a><a href="/en/wiki/places/"><img src="/assets/ico/places.png" alt="" width="24" height="24">New places</a><a href="/en/wiki/claims/"><img src="/assets/ico/claims.png" alt="" width="24" height="24">Claims, graves and PvP</a><a href="/en/wiki/commands/"><img src="/assets/ico/commands.png" alt="" width="24" height="24">Commands and services</a><a href="/en/wiki/mining/"><img src="/assets/ico/mining.png" alt="" width="24" height="24">Mining</a><p class="group">Progression</p><a href="/en/wiki/quests/"><img src="/assets/ico/quests.png" alt="" width="24" height="24">Quests</a><a href="/en/wiki/skills/"><img src="/assets/ico/skills.png" alt="" width="24" height="24">Skills</a><a href="/en/wiki/goals/"><img src="/assets/ico/goals.png" alt="" width="24" height="24">Goals and trophies</a><p class="group">Dangers</p><a href="/en/wiki/mobs/"><img src="/assets/ico/mobs.png" alt="" width="24" height="24">Mobs</a><a href="/en/wiki/bosses/"><img src="/assets/ico/bosses.png" alt="" width="24" height="24">Bosses</a><a href="/en/wiki/dungeons/"><img src="/assets/ico/dungeons.png" alt="" width="24" height="24">Dungeons</a><a href="/en/wiki/beasts/"><img src="/assets/ico/beasts.png" alt="" width="24" height="24">Beasts and the book</a><a href="/en/wiki/winter/"><img src="/assets/ico/winter.png" alt="" width="24" height="24">The winter act</a><p class="group">Equipment</p><a href="/en/wiki/gear/"><img src="/assets/ico/gear.png" alt="" width="24" height="24">Rare equipment</a><a href="/en/wiki/crafts/"><img src="/assets/ico/crafts.png" alt="" width="24" height="24">Recipes</a><a href="/en/wiki/machines/"><img src="/assets/ico/machines.png" alt="" width="24" height="24">Machines and hammers</a><a href="/en/wiki/structures/"><img src="/assets/ico/structures.png" alt="" width="24" height="24">Structures</a><p class="group">Life in the world</p><a href="/en/wiki/fishing/"><img src="/assets/ico/fishing.png" alt="" width="24" height="24">Fishing</a><a href="/en/wiki/villages/"><img src="/assets/ico/villages.png" alt="" width="24" height="24">Villages</a><a href="/en/wiki/mechanics/" aria-current="page"><img src="/assets/ico/mechanics.png" alt="" width="24" height="24">Mechanics</a></aside><main id="main"><details class="side-fold"><summary>Wiki sections</summary><div class="side"><p class="group">Basics</p><a href="/en/wiki/"><img src="/assets/ico/wiki.png" alt="" width="24" height="24">Overview</a><a href="/en/wiki/season/"><img src="/assets/ico/season.png" alt="" width="24" height="24">Season and events</a><a href="/en/wiki/posad/"><img src="/assets/ico/posad.png" alt="" width="24" height="24">Camp, trading village and fair</a><a href="/en/wiki/world/"><img src="/assets/ico/world.png" alt="" width="24" height="24">World and climate</a><a href="/en/wiki/places/"><img src="/assets/ico/places.png" alt="" width="24" height="24">New places</a><a href="/en/wiki/claims/"><img src="/assets/ico/claims.png" alt="" width="24" height="24">Claims, graves and PvP</a><a href="/en/wiki/commands/"><img src="/assets/ico/commands.png" alt="" width="24" height="24">Commands and services</a><a href="/en/wiki/mining/"><img src="/assets/ico/mining.png" alt="" width="24" height="24">Mining</a><p class="group">Progression</p><a href="/en/wiki/quests/"><img src="/assets/ico/quests.png" alt="" width="24" height="24">Quests</a><a href="/en/wiki/skills/"><img src="/assets/ico/skills.png" alt="" width="24" height="24">Skills</a><a href="/en/wiki/goals/"><img src="/assets/ico/goals.png" alt="" width="24" height="24">Goals and trophies</a><p class="group">Dangers</p><a href="/en/wiki/mobs/"><img src="/assets/ico/mobs.png" alt="" width="24" height="24">Mobs</a><a href="/en/wiki/bosses/"><img src="/assets/ico/bosses.png" alt="" width="24" height="24">Bosses</a><a href="/en/wiki/dungeons/"><img src="/assets/ico/dungeons.png" alt="" width="24" height="24">Dungeons</a><a href="/en/wiki/beasts/"><img src="/assets/ico/beasts.png" alt="" width="24" height="24">Beasts and the book</a><a href="/en/wiki/winter/"><img src="/assets/ico/winter.png" alt="" width="24" height="24">The winter act</a><p class="group">Equipment</p><a href="/en/wiki/gear/"><img src="/assets/ico/gear.png" alt="" width="24" height="24">Rare equipment</a><a href="/en/wiki/crafts/"><img src="/assets/ico/crafts.png" alt="" width="24" height="24">Recipes</a><a href="/en/wiki/machines/"><img src="/assets/ico/machines.png" alt="" width="24" height="24">Machines and hammers</a><a href="/en/wiki/structures/"><img src="/assets/ico/structures.png" alt="" width="24" height="24">Structures</a><p class="group">Life in the world</p><a href="/en/wiki/fishing/"><img src="/assets/ico/fishing.png" alt="" width="24" height="24">Fishing</a><a href="/en/wiki/villages/"><img src="/assets/ico/villages.png" alt="" width="24" height="24">Villages</a><a href="/en/wiki/mechanics/" aria-current="page"><img src="/assets/ico/mechanics.png" alt="" width="24" height="24">Mechanics</a></div></details><article class="window w-trader"><header class="scene"><i class="fx trader-0"></i><i class="fx trader-1"></i><h1 class="plate">Mechanics</h1></header><div class="table"><div class="sheet doc"><p class="lead">Small changes that save you time without taking the survival out of survival.</p><nav class="toc" aria-label="Sections">
+  <a href="#torgovec">Wandering trader</a>
+  <a href="#shrony">Caches and notes</a>
+  <a href="#nakovalnya">Repairing an anvil</a>
+  <a href="#ogon">Watchfire</a>
+  <a href="#doroga">Hook, glider and sled</a>
+  <a href="#svyatilishche">The enchanter's lantern sanctuary</a>
+  <a href="#koroli">Tribal Kings</a>
+  <a href="#razgovor">Talking to the tribes</a>
+  <a href="#tropa">The path of kings</a>
+  <a href="#obereg">Burial charm</a>
+  <a href="#pyl">Thickening arcane dust</a>
+  <a href="#gubka">Lucky sponge</a>
+  <a href="#zima">Winter snow</a>
+  <a href="#predmety">Items and blocks</a>
+  <a href="#metat">Throwables</a>
+  <a href="#voronka">Filter hopper</a>
+  <a href="#istoriya">Item history</a>
+  <a href="#ryukzaki">Backpacks</a>
+  <a href="#pozy">Poses</a>
+  <a href="#zashchita">Protection from bots and cheats</a>
+  <a href="#stash">Unclaimed rewards</a>
+  <a href="#zagovor">Charm</a>
+  <a href="#melochi">Small things and recipes</a>
+</nav>
+
+<h2 id="torgovec">Wandering trader</h2>
+<p>There is a trader in the <a href="/en/wiki/posad/#zastava">camp</a>, and once every hour and a half another one comes to you. He appears nearby, says which side to look on, and waits for about twenty minutes. Click him and a window with three offers opens.</p>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Order</th><th>What it takes</th></tr></thead>
+    <tbody>
+      <tr><td>Deliver</td><td>Bring materials. Renamed and enchanted items do not count.</td></tr>
+      <tr><td>Cull</td><td>Kill the stated number of mobs of a certain kind.</td></tr>
+      <tr><td>Scout</td><td>Walk 400–900 blocks to a spot and get paid right there. Hints appear above the hotbar.</td></tr>
+    </tbody>
+  </table>
+</div>
+<ul>
+  <li>He pays in items, and every errand also brings 5 <a href="/en/wiki/season/#ochki">season points</a>.</li>
+  <li>Deliveries pay no better than villagers. Cheap goods like wheat or coal take dozens, rare ones just a few.</li>
+  <li>The more you finish, the bigger the orders and the better the pay.</li>
+  <li>Deliveries and hunts are settled with the trader himself; scouting pays on the spot. The offers stay put until he leaves.</li>
+</ul>
+
+<h2 id="shrony">Caches and notes</h2>
+<p>Now and then, at most once per in-game day, a dead monster drops a «Мятая записка» (crumpled note). Hold it and click. You learn coordinates someone left behind, 200–800 blocks from where you found it.</p>
+<ul>
+  <li>There are no teleports, you walk there on foot. The closer you get, the clearer the hints above the hotbar.</li>
+  <li>A chest digs itself out on the spot, with a couple of guards beside it, tougher than ordinary mobs.</li>
+  <li>A cache will not appear inside someone's build. The spot is picked on untouched ground.</li>
+  <li>A new note replaces the old target, so an earlier find spoils nothing.</li>
+</ul>
+
+<h2 id="nakovalnya">Repairing an anvil</h2>
+<p>Anvils wear out in the game and nothing will fix them. The «Кузнечный молот» (smith's hammer) puts that right. Click a damaged anvil with it <strong>in rhythm</strong>, about once a second.</p>
+<ul>
+  <li>Every hit on the beat eats an iron ingot. Too fast or too slow and the ingot is wasted.</li>
+  <li>Five hits on the beat bring the anvil back one stage, ten repair it completely.</li>
+  <li>If something hits you while you work, the run breaks, but the progress stays.</li>
+  <li>The hammer never breaks and takes no enchantments, and it hits weakly in a fight: it is a tool.</li>
+</ul>
+
+<h3 id="perekovka">Reforging your gear</h3>
+<p>The same hammer and the same beat also mend worn gear. Crouch and click a <strong>whole</strong> anvil with the thing you want to mend, keeping the hammer somewhere in your inventory.</p>
+<ul>
+  <li>The item pays with its own material, iron for iron, diamonds for diamond, netherite ingots for netherite. Leather, cobblestone, turtle scutes and phantom membranes work too.</li>
+  <li>Five hits on the beat restore it in full, one unit of material per hit. A missed beat wastes the material.</li>
+  <li>Every hit on the beat costs three levels of experience. A vanilla anvil says "too expensive" after the third or fourth repair, and here there is no such limit.</li>
+  <li>The work chips the anvil roughly one time in eight. The same hammer mends it.</li>
+</ul>
+<p><a href="/en/wiki/crafts/#obnova">The hammer recipe</a></p>
+
+<h2 id="ogon">Сторожевой огонь (watchfire)</h2>
+<p>Once placed, the lantern keeps monsters from spawning nearby. The first stage covers 12 blocks, a click with a diamond takes it to 20, with a netherite scrap to 32. Two watchfires cannot stand closer than 48 blocks apart, so a cheap wall of first-stage lanterns will not do. Break one and you get the same watchfire back at your own stage.</p>
+<div class="note">
+  <p>Spawners and summoned mobs are left alone. Farms keep working.</p>
+</div>
+
+<h3 id="osada">The siege</h3>
+<p>The fire gets noticed. At most once every two hours a party comes for it. First there is a warning with a direction, and about a minute and a half later the party forms up on that side and walks to the lantern.</p>
+<ul>
+  <li>If they hold out at the lantern, it drops one tier, and you have to buy that tier again. A first-tier fire is knocked over. Pick the lantern up and set it again.</li>
+  <li>Beat them off and you get a diamond, or netherite scrap for a third-tier fire, and 15 <a href="/en/wiki/season/#ochki">season points</a> either way.</li>
+  <li>Walls do not save it. The party breaks a way through. After the siege the blocks go back into place.</li>
+  <li>A siege comes only while you are online and not far from your fire. While you are away, nothing happens to it.</li>
+  <li>The party forms outside the circle and walks in. Nothing spawns inside it as before.</li>
+  <li>If they have not reached it in ten minutes, they withdraw. No loss, no pay. The same if water scatters them. Only the killed are paid for.</li>
+</ul>
+
+<h2 id="doroga">Hook, glider and sled</h2>
+<p>There are no teleports home or to other players here, but there are three things for the road. You craft them on a crafting table, the recipes are already in its book.</p>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Item</th><th>Made from</th><th>How to use it</th></tr></thead>
+    <tbody>
+      <tr><td>Grappling hook</td><td data-th="Made from">3 iron ingots and a lead</td><td data-th="How to use it">Throw it at the edge of a cliff, and a rope hangs 24 blocks down. Anyone can climb it. Another right click winds it back.</td></tr>
+      <tr><td>Glider</td><td data-th="Made from">5 leather, 2 sticks and string</td><td data-th="How to use it">Jump from a height and hold the right button. In a second the glider covers 12 blocks and drops by two, and over a signal fire it rises. It can be dyed.</td></tr>
+      <tr><td>Sled</td><td data-th="Made from">3 planks, 2 iron ingots and wool</td><td data-th="How to use it">Put it on snow and sit down. On a snowy slope it gets up to 65&nbsp;km/&#8288;h.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>300 blocks climbed on ropes give the title «Цепкие руки» (Firm Grip), 3000 blocks on the glider «Вольная птица» (Free Bird), 400 blocks on the sled without a stop «Быстрее ветра» (Faster than the Wind).</p>
+<figure class="shots"><div class="gallery"><a href="/assets/img/gallery/travel/01.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/travel/01.jpg" alt="The glider and the sled: screenshot 1" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/travel/02.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/travel/02.jpg" alt="The glider and the sled: screenshot 2" width="1280" height="720" loading="lazy"></a></div><figcaption>The glider and the sled</figcaption></figure>
+
+<h2 id="svyatilishche">Святилище чародейского фонаря (the enchanter's lantern sanctuary)</h2>
+<p>The «Чародейский фонарь» (enchanter's lantern) keeps wandering bosses and special creatures out of the chunk it stands in. Now you can spread that out wider. Click a placed lantern with a diamond block and the sanctuary grows to 32 blocks, with a netherite ingot to 48. Anything that crosses the border is turned back.</p>
+<p>The recipe costs more than it used to: four amethyst shards, two diamonds, two gold ingots and a lantern. Break the lantern and what you spent on upgrades drops beside it, so moving house costs you nothing.</p>
+
+<h2 id="koroli">Короли племён (Tribal Kings)</h2>
+<p>Craft a <a href="/en/wiki/crafts/#altar">«Жертвенник» (sacrificial altar)</a>, place it and click it with an offering in hand. The offering decides who comes, and how much of it decides how strong he will be.</p>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>King</th><th>Offering by tier</th><th>Two perks</th></tr></thead>
+    <tbody>
+      <tr><td><img class="i" src="/assets/img/mobs/zombie.png" alt="" width="24" height="24" loading="lazy">Король мертвецов (King of the Dead)</td><td data-th="Offering by tier"><img class="i" src="/assets/img/items/rotten_flesh.png" alt="" width="20" height="20" loading="lazy">Rotten flesh, 16, 32, 64</td><td data-th="Two perks">Zombies hit a quarter weaker, and another third</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/skeleton.png" alt="" width="24" height="24" loading="lazy">Костяной король (Bone King)</td><td data-th="Offering by tier"><img class="i" src="/assets/img/items/bone.png" alt="" width="20" height="20" loading="lazy">Bones, 16, 32, 64</td><td data-th="Two perks">Skeleton arrows are a third weaker, and another third</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/spider.png" alt="" width="24" height="24" loading="lazy">Паучья матерь (Spider Mother)</td><td data-th="Offering by tier"><img class="i" src="/assets/img/items/string.png" alt="" width="20" height="20" loading="lazy">String, 16, 32, 64</td><td data-th="Two perks">Spiders hit a third weaker, and another third</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/creeper.png" alt="" width="24" height="24" loading="lazy">Король подрывников (Sapper King)</td><td data-th="Offering by tier"><img class="i" src="/assets/img/items/gunpowder.png" alt="" width="20" height="20" loading="lazy">Gunpowder, 12, 24, 48</td><td data-th="Two perks">Creeper blasts are a third weaker, any blast by half</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/pillager.png" alt="" width="24" height="24" loading="lazy">Вожак мародёров (Pillager Chieftain)</td><td data-th="Offering by tier"><img class="i" src="/assets/img/items/emerald.png" alt="" width="20" height="20" loading="lazy">Emeralds, 8, 16, 32</td><td data-th="Two perks">Pillagers hit a quarter weaker, you can talk to them</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/piglin.png" alt="" width="24" height="24" loading="lazy">Король пиглинов (Piglin King)</td><td data-th="Offering by tier"><img class="i" src="/assets/img/items/gold_ingot.png" alt="" width="20" height="20" loading="lazy">Gold ingots, 12, 24, 48</td><td data-th="Two perks">Piglins tolerate you without gold, you can talk to them</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/drowned.png" alt="" width="24" height="24" loading="lazy">Король утопленников (Drowned King)</td><td data-th="Offering by tier"><img class="i" src="/assets/img/items/copper_ingot.png" alt="" width="20" height="20" loading="lazy">Copper ingots, 16, 32, 64</td><td data-th="Two perks">Drowned hit a quarter weaker, and another third, tridents too</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/blaze.png" alt="" width="24" height="24" loading="lazy">Владыка пламени (Lord of Flame)</td><td data-th="Offering by tier"><img class="i" src="/assets/img/items/blaze_powder.png" alt="" width="20" height="20" loading="lazy">Blaze powder, 12, 24, 48</td><td data-th="Two perks">Fire and lava are half as strong, blaze fireballs a third weaker</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/wither_skeleton.png" alt="" width="24" height="24" loading="lazy">Иссохший король (Withered King)</td><td data-th="Offering by tier"><img class="i" src="/assets/img/items/coal.png" alt="" width="20" height="20" loading="lazy">Coal, 16, 32, 64</td><td data-th="Two perks">Wither and wither skeleton blows are half as strong, and another third</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/enderman.png" alt="" width="24" height="24" loading="lazy">Владыка странников (Lord of Wanderers)</td><td data-th="Offering by tier"><img class="i" src="/assets/img/items/ender_pearl.png" alt="" width="20" height="20" loading="lazy">Ender pearls, 4, 8, 16</td><td data-th="Two perks">Endermen do not mind being looked at, fall damage is halved</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>There are ten tribes, each with its own king and its own two perks. Click the altar with an empty hand and it will list what it accepts and when you can summon again. Three waves of retinue come first, then the king himself. The retinue drops nothing but experience. It used to drop exactly what you pay for it, so the summon paid for itself. There is no hiding from him either: if he cannot reach you for long, he comes to you. Drop the fight or walk far away and the tribe leaves, and the offering is gone. The same player can summon again an hour and a half later.</p>
+<p>Kings drop no materials. Instead a king gives experience, 3 season points for each offering tier and a perk book. In 35 cases out of a hundred on the first tier, 55 on the second and 75 on the third. Only a book you do not have yet can drop, so for the tribe's second perk you have to call him again.</p>
+<p>On the third tier a storm horn drops in a quarter of cases, on the second three times less often. It calls the <a href="/en/wiki/season/#reyd">Storm Lord</a>. The third tier now and then also drops a <a href="#obereg">burial charm</a>. Whoever has both perks of a tribe can get the charm on any tier, otherwise there would be no reason to come back to it.</p>
+<div class="note">
+  <p>The Король подрывников (Sapper King) and his retinue explode, but they tear up no blocks: you summon the ritual to your own home, and knocking down your own house with your own resources is not difficulty. The king himself survives the blast and lights the fuse again.</p>
+</div>
+
+<div class="note">
+  <p>Perks do not work on the king himself, his retinue or other bosses, otherwise a perk once learned would cheapen every later call to the same tribe.</p>
+</div>
+
+<h2 id="razgovor">Talking to the tribes</h2>
+<p>With the «Слово мародёров» (Pillager Tongue) or «Речь пиглинов» (Piglin Speech) perk, click any of them with an empty hand and a conversation opens. If your controls cannot “interact” with a hostile mob, crouch and hit it with an empty hand. Favours cost. Piglins take gold, pillagers emeralds.</p>
+<ul>
+  <li>Ask for protection. Two or three will follow you and fight on your side for three minutes. It costs eight gold ingots or four emeralds.</li>
+  <li>Ask about the area. They name the nearest structure within 256 blocks and the direction to go. It costs three ingots or two emeralds, and they only charge when they have something to say.</li>
+</ul>
+
+<h2 id="tropa">The path of kings</h2>
+<p>Once all twenty perks are learned, the kings have nothing left to teach. That is when the path opens, ten kings in a row at one altar, without a break.</p>
+<ul>
+  <li>Click the altar with a <strong>nether star</strong>. Besides the star you need an offering from each of the ten tribes.</li>
+  <li>The kings come one after another, each at the third stage. The order is different every time.</li>
+  <li>Die, log out or walk far away and the path breaks, taking everything you spent with it.</li>
+  <li>Get through and you keep the crown: golden sparks above you, an entry in the chronicle, the title «Венец тропы» and 40 <a href="/en/wiki/season/#ochki">season points</a>. The path gives neither experience nor items, and its kings do not drop the charm.</li>
+  <li>Afterwards all ten tribes rest their usual hour and a half: the path is the call of every king at once.</li>
+</ul>
+
+<h2 id="obereg">Погребальный оберег (burial charm)</h2>
+<p>A rare drop from third-stage kings. When you die it burns up and keeps the one item that was in your hand. You get it back after you respawn. Everything else drops as usual.</p>
+
+<h2 id="pyl">Thickening arcane dust</h2>
+<p>The «арканная пыль» (arcane dust) for <a href="/en/wiki/crafts/#tomes">arcane tomes</a> comes from breaking gems down, and it can also be thickened. Surround a sample with coarser dust and you get twice as much of the sample. For the finest dust you need at least one real sample to start from.</p>
+
+<h2 id="gubka">Счастливая губка (lucky sponge)</h2>
+<p>A one-shot bet: place it, then break it. About a third of the time you get a find, a little more often plain materials, and about a third of the time trouble: lightning, uninvited guests or an explosion. The explosion breaks no blocks, but you will feel it.</p>
+
+<h2 id="zima">Winter snow</h2>
+<p>While winter lasts, snow builds up around you, up to three layers, and then melts away bit by bit. It only settles on blocks with a flat top. Stairs, fences, walls and torches stay clear. In snowy biomes, on farmland and under a roof nothing changes.</p>
+
+<h2 id="predmety">Items and blocks</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Mechanic</th><th>How it works</th></tr></thead>
+    <tbody>
+      <tr><td>Picking up boats and minecarts</td><td><kbd>Shift</kbd> + right-click on a boat or minecart puts it back in your inventory.</td></tr>
+      <tr><td>Smart hoe</td><td>Right-click a grown crop with a hoe to harvest it and replant in the same motion.</td></tr>
+      <tr><td>Gold trim</td><td>Armour with gold trim calms piglins down just like gold armour.</td></tr>
+      <tr><td>Blindness</td><td>Blinded mobs lose sight of you.</td></tr>
+      <tr><td>Pumpkin heads</td><td>Some mobs turn up with a jack o'lantern on their head.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="metat">Throwables</h2>
+<p>These items can be thrown with right-click. Throwing one uses it up.</p>
+<ul class="cols">
+  <li>Snowballs, which freeze the target</li>
+  <li>Slimeballs</li>
+  <li>Magma cream</li>
+  <li>Ink and glow ink sacs</li>
+  <li>Clay balls</li>
+</ul>
+
+<h2 id="voronka">Filter hopper</h2>
+<p>A hopper renamed on an anvil becomes a filter. The name decides which items it lets through. Use the English in-game item ids, the same ones as in the <span class="mono-inline">/give</span> command, without the <span class="mono-inline">minecraft:</span> prefix, in lower case.</p>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Hopper name</th><th>What it lets through</th></tr></thead>
+    <tbody>
+      <tr><td><span class="mono-inline">iron_ingot</span></td><td>Iron ingots only.</td></tr>
+      <tr><td><span class="mono-inline">s:oak</span></td><td>Items whose name starts with <span class="mono-inline">oak</span>.</td></tr>
+      <tr><td><span class="mono-inline">c:ore</span></td><td>Items with <span class="mono-inline">ore</span> somewhere in the name.</td></tr>
+      <tr><td><span class="mono-inline">x:dirt</span></td><td>Everything except dirt.</td></tr>
+      <tr><td><span class="mono-inline">n:seeds</span></td><td>Everything without <span class="mono-inline">seeds</span> in the name.</td></tr>
+      <tr><td><span class="mono-inline">iron_ingot|gold_ingot</span></td><td>Several conditions, separated by a vertical bar.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<figure class="shots"><div class="gallery"><a href="/assets/img/gallery/hoppers/01.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/hoppers/01.jpg" alt="Filter hoppers: screenshot 1" width="1280" height="720" loading="lazy"></a></div><figcaption>Filter hoppers, screenshots by kcbleeker</figcaption></figure>
+
+<h2 id="istoriya">Item history</h2>
+<p>Weapons, tools and armour keep their own history in the item description. There is nothing to switch on.</p>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>What gets recorded</th><th>On which items</th></tr></thead>
+    <tbody>
+      <tr><td>Who crafted, caught, found or traded for it, and when</td><td>Weapons, tools, armour, fishing rod, shield</td></tr>
+      <tr><td>Which mob it dropped from</td><td>Anything that drops from mobs</td></tr>
+      <tr><td>Mobs and players killed, damage dealt, critical hits</td><td>Swords, axes, bows, trident, mace, spear</td></tr>
+      <tr><td>Withers and ender dragons killed</td><td>Weapons</td></tr>
+      <tr><td>Blocks mined</td><td>Pickaxes, shovels, axes, hoes, shears</td></tr>
+      <tr><td>Crops harvested, logs stripped, sheep sheared</td><td>Hoes, axes, shears</td></tr>
+      <tr><td>Fish caught</td><td>Fishing rod</td></tr>
+      <tr><td>Damage taken</td><td>Armour</td></tr>
+      <tr><td>Arrows fired, tridents thrown, time in flight</td><td>Bows, crossbows, trident, elytra</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="ryukzaki">Backpacks</h2>
+<p>Three sizes, 9, 27 and 54 slots, crafting only. Recipes and commands are in the <a href="/en/wiki/crafts/#backpacks">“Recipes”</a> section.</p>
+
+<h2 id="pozy">Poses</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Command</th><th>Pose</th></tr></thead>
+    <tbody>
+      <tr><td><code>/sit</code></td><td>Sit down.</td></tr>
+      <tr><td><code>/lay</code></td><td>Lie down.</td></tr>
+      <tr><td><code>/crawl</code></td><td>Crawl.</td></tr>
+      <tr><td><code>/spin</code></td><td>Spin on the spot.</td></tr>
+      <tr><td><code>/bellyflop</code></td><td>Lie on your belly.</td></tr>
+      <tr><td><code>/layback</code></td><td>Lean back.</td></tr>
+    </tbody>
+  </table>
+</div>
+<figure class="shots"><div class="gallery"><a href="/assets/img/gallery/poses/01.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/poses/01.jpg" alt="Poses: screenshot 1" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/poses/02.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/poses/02.jpg" alt="Poses: screenshot 2" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/poses/03.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/poses/03.jpg" alt="Poses: screenshot 3" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/poses/04.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/poses/04.jpg" alt="Poses: screenshot 4" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/poses/05.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/poses/05.jpg" alt="Poses: screenshot 5" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/poses/06.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/poses/06.jpg" alt="Poses: screenshot 6" width="1280" height="720" loading="lazy"></a></div><figcaption>Poses, screenshots by gecolay</figcaption></figure>
+
+<h2 id="zashchita">Protection from bots and cheats</h2>
+<ul>
+  <li>After about 10 fish you get a check. Click the emerald. Automatic fishing does not get past it.</li>
+  <li>Other players' health is hidden from mods that show it.</li>
+  <li>Ore mining is watched for suspicious routes. A moderator sees the flag and calls you for a <a href="/en/rules/">check</a>.</li>
+</ul>
+
+<h2 id="stash">Unclaimed rewards</h2>
+<p>If a quest reward will not fit in your inventory, it is not lost. Type <code>/stash</code> and pick it up from there.</p>
+
+<h2 id="zagovor">Charm (Заговор)</h2>
+<p>A rare enchantment. The enchanting table does not give it, and books with it turn up only in the chests of structures. If you die with charmed items, the most valuable of them stays with you and comes back when you respawn, and the charm falls off it.</p>
+
+<h2 id="melochi">Small things and recipes</h2>
+<ul>
+  <li>A name tag reading «тихо» or «молчи» (quiet) silences a mob, and «громко» (loud) gives its voice back. The tag is used up.</li>
+  <li>With a clock in hand you see the time, with a compass the direction. A lodestone compass and a recovery compass also show the distance.</li>
+  <li>Mobs killed by a player now and then drop their head.</li>
+  <li>The ordinary wandering trader with llamas sells mini blocks for decoration. Click him a second time to see the new goods.</li>
+  <li>Concrete powder thrown into a cauldron of water hardens into concrete.</li>
+  <li>Leaves without a tree fall quickly, and endermen no longer carry blocks away.</li>
+</ul>
+<ul>
+  <li>Stairs come 8 at a time, trapdoors 12, wood 4.</li>
+  <li>Slabs and stairs craft back into blocks, and packed ice and nether wart blocks break down.</li>
+  <li>Glass, wool, terracotta, concrete powder and candles can be re-dyed with any dye. Glass and candles can go back to their plain colour, and sand and sandstone can be dyed red.</li>
+  <li>Coloured concrete powder smelts into stained glass, rotten flesh into leather.</li>
+  <li>Black dye is made from coal, string from wool, gravel from flint.</li>
+  <li>Recipes add horse armour, a dispenser from a dropper and a bow, powered rails from copper, and a shulker box from two shells and a chest.</li>
+  <li>Blackstone replaces cobblestone in pistons, dispensers, brewing stands and other mechanisms.</li>
+</ul>
+<p class="muted">Item, quest and skill names are left as they appear in game — in Russian. That way you can find them in the game itself.</p></div></div></article></main></div>
+
+<footer class="foot"><div class="in">
+  <nav aria-label="Footer links"><a href="/en/start/">Getting started</a><a href="/en/wiki/">Wiki</a><a href="/en/rules/">Rules</a><a href="/en/changelog/">Changelog</a><a href="http://solocraft.dat.gg:17170" rel=noopener>World map</a><a href="/en/privacy/">Privacy</a><a href="/en/authors/">Authors</a><a href="https://vk.ru/solocraft_mc" rel=noopener>VK</a><a href="https://discord.gg/ZYMVwPHPAq" rel=noopener>Discord</a></nav>
+  <p>SoloCraft, a Minecraft 26.3 server for Java Edition. Not affiliated with Mojang or Microsoft. Item textures belong to Mojang.</p>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

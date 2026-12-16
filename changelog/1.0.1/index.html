@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Деревни без английского и спама — SoloCraft</title>
+<meta name="description" content="Исправление SoloCraft 1.0.1. Отключены механики деревень с английским текстом, повторяющимися сообщениями в чате и стопками табличек.">
+<meta name="theme-color" content="#f5f3ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoloCraft">
+<meta property="og:title" content="Деревни без английского и спама — SoloCraft">
+<meta property="og:description" content="Исправление SoloCraft 1.0.1. Отключены механики деревень с английским текстом, повторяющимися сообщениями в чате и стопками табличек.">
+<meta property="og:image" content="https://solocraftmc.uk/assets/img/cards/update-1.0.1.png">
+<link rel="canonical" href="https://solocraftmc.uk/changelog/1.0.1/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/img/icon.png">
+<link rel="alternate" hreflang="ru" href="https://solocraftmc.uk/changelog/1.0.1/">
+<link rel="alternate" hreflang="uk" href="https://solocraftmc.uk/uk/changelog/1.0.1/">
+<link rel="alternate" hreflang="be" href="https://solocraftmc.uk/be/changelog/1.0.1/">
+<link rel="alternate" hreflang="en" href="https://solocraftmc.uk/en/changelog/1.0.1/">
+<link rel="alternate" hreflang="pl" href="https://solocraftmc.uk/pl/changelog/1.0.1/">
+<link rel="alternate" hreflang="x-default" href="https://solocraftmc.uk/changelog/1.0.1/">
+<script>(function(){var L=["uk", "be", "en", "pl"],K="solocraft-lang",s;try{s=window.localStorage}catch(e){return}document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[hreflang]");if(a){try{s.setItem(K,a.getAttribute("hreflang"))}catch(e){}}},true);var p=location.pathname;if(p==="/404"||L.indexOf(p.split("/")[1])>=0)return;var want=null;try{want=s.getItem(K)}catch(e){}if(!want){var list=navigator.languages||[navigator.language||""];for(var i=0;i<list.length&&!want;i++){var c=String(list[i]).toLowerCase().split("-")[0];if(c==="ru")want="ru";else if(L.indexOf(c)>=0)want=c}want=want||"ru";try{s.setItem(K,want)}catch(e){}}if(want==="ru")return;location.replace("/"+want+p+location.search+location.hash)})();</script>
+<link rel="preload" href="/assets/fonts/plex-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/win/windows.css">
+</head>
+<body>
+
+<a class="skip" href="#main">К содержанию</a>
+<header class="top"><div class="in">
+  <a class="brand" href="/"><img src="/assets/brand/mark.webp" alt="" width="42" height="38">SoloCraft</a>
+  <nav aria-label="Основное меню"><a href="/start/">Как начать</a><a href="/wiki/season/">Сезон</a><a href="/wiki/">Вики</a><a href="/rules/">Правила</a><a href="/changelog/" aria-current="page">Изменения</a></nav>
+  <span class="grow"></span>
+  <details class="lang"><summary aria-label="Язык">Русский</summary><div><a href="/changelog/1.0.1/" hreflang="ru" lang="ru" aria-current="true">Русский</a><a href="/uk/changelog/1.0.1/" hreflang="uk" lang="uk">Українська</a><a href="/be/changelog/1.0.1/" hreflang="be" lang="be">Беларуская</a><a href="/en/changelog/1.0.1/" hreflang="en" lang="en">English</a><a href="/pl/changelog/1.0.1/" hreflang="pl" lang="pl">Polski</a></div></details>
+  <button class="address" type="button" data-copy="solocraft.dat.gg" data-done="скопировано"><span>solocraft.dat.gg</span><small>скопировать</small></button>
+  <details class="burger"><summary>Меню</summary><div><a href="/start/">Как начать</a><a href="/wiki/season/">Сезон</a><a href="/wiki/">Вики</a><a href="/rules/">Правила</a><a href="/changelog/" aria-current="page">Изменения</a><div class="langs"><a href="/changelog/1.0.1/" hreflang="ru" lang="ru" aria-current="true">Русский</a><a href="/uk/changelog/1.0.1/" hreflang="uk" lang="uk">Українська</a><a href="/be/changelog/1.0.1/" hreflang="be" lang="be">Беларуская</a><a href="/en/changelog/1.0.1/" hreflang="en" lang="en">English</a><a href="/pl/changelog/1.0.1/" hreflang="pl" lang="pl">Polski</a></div></div></details>
+</div></header>
+<main id="main" class="shell solo"><article class="window w-orders"><header class="scene"><h1 class="plate long">Деревни без английского и спама</h1></header><div class="table"><div class="sheet doc"><p class="lead">Часть механик деревень писала в чат по-английски и ставила стопки табличек. Она отключена, следы в мире сервер убирает сам.</p><p class="muted">Это запись о прошлом сезоне. Как всё устроено сейчас, написано в <a href="/wiki/">вики</a>.</p><h2>Исправлено</h2>
+<ul>
+  <li>Сообщения «[Supply] … opens a shop» и «Community Chest is empty» больше не приходят в чат.</li>
+  <li>Таблички «VILLAGE» больше не ставятся. Старые исчезнут, когда игра загрузит эту местность.</li>
+  <li>С жителей сняты английские имена и синяя подсветка, с железных големов имя «Village Guardian».</li>
+</ul>
+
+<h2>Отключено</h2>
+<p>Жители снова торгуют, работают и спят как в обычном Minecraft. Больше нет:</p>
+<ul>
+  <li>совета деревни и старосты;</li>
+  <li>репутации в деревнях;</li>
+  <li>общих сундуков и снабжения, но сами сундуки и вещи в них остались;</li>
+  <li>скупки семян разнорабочими;</li>
+  <li>разговоров с жителями и команды <span class="mono-inline">/talk</span>;</li>
+  <li>созыва големов после второго удара по жителю.</li>
+</ul>
+<p>Тексты этой части плагина вшиты в его код, перевести их настройками нельзя.</p>
+
+<h2>Осталось</h2>
+<ul>
+  <li>Умные мобы, опасные варианты и боссы.</li>
+  <li>Перенос жителя в пустом ведре.</li>
+</ul>
+<p class="muted">Исправление 1.0.1, 14 сентября 2026. <a href="/changelog/">Все изменения</a></p></div></div></article></main>
+
+<footer class="foot"><div class="in">
+  <nav aria-label="Ссылки внизу страницы"><a href="/start/">Как начать</a><a href="/wiki/">Вики</a><a href="/rules/">Правила</a><a href="/changelog/">Изменения</a><a href="http://solocraft.dat.gg:17170" rel=noopener>Карта мира</a><a href="/privacy/">Конфиденциальность</a><a href="/authors/">Авторы</a><a href="https://vk.ru/solocraft_mc" rel=noopener>ВКонтакте</a><a href="https://discord.gg/ZYMVwPHPAq" rel=noopener>Discord</a></nav>
+  <p>SoloCraft, сервер Minecraft 26.3 на Java. Не связан с Mojang и Microsoft. Текстуры предметов принадлежат Mojang.</p>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

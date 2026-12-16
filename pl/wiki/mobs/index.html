@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moby — SoloCraft</title>
+<meta name="description" content="Jak zachowują się moby na SoloCraft: taktyka zombie i szkieletów, groźne warianty creeperów, pająków, phantomów i innych, obrona stad i golemów.">
+<meta name="theme-color" content="#f5f3ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoloCraft">
+<meta property="og:title" content="Moby — SoloCraft">
+<meta property="og:description" content="Jak zachowują się moby na SoloCraft: taktyka zombie i szkieletów, groźne warianty creeperów, pająków, phantomów i innych, obrona stad i golemów.">
+<meta property="og:image" content="https://solocraftmc.uk/assets/brand/card.jpg">
+<link rel="canonical" href="https://solocraftmc.uk/pl/wiki/mobs/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/img/icon.png">
+<link rel="alternate" hreflang="ru" href="https://solocraftmc.uk/wiki/mobs/">
+<link rel="alternate" hreflang="uk" href="https://solocraftmc.uk/uk/wiki/mobs/">
+<link rel="alternate" hreflang="be" href="https://solocraftmc.uk/be/wiki/mobs/">
+<link rel="alternate" hreflang="en" href="https://solocraftmc.uk/en/wiki/mobs/">
+<link rel="alternate" hreflang="pl" href="https://solocraftmc.uk/pl/wiki/mobs/">
+<link rel="alternate" hreflang="x-default" href="https://solocraftmc.uk/wiki/mobs/">
+<script>(function(){var L=["uk", "be", "en", "pl"],K="solocraft-lang",s;try{s=window.localStorage}catch(e){return}document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[hreflang]");if(a){try{s.setItem(K,a.getAttribute("hreflang"))}catch(e){}}},true);var p=location.pathname;if(p==="/404"||L.indexOf(p.split("/")[1])>=0)return;var want=null;try{want=s.getItem(K)}catch(e){}if(!want){var list=navigator.languages||[navigator.language||""];for(var i=0;i<list.length&&!want;i++){var c=String(list[i]).toLowerCase().split("-")[0];if(c==="ru")want="ru";else if(L.indexOf(c)>=0)want=c}want=want||"ru";try{s.setItem(K,want)}catch(e){}}if(want==="ru")return;location.replace("/"+want+p+location.search+location.hash)})();</script>
+<link rel="preload" href="/assets/fonts/plex-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/win/windows.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Przejdź do treści</a>
+<header class="top"><div class="in">
+  <a class="brand" href="/pl/"><img src="/assets/brand/mark.webp" alt="" width="42" height="38">SoloCraft</a>
+  <nav aria-label="Menu główne"><a href="/pl/start/">Jak zacząć</a><a href="/pl/wiki/season/">Sezon</a><a href="/pl/wiki/" aria-current="page">Wiki</a><a href="/pl/rules/">Zasady</a><a href="/pl/changelog/">Zmiany</a></nav>
+  <span class="grow"></span>
+  <details class="lang"><summary aria-label="Język">Polski</summary><div><a href="/wiki/mobs/" hreflang="ru" lang="ru">Русский</a><a href="/uk/wiki/mobs/" hreflang="uk" lang="uk">Українська</a><a href="/be/wiki/mobs/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/mobs/" hreflang="en" lang="en">English</a><a href="/pl/wiki/mobs/" hreflang="pl" lang="pl" aria-current="true">Polski</a></div></details>
+  <button class="address" type="button" data-copy="solocraft.dat.gg" data-done="skopiowano"><span>solocraft.dat.gg</span><small>kopiuj</small></button>
+  <details class="burger"><summary>Menu</summary><div><a href="/pl/start/">Jak zacząć</a><a href="/pl/wiki/season/">Sezon</a><a href="/pl/wiki/" aria-current="page">Wiki</a><a href="/pl/rules/">Zasady</a><a href="/pl/changelog/">Zmiany</a><div class="langs"><a href="/wiki/mobs/" hreflang="ru" lang="ru">Русский</a><a href="/uk/wiki/mobs/" hreflang="uk" lang="uk">Українська</a><a href="/be/wiki/mobs/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/mobs/" hreflang="en" lang="en">English</a><a href="/pl/wiki/mobs/" hreflang="pl" lang="pl" aria-current="true">Polski</a></div></div></details>
+</div></header>
+<div class="shell"><aside class="side" aria-label="Działy wiki"><p class="group">Podstawy</p><a href="/pl/wiki/"><img src="/assets/ico/wiki.png" alt="" width="24" height="24">Przegląd</a><a href="/pl/wiki/season/"><img src="/assets/ico/season.png" alt="" width="24" height="24">Sezon i wydarzenia</a><a href="/pl/wiki/posad/"><img src="/assets/ico/posad.png" alt="" width="24" height="24">Obóz, osada targowa i jarmark</a><a href="/pl/wiki/world/"><img src="/assets/ico/world.png" alt="" width="24" height="24">Świat i pory roku</a><a href="/pl/wiki/places/"><img src="/assets/ico/places.png" alt="" width="24" height="24">Nowe miejsca</a><a href="/pl/wiki/claims/"><img src="/assets/ico/claims.png" alt="" width="24" height="24">Działki, groby i PvP</a><a href="/pl/wiki/commands/"><img src="/assets/ico/commands.png" alt="" width="24" height="24">Komendy i usługi</a><a href="/pl/wiki/mining/"><img src="/assets/ico/mining.png" alt="" width="24" height="24">Wydobycie</a><p class="group">Rozwój</p><a href="/pl/wiki/quests/"><img src="/assets/ico/quests.png" alt="" width="24" height="24">Zadania</a><a href="/pl/wiki/skills/"><img src="/assets/ico/skills.png" alt="" width="24" height="24">Umiejętności</a><a href="/pl/wiki/goals/"><img src="/assets/ico/goals.png" alt="" width="24" height="24">Cele i trofea</a><p class="group">Zagrożenia</p><a href="/pl/wiki/mobs/" aria-current="page"><img src="/assets/ico/mobs.png" alt="" width="24" height="24">Moby</a><a href="/pl/wiki/bosses/"><img src="/assets/ico/bosses.png" alt="" width="24" height="24">Bossowie</a><a href="/pl/wiki/dungeons/"><img src="/assets/ico/dungeons.png" alt="" width="24" height="24">Podziemia</a><a href="/pl/wiki/beasts/"><img src="/assets/ico/beasts.png" alt="" width="24" height="24">Zwierzęta i księga</a><a href="/pl/wiki/winter/"><img src="/assets/ico/winter.png" alt="" width="24" height="24">Akt zimowy</a><p class="group">Wyposażenie</p><a href="/pl/wiki/gear/"><img src="/assets/ico/gear.png" alt="" width="24" height="24">Rzadkie wyposażenie</a><a href="/pl/wiki/crafts/"><img src="/assets/ico/crafts.png" alt="" width="24" height="24">Receptury</a><a href="/pl/wiki/machines/"><img src="/assets/ico/machines.png" alt="" width="24" height="24">Maszyny i młoty</a><a href="/pl/wiki/structures/"><img src="/assets/ico/structures.png" alt="" width="24" height="24">Budowle</a><p class="group">Życie w świecie</p><a href="/pl/wiki/fishing/"><img src="/assets/ico/fishing.png" alt="" width="24" height="24">Wędkarstwo</a><a href="/pl/wiki/villages/"><img src="/assets/ico/villages.png" alt="" width="24" height="24">Wioski</a><a href="/pl/wiki/mechanics/"><img src="/assets/ico/mechanics.png" alt="" width="24" height="24">Mechaniki</a></aside><main id="main"><details class="side-fold"><summary>Działy wiki</summary><div class="side"><p class="group">Podstawy</p><a href="/pl/wiki/"><img src="/assets/ico/wiki.png" alt="" width="24" height="24">Przegląd</a><a href="/pl/wiki/season/"><img src="/assets/ico/season.png" alt="" width="24" height="24">Sezon i wydarzenia</a><a href="/pl/wiki/posad/"><img src="/assets/ico/posad.png" alt="" width="24" height="24">Obóz, osada targowa i jarmark</a><a href="/pl/wiki/world/"><img src="/assets/ico/world.png" alt="" width="24" height="24">Świat i pory roku</a><a href="/pl/wiki/places/"><img src="/assets/ico/places.png" alt="" width="24" height="24">Nowe miejsca</a><a href="/pl/wiki/claims/"><img src="/assets/ico/claims.png" alt="" width="24" height="24">Działki, groby i PvP</a><a href="/pl/wiki/commands/"><img src="/assets/ico/commands.png" alt="" width="24" height="24">Komendy i usługi</a><a href="/pl/wiki/mining/"><img src="/assets/ico/mining.png" alt="" width="24" height="24">Wydobycie</a><p class="group">Rozwój</p><a href="/pl/wiki/quests/"><img src="/assets/ico/quests.png" alt="" width="24" height="24">Zadania</a><a href="/pl/wiki/skills/"><img src="/assets/ico/skills.png" alt="" width="24" height="24">Umiejętności</a><a href="/pl/wiki/goals/"><img src="/assets/ico/goals.png" alt="" width="24" height="24">Cele i trofea</a><p class="group">Zagrożenia</p><a href="/pl/wiki/mobs/" aria-current="page"><img src="/assets/ico/mobs.png" alt="" width="24" height="24">Moby</a><a href="/pl/wiki/bosses/"><img src="/assets/ico/bosses.png" alt="" width="24" height="24">Bossowie</a><a href="/pl/wiki/dungeons/"><img src="/assets/ico/dungeons.png" alt="" width="24" height="24">Podziemia</a><a href="/pl/wiki/beasts/"><img src="/assets/ico/beasts.png" alt="" width="24" height="24">Zwierzęta i księga</a><a href="/pl/wiki/winter/"><img src="/assets/ico/winter.png" alt="" width="24" height="24">Akt zimowy</a><p class="group">Wyposażenie</p><a href="/pl/wiki/gear/"><img src="/assets/ico/gear.png" alt="" width="24" height="24">Rzadkie wyposażenie</a><a href="/pl/wiki/crafts/"><img src="/assets/ico/crafts.png" alt="" width="24" height="24">Receptury</a><a href="/pl/wiki/machines/"><img src="/assets/ico/machines.png" alt="" width="24" height="24">Maszyny i młoty</a><a href="/pl/wiki/structures/"><img src="/assets/ico/structures.png" alt="" width="24" height="24">Budowle</a><p class="group">Życie w świecie</p><a href="/pl/wiki/fishing/"><img src="/assets/ico/fishing.png" alt="" width="24" height="24">Wędkarstwo</a><a href="/pl/wiki/villages/"><img src="/assets/ico/villages.png" alt="" width="24" height="24">Wioski</a><a href="/pl/wiki/mechanics/"><img src="/assets/ico/mechanics.png" alt="" width="24" height="24">Mechaniki</a></div></details><article class="window w-pillagers"><header class="scene"><i class="fx pillagers-0"></i><h1 class="plate">Moby</h1></header><div class="table"><div class="sheet doc"><p class="lead">Moby nie stoją tu w miejscu i nie idą na wprost. Noc jest groźniejsza niż w zwykłym survivalu, zwłaszcza w pojedynkę.</p><h2>Zachowanie</h2>
+<h3>Zombie</h3>
+<ul>
+  <li>Jeśli obok jest kilka zombie, obchodzą cię ze skrzydeł, a nie idą gęsiego.</li>
+  <li>Ranne zombie się wycofuje i może zawołać pozostałe.</li>
+  <li>Atakują grupą, więc w wąskim korytarzu jest bezpieczniej niż na otwartym polu.</li>
+</ul>
+<h3>Szkielety</h3>
+<ul>
+  <li>Trzymają dystans. Jeśli podejdziesz bliżej, odejdą.</li>
+  <li>Strzelają w ruchu, przesuwając się w bok, i zajmują wygodną pozycję.</li>
+</ul>
+<h3>Endermani</h3>
+<ul>
+  <li>Złoszczą się tylko wtedy, gdy spojrzysz im prosto w oczy.</li>
+  <li>Często uchylają się przed strzałami, teleportując się za plecy strzelca.</li>
+  <li>W walce wręcz potrafią przenieść się za twoje plecy. W deszczu szukają schronienia.</li>
+</ul>
+<h3>Rozbójnicy i najazdy</h3>
+<ul>
+  <li>Rozbójnicy idą szykiem i podczas najazdu szybko wybierają cel.</li>
+</ul>
+<h3>Zwierzęta i golemy</h3>
+<ul>
+  <li>Krowy, owce i konie trzymają się stadem. Uderz jedno, a reszta rzuci się bronić.</li>
+  <li>Żelazne golemy patrolują wioskę i zauważają zagrożenie z daleka.</li>
+</ul>
+
+<h2>Pojawianie się mobów</h2>
+<p>Wrogie moby nie biorą się znikąd. Wykopują się spod ziemi, a te, którym to nie pasuje, pojawiają się z obłoczkiem dymu. Po osypującej się ziemi widać, gdzie zaraz ktoś wylezie.</p>
+
+<figure class="shots"><div class="gallery"><a href="/assets/img/gallery/spawning/01.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/spawning/01.jpg" alt="Pojawianie się mobów: zrzut 1" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/spawning/02.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/spawning/02.jpg" alt="Pojawianie się mobów: zrzut 2" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/spawning/03.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/spawning/03.jpg" alt="Pojawianie się mobów: zrzut 3" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/spawning/04.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/spawning/04.jpg" alt="Pojawianie się mobów: zrzut 4" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/spawning/05.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/spawning/05.jpg" alt="Pojawianie się mobów: zrzut 5" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/spawning/06.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/spawning/06.jpg" alt="Pojawianie się mobów: zrzut 6" width="1280" height="720" loading="lazy"></a></div><figcaption>Pojawianie się mobów, zrzuty: Tschipcraft</figcaption></figure>
+
+<h2>Groźne warianty</h2>
+<p>Zwykły mob może przy pojawieniu się okazać się szczególnym wariantem. Szansa podana jest dla każdego pojawienia się odpowiedniego moba.</p>
+<div class="table-wrap"><table class="data"><thead><tr><th>Wariant</th><th>Kto</th><th>Szansa</th><th>Czym jest groźny</th></tr></thead><tbody><tr><td>Крипер-громила</td><td data-th="Kto">Creeper</td><td data-th="Szansa" class='num'>14 %</td><td data-th="Czym jest groźny">Poza wybuchem bije też z bliska i odrzuca do tyłu.</td></tr><tr><td>Ядовитый зомби</td><td data-th="Kto">Zombie</td><td data-th="Szansa" class='num'>16 %</td><td data-th="Czym jest groźny">Cios zatruwa: trucizna I na 4 s.</td></tr><tr><td>Фантом-похититель</td><td data-th="Kto">fantom</td><td data-th="Szansa" class='num'>13 %</td><td data-th="Czym jest groźny">Chwyta gracza, unosi na 10–20 bloków i puszcza.</td></tr><tr><td>Паук-ловец</td><td data-th="Kto">Pająk</td><td data-th="Szansa" class='num'>7 %</td><td data-th="Czym jest groźny">Oplątuje pajęczyną na 3 s z odległości do 6 bloków.</td></tr><tr><td>Паучья матка</td><td data-th="Kto">Pająk</td><td data-th="Szansa" class='num'>5 %</td><td data-th="Czym jest groźny">Po śmierci wypuszcza 3 jadowite pająki jaskiniowe.</td></tr><tr><td>Арканный лучник</td><td data-th="Kto">Szkielet</td><td data-th="Szansa" class='num'>8 %</td><td data-th="Czym jest groźny">Szkielet w żelaznej zbroi. Przed walką wręcz ucieka teleportem (do 2 razy), strzały spowalniają (II, 3 s).</td></tr><tr><td>Предводитель мумий</td><td data-th="Kto">Posuch</td><td data-th="Szansa" class='num'>8 %</td><td data-th="Czym jest groźny">Tylko na pustyni. Posuch w kolczudze, przyprowadza świtę z 6 sług.</td></tr><tr><td>Визер-рыцарь</td><td data-th="Kto">Witherowy szkielet</td><td data-th="Szansa" class='num'>12 %</td><td data-th="Czym jest groźny">Podrzuca w powietrze i nakłada obumarcie na 3 s.</td></tr><tr><td>Эндермен-скиталец</td><td data-th="Kto">Enderman</td><td data-th="Szansa" class='num'>19 %</td><td data-th="Czym jest groźny">W walce teleportuje się na odległość do 10 bloków.</td></tr></tbody></table></div>
+
+<h2>Bossowie</h2>
+<p>Czasem zamiast zwykłego moba pojawia się boss, a wędrujący bossowie sami przychodzą do graczy. Wszystko o nich w dziale <a href="/pl/wiki/bosses/">«Bossowie»</a>.</p>
+
+<h2 id="slozhnost">Trudność rośnie razem z tobą</h2>
+<p>Twoje wyposażenie ma stopień, od pierwszego do piątego, a z piętnem do ósmego. Im lepszy założony zestaw, tym jest wyższy, a o jego zmianie dostaniesz wiadomość. Moby wokół dostrajają się do tego stopnia.</p>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Stopień</th><th>Zdrowie mobów</th><th>Ich obrażenia</th><th>Co dochodzi</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><td data-th="Zdrowie mobów" class="num">zwykłe</td><td data-th="Ich obrażenia" class="num">zwykłe</td><td data-th="Co dochodzi">wszystko jak w czystej grze</td></tr>
+      <tr><td class="num">2</td><td data-th="Zdrowie mobów" class="num">×1,1</td><td data-th="Ich obrażenia" class="num">×1,05</td><td data-th="Co dochodzi">zombie i pająki rzucają się skokiem</td></tr>
+      <tr><td class="num">3</td><td data-th="Zdrowie mobów" class="num">×1,2</td><td data-th="Ich obrażenia" class="num">×1,1</td><td data-th="Co dochodzi">łucznicy strzelają salwą trzech strzał</td></tr>
+      <tr><td class="num">4</td><td data-th="Zdrowie mobów" class="num">×1,3</td><td data-th="Ich obrażenia" class="num">×1,15</td><td data-th="Co dochodzi">creeper wybucha zauważalnie szybciej</td></tr>
+      <tr><td class="num">5</td><td data-th="Zdrowie mobów" class="num">×1,4</td><td data-th="Ich obrażenia" class="num">×1,2</td><td data-th="Co dochodzi">herszty 10%, dodatkowy łup 30%</td></tr>
+      <tr><td class="num">6</td><td data-th="Zdrowie mobów" class="num">×1,6</td><td data-th="Ich obrażenia" class="num">×1,3</td><td data-th="Co dochodzi">tylko z piętnem, herszty 14%, łup 38%</td></tr>
+      <tr><td class="num">7</td><td data-th="Zdrowie mobów" class="num">×1,8</td><td data-th="Ich obrażenia" class="num">×1,4</td><td data-th="Co dochodzi">tylko z piętnem, herszty 18%, łup 46%</td></tr>
+      <tr><td class="num">8</td><td data-th="Zdrowie mobów" class="num">×2</td><td data-th="Ich obrażenia" class="num">×1,5</td><td data-th="Co dochodzi">tylko z piętnem, herszty 24%, łup 55%</td></tr>
+    </tbody>
+  </table>
+</div>
+<ul>
+  <li>Trudność liczy się po tym, kto jest obok. Stopień bierze się od najbliższego gracza w promieniu 64 bloków, więc nowicjusz w swoich stronach gra we własną grę.</li>
+  <li>Na najwyższym stopniu mniej więcej z co trzeciego moba wypada coś dodatkowego.</li>
+  <li>Zdjęcie zbroi przed wyprawą nie pomoże. Stopień pamięta twój najlepszy zestaw z ostatnich pięciu minut, a mob wzmacnia się w chwili, gdy obiera cię za cel.</li>
+  <li>Bossowie i rzadcy siłacze mają własną trudność, stopień na nich nie wpływa.</li>
+</ul>
+
+<h2 id="kleymo">Piętno</h2>
+<p>Piąty stopień to pełny netheryt i dalej wyposażenie przestaje rosnąć. Piętno prowadzi skalę dalej. Trudność bierzesz sam, z własnej woli, a moby zaczynają liczyć cię o stopień wyżej. Do trzech razy, do ósmego stopnia.</p>
+<ul>
+  <li>Piętna nie da się usunąć. Kliknij prętem, potem przyklęknij i kliknij ponownie.</li>
+  <li>Płaci ta sama tabela i punkty sezonu. Wyższy stopień to częstsi przywódcy i częstszy dodatkowy łup. <a href="/pl/wiki/season/#ochki">Punkty sezonu</a> pierwsze piętno mnoży przez 1,25, drugie przez 1,5, trzecie przez 2.</li>
+  <li>Napiętnowanego widać. Nad nim przechodzą iskry duszy, po jednej na stopień.</li>
+  <li>Piętno liczy się jako twój stopień i we wszystkim innym. Moby obok ciebie są mocniejsze niż obok twojego sąsiada bez piętna.</li>
+</ul>
+<p><a href="/pl/wiki/crafts/#brand_iron">Przepis na piętno</a></p>
+
+<h2 id="vozhaki">Herszty</h2>
+<p>Czasem zamiast zwykłego moba pojawia się herszt. Świeci, ma półtora raza więcej zdrowia, a na uderzenie odpowiada wołaniem. Na wołanie przychodzi zwykła nieczysta siła, ale nie więcej niż dwa razy w ciągu jego życia.</p>
+<div class="note">
+  <p>Herszta widać z daleka po poświacie. Jeśli nie jesteś gotów na długą walkę, obejdź go, nie goni w nieskończoność.</p>
+</div>
+
+<h2 id="nashestviya">Najazdy</h2>
+<p>Mniej więcej co szósta noc ogłaszana jest niespokojną. Do tych, którzy są pod gołym niebem, ściągają dodatkowe moby, mocniejsze niż zwykle, a łupu jest z nich dwa razy więcej. O świcie wszystko się kończy.</p>
+
+<h2 id="ohota">Łowy</h2>
+<p>Co cztery godziny gdzieś wychodzi imienna bestia. W ogłoszeniu jest tylko strona świata i biom, dokładnych współrzędnych nie ma. Trofeum i 25 punktów sezonu dostaje każdy, kto zadał co najmniej dziesiątą część obrażeń. We wtorki i czwartki bestia wychodzi niedaleko obozu, to <a href="/pl/wiki/season/#ohota">wielkie polowanie</a>.</p>
+<p class="muted">Nazwy przedmiotów, zadań i umiejętności zostawiono tak, jak w grze — po rosyjsku. Dzięki temu łatwiej je znaleźć w samej grze.</p></div></div></article></main></div>
+
+<footer class="foot"><div class="in">
+  <nav aria-label="Linki w stopce"><a href="/pl/start/">Jak zacząć</a><a href="/pl/wiki/">Wiki</a><a href="/pl/rules/">Zasady</a><a href="/pl/changelog/">Zmiany</a><a href="http://solocraft.dat.gg:17170" rel=noopener>Mapa świata</a><a href="/pl/privacy/">Prywatność</a><a href="/pl/authors/">Autorzy</a><a href="https://vk.ru/solocraft_mc" rel=noopener>VK</a><a href="https://discord.gg/ZYMVwPHPAq" rel=noopener>Discord</a></nav>
+  <p>SoloCraft, serwer Minecraft 26.3 na Javie. Niezwiązany z Mojang ani Microsoft. Tekstury przedmiotów należą do Mojang.</p>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

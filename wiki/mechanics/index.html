@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Механики — SoloCraft</title>
+<meta name="description" content="Мелкие изменения игры на SoloCraft: подъём лодок и вагонеток, умная мотыга, метательные предметы, фильтр-воронки, история вещей, рюкзаки и позы.">
+<meta name="theme-color" content="#f5f3ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoloCraft">
+<meta property="og:title" content="Механики — SoloCraft">
+<meta property="og:description" content="Мелкие изменения игры на SoloCraft: подъём лодок и вагонеток, умная мотыга, метательные предметы, фильтр-воронки, история вещей, рюкзаки и позы.">
+<meta property="og:image" content="https://solocraftmc.uk/assets/brand/card.jpg">
+<link rel="canonical" href="https://solocraftmc.uk/wiki/mechanics/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/img/icon.png">
+<link rel="alternate" hreflang="ru" href="https://solocraftmc.uk/wiki/mechanics/">
+<link rel="alternate" hreflang="uk" href="https://solocraftmc.uk/uk/wiki/mechanics/">
+<link rel="alternate" hreflang="be" href="https://solocraftmc.uk/be/wiki/mechanics/">
+<link rel="alternate" hreflang="en" href="https://solocraftmc.uk/en/wiki/mechanics/">
+<link rel="alternate" hreflang="pl" href="https://solocraftmc.uk/pl/wiki/mechanics/">
+<link rel="alternate" hreflang="x-default" href="https://solocraftmc.uk/wiki/mechanics/">
+<script>(function(){var L=["uk", "be", "en", "pl"],K="solocraft-lang",s;try{s=window.localStorage}catch(e){return}document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[hreflang]");if(a){try{s.setItem(K,a.getAttribute("hreflang"))}catch(e){}}},true);var p=location.pathname;if(p==="/404"||L.indexOf(p.split("/")[1])>=0)return;var want=null;try{want=s.getItem(K)}catch(e){}if(!want){var list=navigator.languages||[navigator.language||""];for(var i=0;i<list.length&&!want;i++){var c=String(list[i]).toLowerCase().split("-")[0];if(c==="ru")want="ru";else if(L.indexOf(c)>=0)want=c}want=want||"ru";try{s.setItem(K,want)}catch(e){}}if(want==="ru")return;location.replace("/"+want+p+location.search+location.hash)})();</script>
+<link rel="preload" href="/assets/fonts/plex-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/win/windows.css">
+</head>
+<body>
+
+<a class="skip" href="#main">К содержанию</a>
+<header class="top"><div class="in">
+  <a class="brand" href="/"><img src="/assets/brand/mark.webp" alt="" width="42" height="38">SoloCraft</a>
+  <nav aria-label="Основное меню"><a href="/start/">Как начать</a><a href="/wiki/season/">Сезон</a><a href="/wiki/" aria-current="page">Вики</a><a href="/rules/">Правила</a><a href="/changelog/">Изменения</a></nav>
+  <span class="grow"></span>
+  <details class="lang"><summary aria-label="Язык">Русский</summary><div><a href="/wiki/mechanics/" hreflang="ru" lang="ru" aria-current="true">Русский</a><a href="/uk/wiki/mechanics/" hreflang="uk" lang="uk">Українська</a><a href="/be/wiki/mechanics/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/mechanics/" hreflang="en" lang="en">English</a><a href="/pl/wiki/mechanics/" hreflang="pl" lang="pl">Polski</a></div></details>
+  <button class="address" type="button" data-copy="solocraft.dat.gg" data-done="скопировано"><span>solocraft.dat.gg</span><small>скопировать</small></button>
+  <details class="burger"><summary>Меню</summary><div><a href="/start/">Как начать</a><a href="/wiki/season/">Сезон</a><a href="/wiki/" aria-current="page">Вики</a><a href="/rules/">Правила</a><a href="/changelog/">Изменения</a><div class="langs"><a href="/wiki/mechanics/" hreflang="ru" lang="ru" aria-current="true">Русский</a><a href="/uk/wiki/mechanics/" hreflang="uk" lang="uk">Українська</a><a href="/be/wiki/mechanics/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/mechanics/" hreflang="en" lang="en">English</a><a href="/pl/wiki/mechanics/" hreflang="pl" lang="pl">Polski</a></div></div></details>
+</div></header>
+<div class="shell"><aside class="side" aria-label="Разделы вики"><p class="group">Основы</p><a href="/wiki/"><img src="/assets/ico/wiki.png" alt="" width="24" height="24">Обзор</a><a href="/wiki/season/"><img src="/assets/ico/season.png" alt="" width="24" height="24">Сезон и события</a><a href="/wiki/posad/"><img src="/assets/ico/posad.png" alt="" width="24" height="24">Застава, посад и ярмарка</a><a href="/wiki/world/"><img src="/assets/ico/world.png" alt="" width="24" height="24">Мир и времена года</a><a href="/wiki/places/"><img src="/assets/ico/places.png" alt="" width="24" height="24">Новые места</a><a href="/wiki/claims/"><img src="/assets/ico/claims.png" alt="" width="24" height="24">Участки, могилы и бои</a><a href="/wiki/commands/"><img src="/assets/ico/commands.png" alt="" width="24" height="24">Команды и сервисы</a><a href="/wiki/mining/"><img src="/assets/ico/mining.png" alt="" width="24" height="24">Добыча</a><p class="group">Развитие</p><a href="/wiki/quests/"><img src="/assets/ico/quests.png" alt="" width="24" height="24">Задания</a><a href="/wiki/skills/"><img src="/assets/ico/skills.png" alt="" width="24" height="24">Навыки</a><a href="/wiki/goals/"><img src="/assets/ico/goals.png" alt="" width="24" height="24">Цели и трофеи</a><p class="group">Опасности</p><a href="/wiki/mobs/"><img src="/assets/ico/mobs.png" alt="" width="24" height="24">Мобы</a><a href="/wiki/bosses/"><img src="/assets/ico/bosses.png" alt="" width="24" height="24">Боссы</a><a href="/wiki/dungeons/"><img src="/assets/ico/dungeons.png" alt="" width="24" height="24">Подземелья</a><a href="/wiki/beasts/"><img src="/assets/ico/beasts.png" alt="" width="24" height="24">Звери и книга существ</a><a href="/wiki/winter/"><img src="/assets/ico/winter.png" alt="" width="24" height="24">Зимний акт</a><p class="group">Снаряжение</p><a href="/wiki/gear/"><img src="/assets/ico/gear.png" alt="" width="24" height="24">Редкое снаряжение</a><a href="/wiki/crafts/"><img src="/assets/ico/crafts.png" alt="" width="24" height="24">Крафты</a><a href="/wiki/machines/"><img src="/assets/ico/machines.png" alt="" width="24" height="24">Машины и молоты</a><a href="/wiki/structures/"><img src="/assets/ico/structures.png" alt="" width="24" height="24">Постройки</a><p class="group">Жизнь в мире</p><a href="/wiki/fishing/"><img src="/assets/ico/fishing.png" alt="" width="24" height="24">Рыбалка</a><a href="/wiki/villages/"><img src="/assets/ico/villages.png" alt="" width="24" height="24">Деревни</a><a href="/wiki/mechanics/" aria-current="page"><img src="/assets/ico/mechanics.png" alt="" width="24" height="24">Механики</a></aside><main id="main"><details class="side-fold"><summary>Разделы вики</summary><div class="side"><p class="group">Основы</p><a href="/wiki/"><img src="/assets/ico/wiki.png" alt="" width="24" height="24">Обзор</a><a href="/wiki/season/"><img src="/assets/ico/season.png" alt="" width="24" height="24">Сезон и события</a><a href="/wiki/posad/"><img src="/assets/ico/posad.png" alt="" width="24" height="24">Застава, посад и ярмарка</a><a href="/wiki/world/"><img src="/assets/ico/world.png" alt="" width="24" height="24">Мир и времена года</a><a href="/wiki/places/"><img src="/assets/ico/places.png" alt="" width="24" height="24">Новые места</a><a href="/wiki/claims/"><img src="/assets/ico/claims.png" alt="" width="24" height="24">Участки, могилы и бои</a><a href="/wiki/commands/"><img src="/assets/ico/commands.png" alt="" width="24" height="24">Команды и сервисы</a><a href="/wiki/mining/"><img src="/assets/ico/mining.png" alt="" width="24" height="24">Добыча</a><p class="group">Развитие</p><a href="/wiki/quests/"><img src="/assets/ico/quests.png" alt="" width="24" height="24">Задания</a><a href="/wiki/skills/"><img src="/assets/ico/skills.png" alt="" width="24" height="24">Навыки</a><a href="/wiki/goals/"><img src="/assets/ico/goals.png" alt="" width="24" height="24">Цели и трофеи</a><p class="group">Опасности</p><a href="/wiki/mobs/"><img src="/assets/ico/mobs.png" alt="" width="24" height="24">Мобы</a><a href="/wiki/bosses/"><img src="/assets/ico/bosses.png" alt="" width="24" height="24">Боссы</a><a href="/wiki/dungeons/"><img src="/assets/ico/dungeons.png" alt="" width="24" height="24">Подземелья</a><a href="/wiki/beasts/"><img src="/assets/ico/beasts.png" alt="" width="24" height="24">Звери и книга существ</a><a href="/wiki/winter/"><img src="/assets/ico/winter.png" alt="" width="24" height="24">Зимний акт</a><p class="group">Снаряжение</p><a href="/wiki/gear/"><img src="/assets/ico/gear.png" alt="" width="24" height="24">Редкое снаряжение</a><a href="/wiki/crafts/"><img src="/assets/ico/crafts.png" alt="" width="24" height="24">Крафты</a><a href="/wiki/machines/"><img src="/assets/ico/machines.png" alt="" width="24" height="24">Машины и молоты</a><a href="/wiki/structures/"><img src="/assets/ico/structures.png" alt="" width="24" height="24">Постройки</a><p class="group">Жизнь в мире</p><a href="/wiki/fishing/"><img src="/assets/ico/fishing.png" alt="" width="24" height="24">Рыбалка</a><a href="/wiki/villages/"><img src="/assets/ico/villages.png" alt="" width="24" height="24">Деревни</a><a href="/wiki/mechanics/" aria-current="page"><img src="/assets/ico/mechanics.png" alt="" width="24" height="24">Механики</a></div></details><article class="window w-trader"><header class="scene"><i class="fx trader-0"></i><i class="fx trader-1"></i><h1 class="plate">Механики</h1></header><div class="table"><div class="sheet doc"><p class="lead">Небольшие изменения, которые экономят время, но не отменяют выживание.</p><nav class="toc" aria-label="Разделы">
+  <a href="#torgovec">Странствующий торговец</a>
+  <a href="#shrony">Схроны и записки</a>
+  <a href="#nakovalnya">Починка наковальни</a>
+  <a href="#ogon">Сторожевой огонь</a>
+  <a href="#doroga">Крюк, планер и сани</a>
+  <a href="#svyatilishche">Святилище чародейского фонаря</a>
+  <a href="#koroli">Короли племён</a>
+  <a href="#razgovor">Разговор с племенами</a>
+  <a href="#tropa">Тропа королей</a>
+  <a href="#obereg">Погребальный оберег</a>
+  <a href="#pyl">Сгущение арканной пыли</a>
+  <a href="#gubka">Счастливая губка</a>
+  <a href="#zima">Зимний снег</a>
+  <a href="#predmety">Предметы и блоки</a>
+  <a href="#metat">Метательные предметы</a>
+  <a href="#voronka">Фильтр-воронка</a>
+  <a href="#istoriya">История вещей</a>
+  <a href="#ryukzaki">Рюкзаки</a>
+  <a href="#pozy">Позы</a>
+  <a href="#zashchita">Защита от ботов и читов</a>
+  <a href="#stash">Невзятые награды</a>
+  <a href="#zagovor">Заговор</a>
+  <a href="#melochi">Мелочи и рецепты</a>
+</nav>
+
+<h2 id="torgovec">Странствующий торговец</h2>
+<p>Торговец стоит на <a href="/wiki/posad/#zastava">заставе</a>, а раз в полтора часа приходит к вам сам. Он появляется неподалёку, сообщает, с какой стороны его искать, и ждёт около двадцати минут. Нажмите по нему, и откроется окно с тремя предложениями.</p>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Заказ</th><th>Что нужно</th></tr></thead>
+    <tbody>
+      <tr><td>Привезти</td><td>Принести материалы. Переименованные и зачарованные предметы не считаются.</td></tr>
+      <tr><td>Извести</td><td>Убить названное число мобов определённого вида.</td></tr>
+      <tr><td>Разведать</td><td>Дойти до места за 400–900 блоков, плата сразу на месте. Подсказки идут над панелью быстрого доступа.</td></tr>
+    </tbody>
+  </table>
+</div>
+<ul>
+  <li>Платят предметами, а за каждое поручение дают ещё 5 <a href="/wiki/season/#ochki">очков сезона</a>.</li>
+  <li>«Привезти» платит не щедрее жителей. Дешёвого товара вроде пшеницы и угля просят десятки штук, редкого единицы.</li>
+  <li>Чем больше выполнено, тем весомее и заказы, и плата.</li>
+  <li>За привоз и охоту рассчитываются у самого торговца, разведку оплачивают на месте. Предложения не меняются до его ухода.</li>
+</ul>
+
+<h2 id="shrony">Схроны и записки</h2>
+<p>Изредка, не чаще раза за игровые сутки, с убитого монстра падает мятая записка. Возьмите её в руку и нажмите, и станут известны чужие координаты в 200–800 блоках от места находки.</p>
+<ul>
+  <li>Телепортов нет, идти нужно ногами. Чем ближе, тем яснее подсказки над панелью.</li>
+  <li>На месте откапывается сундук, а при нём пара стражей покрепче обычных мобов.</li>
+  <li>В чужой постройке схрона не бывает, место ищется на нетронутой земле.</li>
+  <li>Новая записка заменяет прежнюю цель, так что старая находка ничего не портит.</li>
+</ul>
+
+<h2 id="nakovalnya">Починка наковальни</h2>
+<p>Наковальня в игре разрушается, и починить её нечем. Кузнечный молот это исправляет. Нажимайте им по повреждённой наковальне <strong>в такт</strong>, примерно раз в секунду.</p>
+<ul>
+  <li>Каждый точный удар съедает железный слиток. Если бить слишком часто или слишком медленно, слиток уходит впустую.</li>
+  <li>Пять точных ударов возвращают наковальне ступень, десять чинят полностью.</li>
+  <li>Если по вам ударят во время работы, серия собьётся, но сделанное останется.</li>
+  <li>Молот не ломается и не зачаровывается, а в бою бьёт слабо.</li>
+</ul>
+
+<h3 id="perekovka">Перековка снаряжения</h3>
+<p>Тем же молотом и в том же такте правится износившееся снаряжение. Присядьте и нажмите по <strong>целой</strong> наковальне тем, что хотите поправить; молот при этом держите в инвентаре.</p>
+<ul>
+  <li>Вещь чинится тем, из чего сделана, незеритовая незеритовыми слитками. Кожа, булыжник, щитки черепахи и мембраны фантома тоже идут.</li>
+  <li>Пять точных ударов возвращают запас полностью, по одному материалу за удар. Сбитый такт съедает материал впустую.</li>
+  <li>Каждый точный удар берёт три уровня опыта. Обычная наковальня после третьего или четвёртого ремонта пишет «слишком дорого», здесь этого предела нет.</li>
+  <li>От работы наковальня крошится примерно один раз из восьми. Чинится тем же молотом.</li>
+</ul>
+<p><a href="/wiki/crafts/#obnova">Рецепт молота</a></p>
+
+<h2 id="ogon">Сторожевой огонь</h2>
+<p>Поставленный фонарь не даёт нечисти появляться рядом. Первая ступень закрывает 12 блоков, нажатие алмазом поднимает до 20, незеритовым ломом до 32. Два огня нельзя поставить ближе 48 блоков друг к другу. Если сломать фонарь, он вернётся к вам со своей ступенью.</p>
+<div class="note">
+  <p>Спавнеры и призванных мобов огонь не трогает, фермы продолжают работать.</p>
+</div>
+
+<h3 id="osada">Осада огня</h3>
+<p>Огонь замечают. Не чаще раза в два часа к нему выходит отряд. Сперва приходит предупреждение со стороной света, примерно через полторы минуты отряд встаёт с той же стороны и идёт к фонарю.</p>
+<ul>
+  <li>Если отряд продержался у фонаря, ступень падает на одну, и купить её нужно заново. Огонь первой ступени опрокидывают, тогда поднимите фонарь и поставьте снова.</li>
+  <li>Если вы отбились, получите алмаз, а за огонь третьей ступени незеритовый лом. В любом случае дают 15 <a href="/wiki/season/#ochki">очков сезона</a>.</li>
+  <li>Стены не спасают, отряд проламывает проход. После осады блоки встают на место.</li>
+  <li>Осада приходит, только когда вы в игре и недалеко от своего огня. Пока вас нет, с огнём ничего не случится.</li>
+  <li>Отряд встаёт за пределом круга и идёт внутрь. Сама нечисть внутри по-прежнему не появляется.</li>
+  <li>Если отряд не дошёл за десять минут, он отступает без потерь и без платы. Если его растащило водой, платят только за убитых.</li>
+</ul>
+
+<h2 id="doroga">Крюк, планер и сани</h2>
+<p>Телепортов к дому и к игрокам на сервере нет, зато для дороги есть три вещи. Их собирают на верстаке, рецепты уже лежат в его книге.</p>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Вещь</th><th>Из чего</th><th>Как пользоваться</th></tr></thead>
+    <tbody>
+      <tr><td>Крюк-кошка</td><td data-th="Из чего">3 слитка железа и поводок</td><td data-th="Как пользоваться">Бросьте на край обрыва, и верёвка повиснет на 24 блока вниз. Залезть по ней может любой. Ещё одно нажатие правой кнопки сматывает её.</td></tr>
+      <tr><td>Планер</td><td data-th="Из чего">5 кожи, 2 палки и нить</td><td data-th="Как пользоваться">Прыгните с высоты и держите правую кнопку. За секунду планер пролетает 12 блоков и опускается на два, а над сигнальным костром поднимается. Его можно покрасить.</td></tr>
+      <tr><td>Сани</td><td data-th="Из чего">3 доски, 2 слитка железа и шерсть</td><td data-th="Как пользоваться">Поставьте на снег и садитесь. С заснеженной горы они разгоняются до 65&nbsp;км/&#8288;ч.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>За 300 блоков вверх по верёвке дают титул «Цепкие руки», за 3000 блоков на планере «Вольная птица», за 400 блоков на санях без остановки «Быстрее ветра».</p>
+<figure class="shots"><div class="gallery"><a href="/assets/img/gallery/travel/01.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/travel/01.jpg" alt="Планер и сани: снимок 1" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/travel/02.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/travel/02.jpg" alt="Планер и сани: снимок 2" width="1280" height="720" loading="lazy"></a></div><figcaption>Планер и сани</figcaption></figure>
+
+<h2 id="svyatilishche">Святилище чародейского фонаря</h2>
+<p>Чародейский фонарь не пускает блуждающих боссов и особых существ в тот чанк, где стоит. Нажмите по нему алмазным блоком, и святилище вырастет до 32 блоков, незеритовым слитком до 48. Всё, что перешагнуло границу, разворачивает обратно.</p>
+<p>На него уходят четыре осколка аметиста, два алмаза, два золотых слитка и фонарь. Если сломать поставленный фонарь, потраченное на прокачку выпадет рядом, так что переезд ничего не стоит.</p>
+
+<h2 id="koroli">Короли племён</h2>
+<p>Скрафтите <a href="/wiki/crafts/#altar">жертвенник</a>, поставьте его и нажмите по нему с подношением в руке. От подношения зависит, кто придёт, а от его количества, насколько сильным он будет.</p>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Король</th><th>Подношение по ступеням</th><th>Два перка</th></tr></thead>
+    <tbody>
+      <tr><td><img class="i" src="/assets/img/mobs/zombie.png" alt="" width="24" height="24" loading="lazy">Король мертвецов</td><td data-th="Подношение по ступеням"><img class="i" src="/assets/img/items/rotten_flesh.png" alt="" width="20" height="20" loading="lazy">Гнилая плоть, 16, 32, 64</td><td data-th="Два перка">Зомби бьют слабее на четверть, и ещё на треть</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/skeleton.png" alt="" width="24" height="24" loading="lazy">Костяной король</td><td data-th="Подношение по ступеням"><img class="i" src="/assets/img/items/bone.png" alt="" width="20" height="20" loading="lazy">Кости, 16, 32, 64</td><td data-th="Два перка">Стрелы скелетов слабее на треть, и ещё на треть</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/spider.png" alt="" width="24" height="24" loading="lazy">Паучья матерь</td><td data-th="Подношение по ступеням"><img class="i" src="/assets/img/items/string.png" alt="" width="20" height="20" loading="lazy">Нить, 16, 32, 64</td><td data-th="Два перка">Пауки бьют слабее на треть, и ещё на треть</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/creeper.png" alt="" width="24" height="24" loading="lazy">Король подрывников</td><td data-th="Подношение по ступеням"><img class="i" src="/assets/img/items/gunpowder.png" alt="" width="20" height="20" loading="lazy">Порох, 12, 24, 48</td><td data-th="Два перка">Взрывы криперов слабее на треть, любые взрывы вдвое</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/pillager.png" alt="" width="24" height="24" loading="lazy">Вожак мародёров</td><td data-th="Подношение по ступеням"><img class="i" src="/assets/img/items/emerald.png" alt="" width="20" height="20" loading="lazy">Изумруды, 8, 16, 32</td><td data-th="Два перка">Мародёры бьют слабее на четверть, с ними можно говорить</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/piglin.png" alt="" width="24" height="24" loading="lazy">Король пиглинов</td><td data-th="Подношение по ступеням"><img class="i" src="/assets/img/items/gold_ingot.png" alt="" width="20" height="20" loading="lazy">Золотые слитки, 12, 24, 48</td><td data-th="Два перка">Пиглины терпят без золота, с ними можно говорить</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/drowned.png" alt="" width="24" height="24" loading="lazy">Король утопленников</td><td data-th="Подношение по ступеням"><img class="i" src="/assets/img/items/copper_ingot.png" alt="" width="20" height="20" loading="lazy">Медные слитки, 16, 32, 64</td><td data-th="Два перка">Утопленники бьют слабее на четверть, и ещё на треть, с трезубцами тоже</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/blaze.png" alt="" width="24" height="24" loading="lazy">Владыка пламени</td><td data-th="Подношение по ступеням"><img class="i" src="/assets/img/items/blaze_powder.png" alt="" width="20" height="20" loading="lazy">Огненный порошок, 12, 24, 48</td><td data-th="Два перка">Огонь и лава вдвое слабее, шары ифритов слабее на треть</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/wither_skeleton.png" alt="" width="24" height="24" loading="lazy">Иссохший король</td><td data-th="Подношение по ступеням"><img class="i" src="/assets/img/items/coal.png" alt="" width="20" height="20" loading="lazy">Уголь, 16, 32, 64</td><td data-th="Два перка">Иссушение и удары иссохших вдвое слабее, и ещё на треть</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/enderman.png" alt="" width="24" height="24" loading="lazy">Владыка странников</td><td data-th="Подношение по ступеням"><img class="i" src="/assets/img/items/ender_pearl.png" alt="" width="20" height="20" loading="lazy">Жемчуг Края, 4, 8, 16</td><td data-th="Два перка">Эндермены не злятся на взгляд, падение вдвое слабее</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Племён десять, у каждого свой король и свои два перка. Нажмите по жертвеннику пустой рукой, и он перечислит, что принимает и когда вы сможете звать снова. Сначала приходят три волны свиты, потом сам король. Со свиты падает только опыт. Спрятаться не выйдет, король приходит сам, если до вас долго не дотянуться. Если бросить бой или уйти далеко, племя уходит, а подношение пропадает. Следующий зов у того же игрока возможен через полтора часа.</p>
+<p>Материалов с короля не падает. Зато он даёт опыт, 3 очка сезона за каждую ступень подношения и книгу перка. С первой ступени книга падает в 35 случаях из ста, со второй в 55, с третьей в 75. Выпадает только та, которой у вас ещё нет, за вторым перком племени придётся сходить ещё раз.</p>
+<p>С третьей ступени в четверти случаев падает рог бури, со второй втрое реже. Рогом зовут <a href="/wiki/season/#reyd">Владыку бури</a>. Ещё с третьей ступени изредка падает <a href="#obereg">погребальный оберег</a>. Тому, кто выбил у племени оба перка, оберег может достаться с любой ступени.</p>
+<div class="note">
+  <p>Король подрывников и его свита взрываются, но блоков не рвут. Сам король после взрыва остаётся жив и поджигает фитиль заново.</p>
+</div>
+
+<div class="note">
+  <p>На свиту, самого короля и других боссов перки не действуют.</p>
+</div>
+
+<h2 id="razgovor">Разговор с племенами</h2>
+<p>С перком «Слово мародёров» или «Речь пиглинов» нажмите пустой рукой по любому из них, и откроется разговор. Если ваше управление не умеет «взаимодействовать» с враждебным мобом, присядьте и ударьте его пустой рукой. Просьбы платные, пиглины берут золотом, мародёры изумрудами.</p>
+<ul>
+  <li>Попросить защищать. Двое или трое пойдут за вами и три минуты будут драться на вашей стороне. Стоит восемь золотых слитков или четыре изумруда.</li>
+  <li>Спросить про округу. Назовут ближайшую постройку в 256 блоках и сторону, куда идти. Стоит три слитка или два изумруда, и берут их, только если есть что сказать.</li>
+</ul>
+
+<h2 id="tropa">Тропа королей</h2>
+<p>Когда выучены все двадцать перков, открывается тропа. На одном жертвеннике выходят десять королей подряд, без передышки.</p>
+<ul>
+  <li>Нажмите по жертвеннику <strong>нижней звездой</strong>. Кроме неё нужно подношение каждого из десяти племён.</li>
+  <li>Короли идут один за другим, каждый третьей ступени. Порядок каждый раз новый.</li>
+  <li>Если умереть, выйти из игры или уйти далеко, тропа обрывается, и всё потраченное пропадает.</li>
+  <li>За пройденную тропу дают венец из золотых искр, отметку в летописи, титул «Венец тропы» и 40 <a href="/wiki/season/#ochki">очков сезона</a>. Опыта и предметов тропа не даёт, и оберег с её королей не падает.</li>
+  <li>После тропы все десять племён отдыхают полтора часа.</li>
+</ul>
+
+<h2 id="obereg">Погребальный оберег</h2>
+<p>Редкая находка с королей третьей ступени. При смерти сгорает и сохраняет предмет, который был в руке, он вернётся после возрождения. Остальное выпадает как обычно.</p>
+
+<h2 id="pyl">Сгущение арканной пыли</h2>
+<p>Пыль для <a href="/wiki/crafts/#tomes">арканных томов</a> добывают разбором самоцветов, а ещё её можно сгущать. Обложите образец пылью попроще и получите вдвое больше образца. Для высшей пыли нужен хотя бы один настоящий образец.</p>
+
+<h2 id="gubka">Счастливая губка</h2>
+<p>Поставьте её и сломайте. Примерно в трети случаев выпадает находка, чуть чаще обычные материалы, ещё в трети случается молния, незваные гости или взрыв. Взрыв блоков не ломает, но по вам достанется.</p>
+
+<h2 id="zima">Зимний снег</h2>
+<p>Пока идёт зима, вокруг нарастает снег, до трёх слоёв, а потом он постепенно сходит. Ложится он только на блоки с ровным верхом, ступени, заборы, стены и факелы остаются чистыми. В снежных биомах, на грядках и под крышей ничего не меняется.</p>
+
+<h2 id="predmety">Предметы и блоки</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Механика</th><th>Как работает</th></tr></thead>
+    <tbody>
+      <tr><td>Подъём лодок и вагонеток</td><td><kbd>Shift</kbd> + ПКМ по лодке или вагонетке возвращает её в инвентарь.</td></tr>
+      <tr><td>Умная мотыга</td><td>ПКМ мотыгой по созревшему посеву собирает урожай и сразу сажает заново.</td></tr>
+      <tr><td>Золотая отделка</td><td>Броня с золотой отделкой успокаивает пиглинов так же, как золотая броня.</td></tr>
+      <tr><td>Слепота</td><td>Ослеплённые мобы теряют вас из виду.</td></tr>
+      <tr><td>Тыквенные головы</td><td>Некоторые мобы появляются со светильником Джека на голове.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="metat">Метательные предметы</h2>
+<p>Эти предметы можно бросать ПКМ. Предмет при броске тратится.</p>
+<ul class="cols">
+  <li>Снежки с заморозкой</li>
+  <li>Сгустки слизи</li>
+  <li>Магмовый крем</li>
+  <li>Чернильные и светящиеся мешки</li>
+  <li>Комки глины</li>
+</ul>
+
+<h2 id="voronka">Фильтр-воронка</h2>
+<p>Воронку, переименованную на наковальне, можно превратить в фильтр. Название задаёт, какие предметы она пропускает. Пишутся английские игровые названия предметов, как в команде <span class="mono-inline">/give</span>, без приставки <span class="mono-inline">minecraft:</span>, в нижнем регистре.</p>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Название воронки</th><th>Что пропускает</th></tr></thead>
+    <tbody>
+      <tr><td><span class="mono-inline">iron_ingot</span></td><td>Только железные слитки.</td></tr>
+      <tr><td><span class="mono-inline">s:oak</span></td><td>Предметы, чьё название начинается с <span class="mono-inline">oak</span>.</td></tr>
+      <tr><td><span class="mono-inline">c:ore</span></td><td>Предметы, в названии которых есть <span class="mono-inline">ore</span>.</td></tr>
+      <tr><td><span class="mono-inline">x:dirt</span></td><td>Всё, кроме земли.</td></tr>
+      <tr><td><span class="mono-inline">n:seeds</span></td><td>Всё, в названии чего нет <span class="mono-inline">seeds</span>.</td></tr>
+      <tr><td><span class="mono-inline">iron_ingot|gold_ingot</span></td><td>Несколько условий через вертикальную черту.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<figure class="shots"><div class="gallery"><a href="/assets/img/gallery/hoppers/01.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/hoppers/01.jpg" alt="Фильтр-воронки: снимок 1" width="1280" height="720" loading="lazy"></a></div><figcaption>Фильтр-воронки, снимки kcbleeker</figcaption></figure>
+
+<h2 id="istoriya">История вещей</h2>
+<p>Оружие, инструменты и броня сами записывают свою историю в описание предмета. Ничего включать не нужно.</p>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Что записывается</th><th>На каких предметах</th></tr></thead>
+    <tbody>
+      <tr><td>Кто создал, выловил, нашёл или выменял предмет и когда</td><td>Оружие, инструменты, броня, удочка, щит</td></tr>
+      <tr><td>Из какого моба выпал</td><td>Всё, что выпало с мобов</td></tr>
+      <tr><td>Убито мобов и игроков, нанесено урона, критических ударов</td><td>Мечи, топоры, луки, трезубец, булава, копьё</td></tr>
+      <tr><td>Убито иссушителей и драконов Края</td><td>Оружие</td></tr>
+      <tr><td>Добыто блоков</td><td>Кирки, лопаты, топоры, мотыги, ножницы</td></tr>
+      <tr><td>Собрано урожая, обтёсано брёвен, острижено овец</td><td>Мотыги, топоры, ножницы</td></tr>
+      <tr><td>Поймано рыбы</td><td>Удочка</td></tr>
+      <tr><td>Принято урона</td><td>Броня</td></tr>
+      <tr><td>Выпущено стрел, бросков трезубца, время в полёте</td><td>Луки, арбалеты, трезубец, элитры</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="ryukzaki">Рюкзаки</h2>
+<p>Три размера, на 9, 27 и 54 ячейки, только крафтом. Рецепты и команды в разделе <a href="/wiki/crafts/#backpacks">«Крафты»</a>.</p>
+
+<h2 id="pozy">Позы</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Команда</th><th>Поза</th></tr></thead>
+    <tbody>
+      <tr><td><code>/sit</code></td><td>Сесть.</td></tr>
+      <tr><td><code>/lay</code></td><td>Лечь.</td></tr>
+      <tr><td><code>/crawl</code></td><td>Ползти.</td></tr>
+      <tr><td><code>/spin</code></td><td>Крутиться на месте.</td></tr>
+      <tr><td><code>/bellyflop</code></td><td>Лечь на живот.</td></tr>
+      <tr><td><code>/layback</code></td><td>Откинуться на спину.</td></tr>
+    </tbody>
+  </table>
+</div>
+<figure class="shots"><div class="gallery"><a href="/assets/img/gallery/poses/01.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/poses/01.jpg" alt="Позы: снимок 1" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/poses/02.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/poses/02.jpg" alt="Позы: снимок 2" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/poses/03.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/poses/03.jpg" alt="Позы: снимок 3" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/poses/04.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/poses/04.jpg" alt="Позы: снимок 4" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/poses/05.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/poses/05.jpg" alt="Позы: снимок 5" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/poses/06.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/poses/06.jpg" alt="Позы: снимок 6" width="1280" height="720" loading="lazy"></a></div><figcaption>Позы, снимки gecolay</figcaption></figure>
+
+<h2 id="zashchita">Защита от ботов и читов</h2>
+<ul>
+  <li>Примерно после 10 пойманных рыб нужно нажать на изумруд. Автоматическая рыбалка так не работает.</li>
+  <li>Здоровье других игроков скрыто от модов, которые его показывают.</li>
+  <li>Добыча руды отслеживается на подозрительные маршруты. Модератор видит отметку и вызывает на <a href="/rules/">проверку</a>.</li>
+</ul>
+
+<h2 id="stash">Невзятые награды</h2>
+<p>Если награда за задание не влезла в инвентарь, она ждёт в <code>/stash</code>.</p>
+
+<h2 id="zagovor">Заговор</h2>
+<p>Редкое зачарование. На столе зачарований его не дают, книги с ним попадаются только в сундуках построек. Если погибнуть с заговорённой вещью, самая ценная из них останется при вас и вернётся при возрождении, а заговор с неё спадёт.</p>
+
+<h2 id="melochi">Мелочи и рецепты</h2>
+<ul>
+  <li>Бирка с именем «тихо» или «молчи» заставляет моба замолчать, «громко» возвращает ему голос. Бирка тратится.</li>
+  <li>С часами в руке видно время, с компасом сторону света. Магнитный компас и компас гибели показывают ещё и расстояние.</li>
+  <li>С мобов, которых убил игрок, изредка падает их голова.</li>
+  <li>Обычный бродячий торговец с ламами продаёт мини-блоки для украшений. Нажмите на него второй раз, чтобы увидеть новые товары.</li>
+  <li>Бетонный порошок, брошенный в котёл с водой, твердеет в бетон.</li>
+  <li>Листва без дерева осыпается быстро, а эндермены не утаскивают блоки.</li>
+</ul>
+<ul>
+  <li>Ступени выходят по 8, люки по 12, древесина по 4.</li>
+  <li>Плиты и ступени собираются обратно в блоки, плотный лёд и блок незерского нароста разбираются.</li>
+  <li>Стекло, шерсть, терракота, бетонный порошок и свечи перекрашиваются любым красителем. Стекло и свечи можно вернуть к исходному цвету, песок и песчаник красятся в красный.</li>
+  <li>Цветной бетонный порошок плавится в цветное стекло, гнилая плоть в кожу.</li>
+  <li>Чёрный краситель делают из угля, нить из шерсти, гравий из кремня.</li>
+  <li>По рецептам собираются конская броня, раздатчик из выбрасывателя и лука, энергорельсы из меди и шалкеровый ящик из двух панцирей и сундука.</li>
+  <li>Чернокамень заменяет булыжник в поршне, раздатчике, варочной стойке и других механизмах.</li>
+</ul>
+</div></div></article></main></div>
+
+<footer class="foot"><div class="in">
+  <nav aria-label="Ссылки внизу страницы"><a href="/start/">Как начать</a><a href="/wiki/">Вики</a><a href="/rules/">Правила</a><a href="/changelog/">Изменения</a><a href="http://solocraft.dat.gg:17170" rel=noopener>Карта мира</a><a href="/privacy/">Конфиденциальность</a><a href="/authors/">Авторы</a><a href="https://vk.ru/solocraft_mc" rel=noopener>ВКонтакте</a><a href="https://discord.gg/ZYMVwPHPAq" rel=noopener>Discord</a></nav>
+  <p>SoloCraft, сервер Minecraft 26.3 на Java. Не связан с Mojang и Microsoft. Текстуры предметов принадлежат Mojang.</p>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

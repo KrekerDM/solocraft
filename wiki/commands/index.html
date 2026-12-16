@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Команды и сервисы — SoloCraft</title>
+<meta name="description" content="Все команды, доступные игрокам SoloCraft, а также карта мира, голосовой чат, скины и сообщения об ошибках.">
+<meta name="theme-color" content="#f5f3ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoloCraft">
+<meta property="og:title" content="Команды и сервисы — SoloCraft">
+<meta property="og:description" content="Все команды, доступные игрокам SoloCraft, а также карта мира, голосовой чат, скины и сообщения об ошибках.">
+<meta property="og:image" content="https://solocraftmc.uk/assets/brand/card.jpg">
+<link rel="canonical" href="https://solocraftmc.uk/wiki/commands/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/img/icon.png">
+<link rel="alternate" hreflang="ru" href="https://solocraftmc.uk/wiki/commands/">
+<link rel="alternate" hreflang="uk" href="https://solocraftmc.uk/uk/wiki/commands/">
+<link rel="alternate" hreflang="be" href="https://solocraftmc.uk/be/wiki/commands/">
+<link rel="alternate" hreflang="en" href="https://solocraftmc.uk/en/wiki/commands/">
+<link rel="alternate" hreflang="pl" href="https://solocraftmc.uk/pl/wiki/commands/">
+<link rel="alternate" hreflang="x-default" href="https://solocraftmc.uk/wiki/commands/">
+<script>(function(){var L=["uk", "be", "en", "pl"],K="solocraft-lang",s;try{s=window.localStorage}catch(e){return}document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[hreflang]");if(a){try{s.setItem(K,a.getAttribute("hreflang"))}catch(e){}}},true);var p=location.pathname;if(p==="/404"||L.indexOf(p.split("/")[1])>=0)return;var want=null;try{want=s.getItem(K)}catch(e){}if(!want){var list=navigator.languages||[navigator.language||""];for(var i=0;i<list.length&&!want;i++){var c=String(list[i]).toLowerCase().split("-")[0];if(c==="ru")want="ru";else if(L.indexOf(c)>=0)want=c}want=want||"ru";try{s.setItem(K,want)}catch(e){}}if(want==="ru")return;location.replace("/"+want+p+location.search+location.hash)})();</script>
+<link rel="preload" href="/assets/fonts/plex-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/win/windows.css">
+</head>
+<body>
+
+<a class="skip" href="#main">К содержанию</a>
+<header class="top"><div class="in">
+  <a class="brand" href="/"><img src="/assets/brand/mark.webp" alt="" width="42" height="38">SoloCraft</a>
+  <nav aria-label="Основное меню"><a href="/start/">Как начать</a><a href="/wiki/season/">Сезон</a><a href="/wiki/" aria-current="page">Вики</a><a href="/rules/">Правила</a><a href="/changelog/">Изменения</a></nav>
+  <span class="grow"></span>
+  <details class="lang"><summary aria-label="Язык">Русский</summary><div><a href="/wiki/commands/" hreflang="ru" lang="ru" aria-current="true">Русский</a><a href="/uk/wiki/commands/" hreflang="uk" lang="uk">Українська</a><a href="/be/wiki/commands/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/commands/" hreflang="en" lang="en">English</a><a href="/pl/wiki/commands/" hreflang="pl" lang="pl">Polski</a></div></details>
+  <button class="address" type="button" data-copy="solocraft.dat.gg" data-done="скопировано"><span>solocraft.dat.gg</span><small>скопировать</small></button>
+  <details class="burger"><summary>Меню</summary><div><a href="/start/">Как начать</a><a href="/wiki/season/">Сезон</a><a href="/wiki/" aria-current="page">Вики</a><a href="/rules/">Правила</a><a href="/changelog/">Изменения</a><div class="langs"><a href="/wiki/commands/" hreflang="ru" lang="ru" aria-current="true">Русский</a><a href="/uk/wiki/commands/" hreflang="uk" lang="uk">Українська</a><a href="/be/wiki/commands/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/commands/" hreflang="en" lang="en">English</a><a href="/pl/wiki/commands/" hreflang="pl" lang="pl">Polski</a></div></div></details>
+</div></header>
+<div class="shell"><aside class="side" aria-label="Разделы вики"><p class="group">Основы</p><a href="/wiki/"><img src="/assets/ico/wiki.png" alt="" width="24" height="24">Обзор</a><a href="/wiki/season/"><img src="/assets/ico/season.png" alt="" width="24" height="24">Сезон и события</a><a href="/wiki/posad/"><img src="/assets/ico/posad.png" alt="" width="24" height="24">Застава, посад и ярмарка</a><a href="/wiki/world/"><img src="/assets/ico/world.png" alt="" width="24" height="24">Мир и времена года</a><a href="/wiki/places/"><img src="/assets/ico/places.png" alt="" width="24" height="24">Новые места</a><a href="/wiki/claims/"><img src="/assets/ico/claims.png" alt="" width="24" height="24">Участки, могилы и бои</a><a href="/wiki/commands/" aria-current="page"><img src="/assets/ico/commands.png" alt="" width="24" height="24">Команды и сервисы</a><a href="/wiki/mining/"><img src="/assets/ico/mining.png" alt="" width="24" height="24">Добыча</a><p class="group">Развитие</p><a href="/wiki/quests/"><img src="/assets/ico/quests.png" alt="" width="24" height="24">Задания</a><a href="/wiki/skills/"><img src="/assets/ico/skills.png" alt="" width="24" height="24">Навыки</a><a href="/wiki/goals/"><img src="/assets/ico/goals.png" alt="" width="24" height="24">Цели и трофеи</a><p class="group">Опасности</p><a href="/wiki/mobs/"><img src="/assets/ico/mobs.png" alt="" width="24" height="24">Мобы</a><a href="/wiki/bosses/"><img src="/assets/ico/bosses.png" alt="" width="24" height="24">Боссы</a><a href="/wiki/dungeons/"><img src="/assets/ico/dungeons.png" alt="" width="24" height="24">Подземелья</a><a href="/wiki/beasts/"><img src="/assets/ico/beasts.png" alt="" width="24" height="24">Звери и книга существ</a><a href="/wiki/winter/"><img src="/assets/ico/winter.png" alt="" width="24" height="24">Зимний акт</a><p class="group">Снаряжение</p><a href="/wiki/gear/"><img src="/assets/ico/gear.png" alt="" width="24" height="24">Редкое снаряжение</a><a href="/wiki/crafts/"><img src="/assets/ico/crafts.png" alt="" width="24" height="24">Крафты</a><a href="/wiki/machines/"><img src="/assets/ico/machines.png" alt="" width="24" height="24">Машины и молоты</a><a href="/wiki/structures/"><img src="/assets/ico/structures.png" alt="" width="24" height="24">Постройки</a><p class="group">Жизнь в мире</p><a href="/wiki/fishing/"><img src="/assets/ico/fishing.png" alt="" width="24" height="24">Рыбалка</a><a href="/wiki/villages/"><img src="/assets/ico/villages.png" alt="" width="24" height="24">Деревни</a><a href="/wiki/mechanics/"><img src="/assets/ico/mechanics.png" alt="" width="24" height="24">Механики</a></aside><main id="main"><details class="side-fold"><summary>Разделы вики</summary><div class="side"><p class="group">Основы</p><a href="/wiki/"><img src="/assets/ico/wiki.png" alt="" width="24" height="24">Обзор</a><a href="/wiki/season/"><img src="/assets/ico/season.png" alt="" width="24" height="24">Сезон и события</a><a href="/wiki/posad/"><img src="/assets/ico/posad.png" alt="" width="24" height="24">Застава, посад и ярмарка</a><a href="/wiki/world/"><img src="/assets/ico/world.png" alt="" width="24" height="24">Мир и времена года</a><a href="/wiki/places/"><img src="/assets/ico/places.png" alt="" width="24" height="24">Новые места</a><a href="/wiki/claims/"><img src="/assets/ico/claims.png" alt="" width="24" height="24">Участки, могилы и бои</a><a href="/wiki/commands/" aria-current="page"><img src="/assets/ico/commands.png" alt="" width="24" height="24">Команды и сервисы</a><a href="/wiki/mining/"><img src="/assets/ico/mining.png" alt="" width="24" height="24">Добыча</a><p class="group">Развитие</p><a href="/wiki/quests/"><img src="/assets/ico/quests.png" alt="" width="24" height="24">Задания</a><a href="/wiki/skills/"><img src="/assets/ico/skills.png" alt="" width="24" height="24">Навыки</a><a href="/wiki/goals/"><img src="/assets/ico/goals.png" alt="" width="24" height="24">Цели и трофеи</a><p class="group">Опасности</p><a href="/wiki/mobs/"><img src="/assets/ico/mobs.png" alt="" width="24" height="24">Мобы</a><a href="/wiki/bosses/"><img src="/assets/ico/bosses.png" alt="" width="24" height="24">Боссы</a><a href="/wiki/dungeons/"><img src="/assets/ico/dungeons.png" alt="" width="24" height="24">Подземелья</a><a href="/wiki/beasts/"><img src="/assets/ico/beasts.png" alt="" width="24" height="24">Звери и книга существ</a><a href="/wiki/winter/"><img src="/assets/ico/winter.png" alt="" width="24" height="24">Зимний акт</a><p class="group">Снаряжение</p><a href="/wiki/gear/"><img src="/assets/ico/gear.png" alt="" width="24" height="24">Редкое снаряжение</a><a href="/wiki/crafts/"><img src="/assets/ico/crafts.png" alt="" width="24" height="24">Крафты</a><a href="/wiki/machines/"><img src="/assets/ico/machines.png" alt="" width="24" height="24">Машины и молоты</a><a href="/wiki/structures/"><img src="/assets/ico/structures.png" alt="" width="24" height="24">Постройки</a><p class="group">Жизнь в мире</p><a href="/wiki/fishing/"><img src="/assets/ico/fishing.png" alt="" width="24" height="24">Рыбалка</a><a href="/wiki/villages/"><img src="/assets/ico/villages.png" alt="" width="24" height="24">Деревни</a><a href="/wiki/mechanics/"><img src="/assets/ico/mechanics.png" alt="" width="24" height="24">Механики</a></div></details><article class="window w-signs"><header class="scene"><i class="cloud signs"></i><h1 class="plate long">Команды и сервисы</h1></header><div class="table"><div class="sheet doc"><p class="lead">Здесь основные команды, полный список покажет /help.</p><nav class="toc" aria-label="На этой странице">
+  <a href="#vhod">Вход</a>
+  <a href="#menu">Меню и справка</a>
+  <a href="#sezon">Сезон</a>
+  <a href="#torgovlya">Торговля</a>
+  <a href="#obshchenie">Общение</a>
+  <a href="#igra">Игра</a>
+  <a href="#servisy">Сервисы</a>
+</nav>
+
+<h2 id="vhod">Вход и аккаунт</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Команда</th><th>Что делает</th></tr></thead>
+    <tbody>
+      <tr><td><code>/reg пароль пароль</code></td><td>Регистрация при первом входе. Короткий вариант <code>/register</code>.</td></tr>
+      <tr><td><code>/login пароль</code></td><td>Вход. Короткий вариант <code>/l</code>.</td></tr>
+      <tr><td><code>/changepassword старый новый</code></td><td>Смена пароля. Также <code>/cp</code>.</td></tr>
+      <tr><td><code>/logout</code></td><td>Выйти из аккаунта, не отключаясь.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="menu">Меню и справка</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Команда</th><th>Что делает</th></tr></thead>
+    <tbody>
+      <tr><td><code>/menu</code></td><td>Главное меню сервера.</td></tr>
+      <tr><td><code>/guide</code></td><td>Справочник по механикам.</td></tr>
+      <tr><td><code>/kakigrat</code></td><td>Как начать играть.</td></tr>
+      <tr><td><code>/rules</code></td><td>Правила сервера.</td></tr>
+      <tr><td><code>/help</code></td><td>Список доступных команд.</td></tr>
+      <tr><td><code>/sb</code></td><td>Спрятать или показать панель справа.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="sezon">Сезон</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Команда</th><th>Что делает</th></tr></thead>
+    <tbody>
+      <tr><td><code>/calendar</code></td><td>Что и когда откроется. Подробно об этом в разделе <a href="/wiki/season/">«Сезон и события»</a>.</td></tr>
+      <tr><td><code>/pass</code></td><td>Пропуск сезона и его награды.</td></tr>
+      <tr><td><code>/top</code></td><td>Таблица очков сезона.</td></tr>
+      <tr><td><code>/raid</code></td><td>Когда рейд бури. Во время сбора переносит на арену.</td></tr>
+      <tr><td><code>/starfall</code></td><td>Когда упадёт следующая звезда.</td></tr>
+      <tr><td><code>/podzemelya</code></td><td>Где входы в <a href="/wiki/dungeons/">подземелья</a> и какое у вас лучшее время.</td></tr>
+      <tr><td><code>/kuznya</code></td><td>Где <a href="/wiki/bosses/#plavilshchik">кузня Плавильщика</a> и кто победил его быстрее всех.</td></tr>
+      <tr><td><code>/titles</code></td><td>Ваши титулы.</td></tr>
+      <tr><td><code>/vote</code></td><td>Сайты для голосования. Жетоны тратят в <code>/voteshop</code>.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="torgovlya">Торговля</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Команда</th><th>Что делает</th></tr></thead>
+    <tbody>
+      <tr><td><code>/bal</code></td><td>Сколько у вас <a href="/wiki/posad/#yantar">янтаря</a>. Передать другому: <code>/pay ник сколько</code>.</td></tr>
+      <tr><td><code>/posad</code></td><td>Где посад и есть ли свободные лавки.</td></tr>
+      <tr><td><code>/lavki</code></td><td>Товары всех лавок посада.</td></tr>
+      <tr><td><code>/orders</code></td><td>Доска заказов. Свой заказ: <code>/orders new сколько награда</code>.</td></tr>
+      <tr><td><code>/yamshik</code></td><td>Позвать ямщика от своего сторожевого огня.</td></tr>
+      <tr><td><code>/fair</code></td><td>Что сегодня на ярмарке. Паспорт открывает <code>/fair passport</code>.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="obshchenie">Общение</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Команда</th><th>Что делает</th></tr></thead>
+    <tbody>
+      <tr><td><code>/msg ник текст</code></td><td>Личное сообщение. Также <code>/tell</code> и <code>/w</code>.</td></tr>
+      <tr><td><code>/r текст</code></td><td>Ответить на последнее личное сообщение.</td></tr>
+      <tr><td><code>/friend add ник</code></td><td>Предложить дружбу. <code>/friend</code> покажет, кто из друзей в игре и в какой стороне.</td></tr>
+      <tr><td><code>/friend code</code></td><td>Код, по которому друг-новичок выйдет из заставы прямо к вашему огню.</td></tr>
+      <tr><td><code>/me действие</code></td><td>Сообщение от третьего лица.</td></tr>
+      <tr><td><code>/ignore ник</code></td><td>Не получать сообщения от игрока.</td></tr>
+      <tr><td><code>/helpop текст</code></td><td>Сообщение администрации.</td></tr>
+      <tr><td><code>/list</code></td><td>Кто сейчас на сервере.</td></tr>
+      <tr><td><code>/afk</code></td><td>Отметить себя отошедшим.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="igra">Игра</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Команда</th><th>Что делает</th></tr></thead>
+    <tbody>
+      <tr><td><code>/quests</code></td><td><a href="/wiki/quests/">Задания</a>. Награды, которые не влезли в инвентарь, ждут в <code>/stash</code>.</td></tr>
+      <tr><td><code>/skills</code></td><td><a href="/wiki/skills/">Навыки</a>. У каждого навыка своя команда, например <code>/mining</code>.</td></tr>
+      <tr><td><code>/trust ник</code></td><td>Пустить друга на <a href="/wiki/claims/">участок</a>. Там же остальные команды для участков.</td></tr>
+      <tr><td><code>/graves</code></td><td>Ваши <a href="/wiki/claims/#mogila">могилы</a>.</td></tr>
+      <tr><td><code>/pvp</code></td><td>Включить или выключить <a href="/wiki/claims/#boi">бои с игроками</a>.</td></tr>
+      <tr><td><code>/mark set имя</code></td><td>Поставить метку, до пяти штук. <code>/mark имя</code> покажет дорогу, <code>/mark list</code> перечислит все метки.</td></tr>
+      <tr><td><code>/emf gui</code></td><td><a href="/wiki/fishing/">Рыбалка</a>: <code>/emf journal</code>, <code>/emf next</code>, <code>/emf top</code>.</td></tr>
+      <tr><td><code>/zip</code></td><td><a href="/wiki/crafts/#backpacks">Рюкзаки</a>: <code>/zip link</code>, <code>/zip pickup</code>, <code>/zip type</code>.</td></tr>
+      <tr><td><code>/sit</code>, <code>/lay</code>, <code>/crawl</code></td><td><a href="/wiki/mechanics/">Позы</a>, а также <code>/spin</code>, <code>/bellyflop</code>, <code>/layback</code>.</td></tr>
+      <tr><td><code>/ping</code></td><td>Ваш пинг. <code>/pingdisplay</code> включает постоянный показ.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="servisy">Сервисы</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Сервис</th><th>Как пользоваться</th></tr></thead>
+    <tbody>
+      <tr><td>Карта мира</td><td>Открывается в браузере, <a href="http://solocraft.dat.gg:17170" rel="noopener">solocraft.dat.gg:17170</a>. На ней есть верхний мир, Незер и Край, игроки отмечены.</td></tr>
+      <tr><td>Голосовой чат</td><td>Мод Simple Voice Chat. Слышно тех, кто рядом, есть группы. Настройки открывает <code>/voicechat</code>.</td></tr>
+      <tr><td>Скины</td><td><code>/skin</code> ставит скин по нику или из меню <code>/skins</code>.</td></tr>
+      <tr><td>Discord</td><td><code>/discord</code> даёт ссылку на наш сервер. Привязывать аккаунт не обязательно.</td></tr>
+      <tr><td>Сообщить об ошибке</td><td><code>/bugreport</code> для ошибок, там есть выбор категории. Коротко <code>/br</code>.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<figure class="shots"><div class="gallery"><a href="/assets/img/gallery/web-map/01.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/web-map/01.jpg" alt="Карта мира в браузере: снимок 1" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/web-map/02.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/web-map/02.jpg" alt="Карта мира в браузере: снимок 2" width="1280" height="725" loading="lazy"></a><a href="/assets/img/gallery/web-map/03.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/web-map/03.jpg" alt="Карта мира в браузере: снимок 3" width="1280" height="733" loading="lazy"></a><a href="/assets/img/gallery/web-map/04.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/web-map/04.jpg" alt="Карта мира в браузере: снимок 4" width="1280" height="729" loading="lazy"></a></div><figcaption>Карта мира в браузере, снимки BlueColored</figcaption></figure>
+<figure class="shots"><div class="gallery"><a href="/assets/img/gallery/voice/01.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/voice/01.jpg" alt="Голосовой чат: снимок 1" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/voice/02.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/voice/02.jpg" alt="Голосовой чат: снимок 2" width="1280" height="720" loading="lazy"></a></div><figcaption>Голосовой чат, снимки BreadLoaf, henkelmax</figcaption></figure>
+<figure class="shots"><div class="gallery"><a href="/assets/img/gallery/skins/01.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/skins/01.jpg" alt="Выбор скина: снимок 1" width="854" height="480" loading="lazy"></a></div><figcaption>Выбор скина, снимки knat, AlexProgrammerDE, Th3Tr0LLeR, McLive, DoNotSpamPls</figcaption></figure>
+
+<div class="note">
+  <p>Команд <strong>/home</strong>, <strong>/spawn</strong>, <strong>/tpa</strong>, <strong>/warp</strong>, <strong>/rtp</strong> и <strong>/kit</strong> на сервере нет и не будет.</p>
+</div>
+</div></div></article></main></div>
+
+<footer class="foot"><div class="in">
+  <nav aria-label="Ссылки внизу страницы"><a href="/start/">Как начать</a><a href="/wiki/">Вики</a><a href="/rules/">Правила</a><a href="/changelog/">Изменения</a><a href="http://solocraft.dat.gg:17170" rel=noopener>Карта мира</a><a href="/privacy/">Конфиденциальность</a><a href="/authors/">Авторы</a><a href="https://vk.ru/solocraft_mc" rel=noopener>ВКонтакте</a><a href="https://discord.gg/ZYMVwPHPAq" rel=noopener>Discord</a></nav>
+  <p>SoloCraft, сервер Minecraft 26.3 на Java. Не связан с Mojang и Microsoft. Текстуры предметов принадлежат Mojang.</p>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

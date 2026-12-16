@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Большое обновление — SoloCraft</title>
+<meta name="description" content="Обновление SoloCraft 1.0.0: задания, навыки, боссы, редкое снаряжение, умные мобы, деревни и изменения баланса.">
+<meta name="theme-color" content="#f5f3ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoloCraft">
+<meta property="og:title" content="Большое обновление — SoloCraft">
+<meta property="og:description" content="Обновление SoloCraft 1.0.0: задания, навыки, боссы, редкое снаряжение, умные мобы, деревни и изменения баланса.">
+<meta property="og:image" content="https://solocraftmc.uk/assets/img/cards/update-1.0.0.png">
+<link rel="canonical" href="https://solocraftmc.uk/changelog/1.0.0/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/img/icon.png">
+<link rel="alternate" hreflang="ru" href="https://solocraftmc.uk/changelog/1.0.0/">
+<link rel="alternate" hreflang="uk" href="https://solocraftmc.uk/uk/changelog/1.0.0/">
+<link rel="alternate" hreflang="be" href="https://solocraftmc.uk/be/changelog/1.0.0/">
+<link rel="alternate" hreflang="en" href="https://solocraftmc.uk/en/changelog/1.0.0/">
+<link rel="alternate" hreflang="pl" href="https://solocraftmc.uk/pl/changelog/1.0.0/">
+<link rel="alternate" hreflang="x-default" href="https://solocraftmc.uk/changelog/1.0.0/">
+<script>(function(){var L=["uk", "be", "en", "pl"],K="solocraft-lang",s;try{s=window.localStorage}catch(e){return}document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[hreflang]");if(a){try{s.setItem(K,a.getAttribute("hreflang"))}catch(e){}}},true);var p=location.pathname;if(p==="/404"||L.indexOf(p.split("/")[1])>=0)return;var want=null;try{want=s.getItem(K)}catch(e){}if(!want){var list=navigator.languages||[navigator.language||""];for(var i=0;i<list.length&&!want;i++){var c=String(list[i]).toLowerCase().split("-")[0];if(c==="ru")want="ru";else if(L.indexOf(c)>=0)want=c}want=want||"ru";try{s.setItem(K,want)}catch(e){}}if(want==="ru")return;location.replace("/"+want+p+location.search+location.hash)})();</script>
+<link rel="preload" href="/assets/fonts/plex-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/win/windows.css">
+</head>
+<body>
+
+<a class="skip" href="#main">К содержанию</a>
+<header class="top"><div class="in">
+  <a class="brand" href="/"><img src="/assets/brand/mark.webp" alt="" width="42" height="38">SoloCraft</a>
+  <nav aria-label="Основное меню"><a href="/start/">Как начать</a><a href="/wiki/season/">Сезон</a><a href="/wiki/">Вики</a><a href="/rules/">Правила</a><a href="/changelog/" aria-current="page">Изменения</a></nav>
+  <span class="grow"></span>
+  <details class="lang"><summary aria-label="Язык">Русский</summary><div><a href="/changelog/1.0.0/" hreflang="ru" lang="ru" aria-current="true">Русский</a><a href="/uk/changelog/1.0.0/" hreflang="uk" lang="uk">Українська</a><a href="/be/changelog/1.0.0/" hreflang="be" lang="be">Беларуская</a><a href="/en/changelog/1.0.0/" hreflang="en" lang="en">English</a><a href="/pl/changelog/1.0.0/" hreflang="pl" lang="pl">Polski</a></div></details>
+  <button class="address" type="button" data-copy="solocraft.dat.gg" data-done="скопировано"><span>solocraft.dat.gg</span><small>скопировать</small></button>
+  <details class="burger"><summary>Меню</summary><div><a href="/start/">Как начать</a><a href="/wiki/season/">Сезон</a><a href="/wiki/">Вики</a><a href="/rules/">Правила</a><a href="/changelog/" aria-current="page">Изменения</a><div class="langs"><a href="/changelog/1.0.0/" hreflang="ru" lang="ru" aria-current="true">Русский</a><a href="/uk/changelog/1.0.0/" hreflang="uk" lang="uk">Українська</a><a href="/be/changelog/1.0.0/" hreflang="be" lang="be">Беларуская</a><a href="/en/changelog/1.0.0/" hreflang="en" lang="en">English</a><a href="/pl/changelog/1.0.0/" hreflang="pl" lang="pl">Polski</a></div></div></details>
+</div></header>
+<main id="main" class="shell solo"><article class="window w-orders"><header class="scene"><h1 class="plate long">Большое обновление</h1></header><div class="table"><div class="sheet doc"><p class="lead">Сервер переработан почти целиком. Здесь записано, каким он стал в сентябре.</p><p class="muted">Это запись о прошлом сезоне. Как всё устроено сейчас, написано в <a href="/wiki/">вики</a>.</p><h2>Мир</h2>
+<ul>
+  <li>Горы стали выше, долины глубже, берега и русла рек разнообразнее. Все обычные постройки игры остались.</li>
+  <li>Граница мира 20 000 × 20 000 блоков, в Незере 2 500 × 2 500.</li>
+  <li>Добавлены времена года и температура. На холоде вы замедляетесь и мёрзнете, в жару быстрее хочется есть.</li>
+</ul>
+
+<h2>Задания и навыки</h2>
+<ul>
+  <li>Каждую полночь приходят три ежедневных задания, в ночь на понедельник три еженедельных.</li>
+  <li>Постоянные задания собраны в три цепочки, это добыча, бой и путешествия.</li>
+  <li>За задания растёт уровень. За уровни дают железо, алмазы, обсидиан и золото.</li>
+  <li>11 навыков растут сами по ходу игры и добавляют здоровье, силу, стойкость и удачу.</li>
+  <li>8 способностей тратят ману. «Лесоповал» срубает дерево целиком, «Комбайнер» пересаживает урожай.</li>
+  <li>В меню достижений появилась вкладка SoloCraft с целями. Наград за них нет.</li>
+</ul>
+
+<h2>Боссы и снаряжение</h2>
+<ul>
+  <li>У сервера появились свои боссы. Лютый вожак ходит в верхнем мире, Пепельный владыка в Незере, Страж пустоты в Краю. Добыча с них падает, только если рядом был игрок.</li>
+  <li>Раз в 30–55 минут рядом с кем-то из игроков появляется блуждающий босс. С него может выпасть редкое снаряжение.</li>
+  <li>Редкое снаряжение падает с мобов и лежит в сундуках. У него бывают перки и гнёзда под самоцветы.</li>
+  <li>Добавлены арканное долото, тайная библиотека, стол арканного расщепления, арканные тома и чародейский фонарь.</li>
+  <li>С зомби, крипера, скелета и пиглина в трёх случаях из ста падает голова.</li>
+</ul>
+
+<h2>Мобы и деревни</h2>
+<ul>
+  <li>Зомби заходят с флангов, скелеты держат дистанцию, разбойники ходят строем.</li>
+  <li>Появились криперы-громилы, ядовитые зомби, фантомы-похитители, пауки с паутиной, лучники с телепортом, мумии со свитой и визер-рыцари.</li>
+  <li>Жители прятались, работали и разговаривали, у деревни был староста. Это отключено в <a href="/changelog/1.0.1/">1.0.1</a>.</li>
+  <li>Жителя можно перенести в пустом ведре.</li>
+</ul>
+
+<h2>Механики</h2>
+<ul>
+  <li>Лодку и вагонетку поднимают правой кнопкой с зажатым Shift. Мотыга собирает и пересаживает урожай.</li>
+  <li>Можно бросать паутину, огненные заряды, сгустки слизи и другие предметы.</li>
+  <li>Появились рюкзаки трёх размеров, их собирают на верстаке.</li>
+  <li>Можно сесть, лечь и ползти. За это отвечают <code>/sit</code>, <code>/lay</code>, <code>/crawl</code>, <code>/spin</code>, <code>/bellyflop</code> и <code>/layback</code>.</li>
+  <li>Добавлены меню <code>/menu</code>, справочник <code>/guide</code>, скины <code>/skin</code>, сообщения об ошибках <code>/bugreport</code>, карта мира в браузере и голосовой чат.</li>
+</ul>
+
+<h2>Баланс</h2>
+<ul>
+  <li>Навыки добавляют вдвое меньше. При 30 уровне всех навыков выходит около 16 сердец, раньше было 25.</li>
+  <li>Площадная копка ограничена областью 5 × 5.</li>
+  <li>Листва и шерсть больше не смягчают падение, горящие зомби снова поджигают.</li>
+  <li>Примерно после десяти пойманных рыб сервер проверяет, что рыбачит человек.</li>
+  <li>Убраны перк, возвращающий предмет после смерти, летающие ботинки и летающая лошадь, переносной эндер-сундук и разбор инструментов в верстаке.</li>
+</ul>
+<p class="muted">Обновление 1.0.0, 14 сентября 2026. <a href="/changelog/">Все изменения</a></p></div></div></article></main>
+
+<footer class="foot"><div class="in">
+  <nav aria-label="Ссылки внизу страницы"><a href="/start/">Как начать</a><a href="/wiki/">Вики</a><a href="/rules/">Правила</a><a href="/changelog/">Изменения</a><a href="http://solocraft.dat.gg:17170" rel=noopener>Карта мира</a><a href="/privacy/">Конфиденциальность</a><a href="/authors/">Авторы</a><a href="https://vk.ru/solocraft_mc" rel=noopener>ВКонтакте</a><a href="https://discord.gg/ZYMVwPHPAq" rel=noopener>Discord</a></nav>
+  <p>SoloCraft, сервер Minecraft 26.3 на Java. Не связан с Mojang и Microsoft. Текстуры предметов принадлежат Mojang.</p>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

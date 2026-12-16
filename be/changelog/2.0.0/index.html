@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="be">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Новы сезон — SoloCraft</title>
+<meta name="description" content="Абнаўленне SoloCraft 2.0.0: новы свет, уваход без заяўкі, застава і пасад, кірмаш, рэйд на Уладара буры, бурштын, участкі, машыны і молаты. Толькі Java.">
+<meta name="theme-color" content="#f5f3ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoloCraft">
+<meta property="og:title" content="Новы сезон — SoloCraft">
+<meta property="og:description" content="Абнаўленне SoloCraft 2.0.0: новы свет, уваход без заяўкі, застава і пасад, кірмаш, рэйд на Уладара буры, бурштын, участкі, машыны і молаты. Толькі Java.">
+<meta property="og:image" content="https://solocraftmc.uk/assets/img/cards/update-2.0.0-be.png">
+<link rel="canonical" href="https://solocraftmc.uk/be/changelog/2.0.0/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/img/icon.png">
+<link rel="alternate" hreflang="ru" href="https://solocraftmc.uk/changelog/2.0.0/">
+<link rel="alternate" hreflang="uk" href="https://solocraftmc.uk/uk/changelog/2.0.0/">
+<link rel="alternate" hreflang="be" href="https://solocraftmc.uk/be/changelog/2.0.0/">
+<link rel="alternate" hreflang="en" href="https://solocraftmc.uk/en/changelog/2.0.0/">
+<link rel="alternate" hreflang="pl" href="https://solocraftmc.uk/pl/changelog/2.0.0/">
+<link rel="alternate" hreflang="x-default" href="https://solocraftmc.uk/changelog/2.0.0/">
+<script>(function(){var L=["uk", "be", "en", "pl"],K="solocraft-lang",s;try{s=window.localStorage}catch(e){return}document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[hreflang]");if(a){try{s.setItem(K,a.getAttribute("hreflang"))}catch(e){}}},true);var p=location.pathname;if(p==="/404"||L.indexOf(p.split("/")[1])>=0)return;var want=null;try{want=s.getItem(K)}catch(e){}if(!want){var list=navigator.languages||[navigator.language||""];for(var i=0;i<list.length&&!want;i++){var c=String(list[i]).toLowerCase().split("-")[0];if(c==="ru")want="ru";else if(L.indexOf(c)>=0)want=c}want=want||"ru";try{s.setItem(K,want)}catch(e){}}if(want==="ru")return;location.replace("/"+want+p+location.search+location.hash)})();</script>
+<link rel="preload" href="/assets/fonts/plex-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/win/windows.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Да зместу</a>
+<header class="top"><div class="in">
+  <a class="brand" href="/be/"><img src="/assets/brand/mark.webp" alt="" width="42" height="38">SoloCraft</a>
+  <nav aria-label="Галоўнае меню"><a href="/be/start/">Як пачаць</a><a href="/be/wiki/season/">Сезон</a><a href="/be/wiki/">Вікі</a><a href="/be/rules/">Правілы</a><a href="/be/changelog/" aria-current="page">Змены</a></nav>
+  <span class="grow"></span>
+  <details class="lang"><summary aria-label="Мова">Беларуская</summary><div><a href="/changelog/2.0.0/" hreflang="ru" lang="ru">Русский</a><a href="/uk/changelog/2.0.0/" hreflang="uk" lang="uk">Українська</a><a href="/be/changelog/2.0.0/" hreflang="be" lang="be" aria-current="true">Беларуская</a><a href="/en/changelog/2.0.0/" hreflang="en" lang="en">English</a><a href="/pl/changelog/2.0.0/" hreflang="pl" lang="pl">Polski</a></div></details>
+  <button class="address" type="button" data-copy="solocraft.dat.gg" data-done="скапіявана"><span>solocraft.dat.gg</span><small>скапіяваць</small></button>
+  <details class="burger"><summary>Меню</summary><div><a href="/be/start/">Як пачаць</a><a href="/be/wiki/season/">Сезон</a><a href="/be/wiki/">Вікі</a><a href="/be/rules/">Правілы</a><a href="/be/changelog/" aria-current="page">Змены</a><div class="langs"><a href="/changelog/2.0.0/" hreflang="ru" lang="ru">Русский</a><a href="/uk/changelog/2.0.0/" hreflang="uk" lang="uk">Українська</a><a href="/be/changelog/2.0.0/" hreflang="be" lang="be" aria-current="true">Беларуская</a><a href="/en/changelog/2.0.0/" hreflang="en" lang="en">English</a><a href="/pl/changelog/2.0.0/" hreflang="pl" lang="pl">Polski</a></div></div></details>
+</div></header>
+<main id="main" class="shell solo"><article class="window w-orders"><header class="scene"><h1 class="plate">Новы сезон</h1></header><div class="table"><div class="sheet doc"><p class="lead">Мы пачалі сервер нанова. Стары свет ляжыць у архіве, новы адкрываецца часткамі трынаццаць тыдняў.</p><h2 id="vhod">Уваход</h2>
+<ul>
+  <li>Заяўка, белы спіс і прывязка Discord больш не патрэбныя. Каб зайсці, хопіць <a href="/be/start/">адраса і пароля</a>.</li>
+  <li>Сервер працуе толькі на Java, версія 26.3. Bedrock зачынены, бо не ўмее паказваць сваіх мобаў, вокны і машыны.</li>
+  <li>Набор тэкстур цяпер абавязковы, важыць каля 10 МБ і прыходзіць сам.</li>
+</ul>
+
+<h2 id="mir">Свет</h2>
+<ul>
+  <li>Новы верхні свет памерам 4 000 × 4 000 блокаў. У ім 95 новых біёмаў і больш за <a href="/be/wiki/places/">трыста відаў пабудоў</a>.</li>
+  <li>Нэдар адкрыецца 21 снежня 2026, Энд 1 лютага 2027. Мяжа таксама будзе расці, усе даты ёсць у <a href="/be/wiki/season/#kalendar">календары</a>.</li>
+  <li>Навічкі з’яўляюцца на <a href="/be/wiki/posad/#zastava">заставе</a>, а не ў выпадковым лесе. З сябрам можна выйсці праз адны вароты або па кодзе.</li>
+  <li>Дом зачыняе <a href="/be/wiki/claims/">участак</a>, а рэчы пасля смерці чакаюць у магіле тры гадзіны.</li>
+</ul>
+
+<h2 id="sobytiya">Падзеі</h2>
+<ul>
+  <li>На кожны дзень тыдня прызначана <a href="/be/wiki/season/#raspisanie">свая падзея</a>. Гэта зоркапад, вялікае паляванне, рэйд і скачкі.</li>
+  <li>У сервера з’явіўся агульны бос, <a href="/be/wiki/season/#reyd">Уладар буры</a>, са сваёй мадэллю і арэнай.</li>
+  <li>Па выхадных адкрыты <a href="/be/wiki/posad/#yarmarka">кірмаш</a>. Там скачкі, стрэльбішча, слуп, кузня, карусель, Пятрушка і баі мяшкамі.</li>
+  <li>За справы даюць <a href="/be/wiki/season/#ochki">ачкі сезона</a>, за ачкі адкрываюцца пяцьдзясят ступеняў бясплатнага пропуска.</li>
+</ul>
+
+<h2 id="torgovlya">Гандаль</h2>
+<ul>
+  <li>З’явілася манета <a href="/be/wiki/posad/#yantar">бурштын</a>. Яна прыходзіць разам з ачкамі, за грошы яе не прадаюць.</li>
+  <li>У <a href="/be/wiki/posad/#posad">пасадзе</a> здаюць крамы, вараць квас і возяць дадому. Сваю краму можна адкрыць і шыльдачкай на куфры.</li>
+  <li>Гандляр, каваль і дошка заказаў стаяць на заставе.</li>
+</ul>
+
+<h2 id="tehnika">Тэхніка</h2>
+<ul>
+  <li><a href="/be/wiki/machines/">Машыны, кабелі, кар’ер і джэтпакі</a> працуюць без усталёўкі модаў.</li>
+  <li>Чатырнаццаць молатаў ламаюць пароду пляцоўкай 3 × 3.</li>
+</ul>
+
+<h2 id="balans">Зменена</h2>
+<ul>
+  <li><a href="/be/wiki/mobs/#slozhnost">Мобы</a> на верхніх ступенях сталі мякчэйшыя. На пятай здароўя ў іх у 1,4 раза больш за звычайнае, а было ў 2,6.</li>
+  <li><a href="/be/wiki/mobs/#kleymo">Кляймо</a> цяпер паскарае ачкі сезона, да двух разоў на трэцім.</li>
+  <li>Перкі <a href="/be/wiki/mechanics/#koroli">каралёў</a> аслабляюць удары племені, а не адвучваюць яго нападаць. Каралёў варта клікаць і дзеля рога буры.</li>
+  <li><a href="/be/wiki/mechanics/#osada">Аблогі</a> прыходзяць і да агню першай ступені, а сцены загон праломвае.</li>
+  <li>Іменны звер выходзіць раз на чатыры гадзіны, а не раз на двое сутак. Трафей атрымліваюць усе, хто біўся.</li>
+  <li>Блукаючыя босы ходзяць да кожнага гульца па яго ўласным лічыльніку.</li>
+  <li><a href="/be/rules/">Правілаў</a> стала сем замест пятнаццаці. Баі паміж гульцамі ідуць толькі па згодзе, праз <code>/pvp</code>.</li>
+</ul>
+
+<h2 id="znat">Што трэба ведаць</h2>
+<ul>
+  <li>Пабудовы, рэчы і навыкі мінулага сезона не пераносяцца.</li>
+  <li>Напісаць адміністрацыі можна <a href="https://vk.ru/solocraft_mc" rel="noopener">ВКантакце</a>, камандай <code>/helpop</code> у гульні або ў <a href="https://discord.gg/ZYMVwPHPAq" rel="noopener">Discord</a>.</li>
+</ul>
+<p class="muted">Абнаўленне 2.0.0, 14 снежня 2026. <a href="/be/changelog/">Усе змены</a></p></div></div></article></main>
+
+<footer class="foot"><div class="in">
+  <nav aria-label="Спасылкі ўнізе старонкі"><a href="/be/start/">Як пачаць</a><a href="/be/wiki/">Вікі</a><a href="/be/rules/">Правілы</a><a href="/be/changelog/">Змены</a><a href="http://solocraft.dat.gg:17170" rel=noopener>Мапа свету</a><a href="/be/privacy/">Прыватнасць</a><a href="/be/authors/">Аўтары</a><a href="https://vk.ru/solocraft_mc" rel=noopener>ВКантакце</a><a href="https://discord.gg/ZYMVwPHPAq" rel=noopener>Discord</a></nav>
+  <p>SoloCraft, сервер Minecraft 26.3 на Java. Не звязаны з Mojang і Microsoft. Тэкстуры прадметаў належаць Mojang.</p>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

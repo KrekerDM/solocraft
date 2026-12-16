@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mechaniki — SoloCraft</title>
+<meta name="description" content="Drobne zmiany w grze na SoloCraft: zbieranie łódek i wagoników, sprytna kopaczka, przedmioty do rzucania, leje filtrujące, historia przedmiotów, plecaki i pozy.">
+<meta name="theme-color" content="#f5f3ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoloCraft">
+<meta property="og:title" content="Mechaniki — SoloCraft">
+<meta property="og:description" content="Drobne zmiany w grze na SoloCraft: zbieranie łódek i wagoników, sprytna kopaczka, przedmioty do rzucania, leje filtrujące, historia przedmiotów, plecaki i pozy.">
+<meta property="og:image" content="https://solocraftmc.uk/assets/brand/card.jpg">
+<link rel="canonical" href="https://solocraftmc.uk/pl/wiki/mechanics/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/img/icon.png">
+<link rel="alternate" hreflang="ru" href="https://solocraftmc.uk/wiki/mechanics/">
+<link rel="alternate" hreflang="uk" href="https://solocraftmc.uk/uk/wiki/mechanics/">
+<link rel="alternate" hreflang="be" href="https://solocraftmc.uk/be/wiki/mechanics/">
+<link rel="alternate" hreflang="en" href="https://solocraftmc.uk/en/wiki/mechanics/">
+<link rel="alternate" hreflang="pl" href="https://solocraftmc.uk/pl/wiki/mechanics/">
+<link rel="alternate" hreflang="x-default" href="https://solocraftmc.uk/wiki/mechanics/">
+<script>(function(){var L=["uk", "be", "en", "pl"],K="solocraft-lang",s;try{s=window.localStorage}catch(e){return}document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[hreflang]");if(a){try{s.setItem(K,a.getAttribute("hreflang"))}catch(e){}}},true);var p=location.pathname;if(p==="/404"||L.indexOf(p.split("/")[1])>=0)return;var want=null;try{want=s.getItem(K)}catch(e){}if(!want){var list=navigator.languages||[navigator.language||""];for(var i=0;i<list.length&&!want;i++){var c=String(list[i]).toLowerCase().split("-")[0];if(c==="ru")want="ru";else if(L.indexOf(c)>=0)want=c}want=want||"ru";try{s.setItem(K,want)}catch(e){}}if(want==="ru")return;location.replace("/"+want+p+location.search+location.hash)})();</script>
+<link rel="preload" href="/assets/fonts/plex-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/win/windows.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Przejdź do treści</a>
+<header class="top"><div class="in">
+  <a class="brand" href="/pl/"><img src="/assets/brand/mark.webp" alt="" width="42" height="38">SoloCraft</a>
+  <nav aria-label="Menu główne"><a href="/pl/start/">Jak zacząć</a><a href="/pl/wiki/season/">Sezon</a><a href="/pl/wiki/" aria-current="page">Wiki</a><a href="/pl/rules/">Zasady</a><a href="/pl/changelog/">Zmiany</a></nav>
+  <span class="grow"></span>
+  <details class="lang"><summary aria-label="Język">Polski</summary><div><a href="/wiki/mechanics/" hreflang="ru" lang="ru">Русский</a><a href="/uk/wiki/mechanics/" hreflang="uk" lang="uk">Українська</a><a href="/be/wiki/mechanics/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/mechanics/" hreflang="en" lang="en">English</a><a href="/pl/wiki/mechanics/" hreflang="pl" lang="pl" aria-current="true">Polski</a></div></details>
+  <button class="address" type="button" data-copy="solocraft.dat.gg" data-done="skopiowano"><span>solocraft.dat.gg</span><small>kopiuj</small></button>
+  <details class="burger"><summary>Menu</summary><div><a href="/pl/start/">Jak zacząć</a><a href="/pl/wiki/season/">Sezon</a><a href="/pl/wiki/" aria-current="page">Wiki</a><a href="/pl/rules/">Zasady</a><a href="/pl/changelog/">Zmiany</a><div class="langs"><a href="/wiki/mechanics/" hreflang="ru" lang="ru">Русский</a><a href="/uk/wiki/mechanics/" hreflang="uk" lang="uk">Українська</a><a href="/be/wiki/mechanics/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/mechanics/" hreflang="en" lang="en">English</a><a href="/pl/wiki/mechanics/" hreflang="pl" lang="pl" aria-current="true">Polski</a></div></div></details>
+</div></header>
+<div class="shell"><aside class="side" aria-label="Działy wiki"><p class="group">Podstawy</p><a href="/pl/wiki/"><img src="/assets/ico/wiki.png" alt="" width="24" height="24">Przegląd</a><a href="/pl/wiki/season/"><img src="/assets/ico/season.png" alt="" width="24" height="24">Sezon i wydarzenia</a><a href="/pl/wiki/posad/"><img src="/assets/ico/posad.png" alt="" width="24" height="24">Obóz, osada targowa i jarmark</a><a href="/pl/wiki/world/"><img src="/assets/ico/world.png" alt="" width="24" height="24">Świat i pory roku</a><a href="/pl/wiki/places/"><img src="/assets/ico/places.png" alt="" width="24" height="24">Nowe miejsca</a><a href="/pl/wiki/claims/"><img src="/assets/ico/claims.png" alt="" width="24" height="24">Działki, groby i PvP</a><a href="/pl/wiki/commands/"><img src="/assets/ico/commands.png" alt="" width="24" height="24">Komendy i usługi</a><a href="/pl/wiki/mining/"><img src="/assets/ico/mining.png" alt="" width="24" height="24">Wydobycie</a><p class="group">Rozwój</p><a href="/pl/wiki/quests/"><img src="/assets/ico/quests.png" alt="" width="24" height="24">Zadania</a><a href="/pl/wiki/skills/"><img src="/assets/ico/skills.png" alt="" width="24" height="24">Umiejętności</a><a href="/pl/wiki/goals/"><img src="/assets/ico/goals.png" alt="" width="24" height="24">Cele i trofea</a><p class="group">Zagrożenia</p><a href="/pl/wiki/mobs/"><img src="/assets/ico/mobs.png" alt="" width="24" height="24">Moby</a><a href="/pl/wiki/bosses/"><img src="/assets/ico/bosses.png" alt="" width="24" height="24">Bossowie</a><a href="/pl/wiki/dungeons/"><img src="/assets/ico/dungeons.png" alt="" width="24" height="24">Podziemia</a><a href="/pl/wiki/beasts/"><img src="/assets/ico/beasts.png" alt="" width="24" height="24">Zwierzęta i księga</a><a href="/pl/wiki/winter/"><img src="/assets/ico/winter.png" alt="" width="24" height="24">Akt zimowy</a><p class="group">Wyposażenie</p><a href="/pl/wiki/gear/"><img src="/assets/ico/gear.png" alt="" width="24" height="24">Rzadkie wyposażenie</a><a href="/pl/wiki/crafts/"><img src="/assets/ico/crafts.png" alt="" width="24" height="24">Receptury</a><a href="/pl/wiki/machines/"><img src="/assets/ico/machines.png" alt="" width="24" height="24">Maszyny i młoty</a><a href="/pl/wiki/structures/"><img src="/assets/ico/structures.png" alt="" width="24" height="24">Budowle</a><p class="group">Życie w świecie</p><a href="/pl/wiki/fishing/"><img src="/assets/ico/fishing.png" alt="" width="24" height="24">Wędkarstwo</a><a href="/pl/wiki/villages/"><img src="/assets/ico/villages.png" alt="" width="24" height="24">Wioski</a><a href="/pl/wiki/mechanics/" aria-current="page"><img src="/assets/ico/mechanics.png" alt="" width="24" height="24">Mechaniki</a></aside><main id="main"><details class="side-fold"><summary>Działy wiki</summary><div class="side"><p class="group">Podstawy</p><a href="/pl/wiki/"><img src="/assets/ico/wiki.png" alt="" width="24" height="24">Przegląd</a><a href="/pl/wiki/season/"><img src="/assets/ico/season.png" alt="" width="24" height="24">Sezon i wydarzenia</a><a href="/pl/wiki/posad/"><img src="/assets/ico/posad.png" alt="" width="24" height="24">Obóz, osada targowa i jarmark</a><a href="/pl/wiki/world/"><img src="/assets/ico/world.png" alt="" width="24" height="24">Świat i pory roku</a><a href="/pl/wiki/places/"><img src="/assets/ico/places.png" alt="" width="24" height="24">Nowe miejsca</a><a href="/pl/wiki/claims/"><img src="/assets/ico/claims.png" alt="" width="24" height="24">Działki, groby i PvP</a><a href="/pl/wiki/commands/"><img src="/assets/ico/commands.png" alt="" width="24" height="24">Komendy i usługi</a><a href="/pl/wiki/mining/"><img src="/assets/ico/mining.png" alt="" width="24" height="24">Wydobycie</a><p class="group">Rozwój</p><a href="/pl/wiki/quests/"><img src="/assets/ico/quests.png" alt="" width="24" height="24">Zadania</a><a href="/pl/wiki/skills/"><img src="/assets/ico/skills.png" alt="" width="24" height="24">Umiejętności</a><a href="/pl/wiki/goals/"><img src="/assets/ico/goals.png" alt="" width="24" height="24">Cele i trofea</a><p class="group">Zagrożenia</p><a href="/pl/wiki/mobs/"><img src="/assets/ico/mobs.png" alt="" width="24" height="24">Moby</a><a href="/pl/wiki/bosses/"><img src="/assets/ico/bosses.png" alt="" width="24" height="24">Bossowie</a><a href="/pl/wiki/dungeons/"><img src="/assets/ico/dungeons.png" alt="" width="24" height="24">Podziemia</a><a href="/pl/wiki/beasts/"><img src="/assets/ico/beasts.png" alt="" width="24" height="24">Zwierzęta i księga</a><a href="/pl/wiki/winter/"><img src="/assets/ico/winter.png" alt="" width="24" height="24">Akt zimowy</a><p class="group">Wyposażenie</p><a href="/pl/wiki/gear/"><img src="/assets/ico/gear.png" alt="" width="24" height="24">Rzadkie wyposażenie</a><a href="/pl/wiki/crafts/"><img src="/assets/ico/crafts.png" alt="" width="24" height="24">Receptury</a><a href="/pl/wiki/machines/"><img src="/assets/ico/machines.png" alt="" width="24" height="24">Maszyny i młoty</a><a href="/pl/wiki/structures/"><img src="/assets/ico/structures.png" alt="" width="24" height="24">Budowle</a><p class="group">Życie w świecie</p><a href="/pl/wiki/fishing/"><img src="/assets/ico/fishing.png" alt="" width="24" height="24">Wędkarstwo</a><a href="/pl/wiki/villages/"><img src="/assets/ico/villages.png" alt="" width="24" height="24">Wioski</a><a href="/pl/wiki/mechanics/" aria-current="page"><img src="/assets/ico/mechanics.png" alt="" width="24" height="24">Mechaniki</a></div></details><article class="window w-trader"><header class="scene"><i class="fx trader-0"></i><i class="fx trader-1"></i><h1 class="plate">Mechaniki</h1></header><div class="table"><div class="sheet doc"><p class="lead">Niewielkie zmiany, które oszczędzają czas, ale nie odbierają survivalu.</p><nav class="toc" aria-label="Sekcje">
+  <a href="#torgovec">Wędrujący handlarz</a>
+  <a href="#shrony">Skrytki i notatki</a>
+  <a href="#nakovalnya">Naprawa kowadła</a>
+  <a href="#ogon">Strażniczy ogień</a>
+  <a href="#doroga">Hak, lotnia i sanki</a>
+  <a href="#svyatilishche">Sanktuarium czarodziejskiej latarni</a>
+  <a href="#koroli">Królowie plemion</a>
+  <a href="#razgovor">Rozmowa z plemionami</a>
+  <a href="#tropa">Szlak królów</a>
+  <a href="#obereg">Pogrzebowy amulet</a>
+  <a href="#pyl">Zagęszczanie arkanowego pyłu</a>
+  <a href="#gubka">Szczęśliwa gąbka</a>
+  <a href="#zima">Zimowy śnieg</a>
+  <a href="#predmety">Przedmioty i bloki</a>
+  <a href="#metat">Przedmioty do rzucania</a>
+  <a href="#voronka">Lej filtrujący</a>
+  <a href="#istoriya">Historia przedmiotów</a>
+  <a href="#ryukzaki">Plecaki</a>
+  <a href="#pozy">Pozy</a>
+  <a href="#zashchita">Ochrona przed botami i cheatami</a>
+  <a href="#stash">Nieodebrane nagrody</a>
+  <a href="#zagovor">Zaklęcie</a>
+  <a href="#melochi">Drobiazgi i receptury</a>
+</nav>
+
+<h2 id="torgovec">Wędrujący handlarz</h2>
+<p>Handlarz stoi w <a href="/pl/wiki/posad/#zastava">obozie</a>, a raz na półtorej godziny przychodzi do ciebie sam. Pojawia się nieopodal, mówi, z której strony go szukać, i czeka około dwudziestu minut. Kliknij go, a otworzy się okno z trzema zleceniami.</p>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Zlecenie</th><th>Co trzeba zrobić</th></tr></thead>
+    <tbody>
+      <tr><td>«Привезти» (dostawa)</td><td>Przynieść materiały. Przedmioty przemianowane i zaklęte się nie liczą.</td></tr>
+      <tr><td>«Извести» (tępienie)</td><td>Zabić podaną liczbę mobów określonego rodzaju.</td></tr>
+      <tr><td>«Разведать» (zwiady)</td><td>Dojść do miejsca 400–900 bloków stąd — zapłata od razu na miejscu. Podpowiedzi idą nad paskiem szybkiego dostępu.</td></tr>
+    </tbody>
+  </table>
+</div>
+<ul>
+  <li>Płaci przedmiotami, a za każde zlecenie daje jeszcze 5 <a href="/pl/wiki/season/#ochki">punktów sezonu</a>.</li>
+  <li>Za dostawy płaci nie hojniej niż osadnicy. Taniego towaru (pszenica, węgiel) chce dziesiątki sztuk, rzadkiego — kilka.</li>
+  <li>Im więcej zleceń za tobą, tym poważniejsze zadania i tym lepsza zapłata.</li>
+  <li>Za dostawy i polowania rozlicza się u samego handlarza, zwiady są opłacane na miejscu. Zlecenia nie zmieniają się, dopóki nie odejdzie.</li>
+</ul>
+
+<h2 id="shrony">Skrytki i notatki</h2>
+<p>Z rzadka z zabitego potwora wypada «Мятая записка» (pomięta notatka) — nie częściej niż raz na dobę w grze. Weź ją do ręki i kliknij. Poznasz obce współrzędne, 200–800 bloków od miejsca znaleziska.</p>
+<ul>
+  <li>Teleportów nie ma, iść trzeba na piechotę. Im bliżej, tym wyraźniejsze podpowiedzi nad paskiem.</li>
+  <li>Na miejscu odkopuje się skrzynia, a przy niej para strażników — mocniejszych od zwykłych mobów.</li>
+  <li>W czyjejś budowli skrytka nie powstanie. Miejsce wybiera się na nietkniętym terenie.</li>
+  <li>Nowa notatka zmienia dawny cel, więc stare znalezisko niczego nie psuje.</li>
+</ul>
+
+<h2 id="nakovalnya">Naprawa kowadła</h2>
+<p>Kowadło w grze się niszczy i nie ma czym go naprawić. «Кузнечный молот» (młot kowalski) to zmienia. Uderzaj nim w uszkodzone kowadło <strong>w rytm</strong>, mniej więcej raz na sekundę.</p>
+<ul>
+  <li>Każde trafione uderzenie zjada żelazną sztabkę. Za szybko albo za wolno — sztabka przepada na darmo.</li>
+  <li>Pięć trafionych uderzeń podnosi kowadło o jeden stopień, dziesięć naprawia je do końca.</li>
+  <li>Jeśli ktoś cię trafi przy pracy, seria się zerwie — ale to, co już zrobione, zostaje.</li>
+  <li>Młot się nie psuje i nie przyjmuje zaklęć, a w walce bije słabo: to narzędzie.</li>
+</ul>
+
+<h3 id="perekovka">Przekuwanie wyposażenia</h3>
+<p>Tym samym młotem i w tym samym rytmie naprawia się zużyte wyposażenie. Przyklęknij i kliknij <strong>całe</strong> kowadło tym, co chcesz naprawić, trzymając młot gdzieś w ekwipunku.</p>
+<ul>
+  <li>Rzecz płaci własnym materiałem, żelazne żelazem, diamentowe diamentami, netherytowe sztabkami netherytu. Skóra, bruk, łuski żółwia i błony fantoma też idą.</li>
+  <li>Pięć trafionych uderzeń przywraca pełny zapas, po jednym materiale na uderzenie. Zgubiony rytm marnuje materiał.</li>
+  <li>Każde trafione uderzenie kosztuje trzy poziomy doświadczenia. Zwykłe kowadło po trzeciej czy czwartej naprawie pisze „za drogo” — tutaj takiego progu nie ma, ale i za darmo się nie naprawia.</li>
+  <li>Od pracy kowadło pęka, mniej więcej raz na osiem. Naprawia je ten sam młot.</li>
+</ul>
+<p><a href="/pl/wiki/crafts/#obnova">Przepis na młot</a></p>
+
+<h2 id="ogon">«Сторожевой огонь» (strażniczy ogień)</h2>
+<p>Postawiona latarnia nie pozwala potworom pojawiać się w pobliżu. Pierwszy stopień osłania 12 bloków, kliknięcie diamentem podnosi zasięg do 20, netherytowym złomem — do 32. Dwóch ogni nie da się postawić bliżej niż 48 bloków od siebie, więc tani mur z pierwszych stopni nie wyjdzie. Rozbijesz — dostaniesz z powrotem ten sam ogień ze swoim stopniem.</p>
+<div class="note">
+  <p>Spawnerów i przywołanych mobów ogień nie rusza. Farmy działają dalej.</p>
+</div>
+
+<h3 id="osada">Oblężenie ognia</h3>
+<p>Ogień zostaje zauważony. Najwyżej raz na dwie godziny wychodzi po niego oddział. Najpierw przychodzi ostrzeżenie ze stroną świata, po około półtorej minuty oddział staje z tej samej strony i idzie do lampionu.</p>
+<ul>
+  <li>Utrzymali się przy lampionie — stopień spada o jeden i trzeba go kupić na nowo. Ogień pierwszego stopnia przewracają. Podnieś lampion i postaw go jeszcze raz.</li>
+  <li>Odbijesz się — dostajesz diament, a za ogień trzeciego stopnia odłamek netherytu, i w każdym przypadku 15 <a href="/pl/wiki/season/#ochki">punktów sezonu</a>.</li>
+  <li>Ściany nie ratują. Oddział wybija przejście. Po oblężeniu bloki wracają na miejsce.</li>
+  <li>Oblężenie przychodzi tylko wtedy, gdy jesteś w grze i niedaleko swojego ognia. Pod twoją nieobecność nic się z ogniem nie stanie.</li>
+  <li>Oddział staje za kręgiem i wchodzi do środka. W środku nieczyste nadal się nie pojawiają.</li>
+  <li>Jeśli oddział nie dojdzie w dziesięć minut — odstępuje. Ani straty, ani płacy. Tak samo, jeśli rozniesie go woda. Płaci się tylko za zabitych.</li>
+</ul>
+
+<h2 id="doroga">Hak, lotnia i sanki</h2>
+<p>Teleportów do domu i do graczy na serwerze nie ma, są za to trzy rzeczy na drogę. Robi się je w stole rzemieślniczym, przepisy są już w jego książce.</p>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Rzecz</th><th>Z czego</th><th>Jak używać</th></tr></thead>
+    <tbody>
+      <tr><td>Hak z liną</td><td data-th="Z czego">3 sztabki żelaza i smycz</td><td data-th="Jak używać">Rzuć go na krawędź urwiska, a lina zawiśnie na 24 bloki w dół. Może się po niej wspiąć każdy. Jeszcze jedno naciśnięcie prawego przycisku ją zwija.</td></tr>
+      <tr><td>Lotnia</td><td data-th="Z czego">5 skór, 2 patyki i nić</td><td data-th="Jak używać">Skocz z wysokości i trzymaj prawy przycisk. Na sekundę lotnia przelatuje 12 bloków i opada o dwa, a nad ogniskiem sygnałowym się wznosi. Można ją pofarbować.</td></tr>
+      <tr><td>Sanki</td><td data-th="Z czego">3 deski, 2 sztabki żelaza i wełna</td><td data-th="Jak używać">Postaw je na śniegu i siadaj. Z ośnieżonej góry rozpędzają się do 65&nbsp;km/&#8288;h.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Za 300 bloków w górę po linie jest tytuł «Цепкие руки» (Pewny chwyt), za 3000 bloków na lotni «Вольная птица» (Wolny ptak), za 400 bloków na sankach bez zatrzymania «Быстрее ветра» (Szybciej niż wiatr).</p>
+<figure class="shots"><div class="gallery"><a href="/assets/img/gallery/travel/01.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/travel/01.jpg" alt="Lotnia i sanki: zrzut 1" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/travel/02.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/travel/02.jpg" alt="Lotnia i sanki: zrzut 2" width="1280" height="720" loading="lazy"></a></div><figcaption>Lotnia i sanki</figcaption></figure>
+
+<h2 id="svyatilishche">Sanktuarium czarodziejskiej latarni</h2>
+<p>«Чародейский фонарь» (czarodziejska latarnia) nie wpuszcza wędrujących bossów ani szczególnych stworzeń do chunka, w którym stoi. Teraz da się go rozsunąć na boki. Kliknij postawioną latarnię blokiem diamentu — sanktuarium wyrośnie do 32 bloków, a sztabką netherytu — do 48. Wszystko, co przekroczyło granicę, zawraca.</p>
+<p>Wytwarzanie wyszło drożej niż dawniej: cztery odłamki ametystu, dwa diamenty, dwie złote sztabki i latarnia. Rozbijesz latarnię — to, co wydałeś na ulepszenia, wypadnie obok, więc przenosiny nic nie kosztują.</p>
+
+<h2 id="koroli">Królowie plemion</h2>
+<p>Zrób <a href="/pl/wiki/crafts/#altar">«Жертвенник» (ołtarz)</a>, postaw go i kliknij z ofiarą w ręce. Ofiara decyduje o tym, kto przyjdzie, a jej liczba — jak silny będzie.</p>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Król</th><th>Podarunek według stopnia</th><th>Dwa atuty</th></tr></thead>
+    <tbody>
+      <tr><td><img class="i" src="/assets/img/mobs/zombie.png" alt="" width="24" height="24" loading="lazy">Король мертвецов (Król Umarłych)</td><td data-th="Podarunek według stopnia"><img class="i" src="/assets/img/items/rotten_flesh.png" alt="" width="20" height="20" loading="lazy">Zgniłe mięso, 16, 32, 64</td><td data-th="Dwa atuty">Zombie biją o ćwierć słabiej, i jeszcze o jedną trzecią</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/skeleton.png" alt="" width="24" height="24" loading="lazy">Костяной король (Kościany Król)</td><td data-th="Podarunek według stopnia"><img class="i" src="/assets/img/items/bone.png" alt="" width="20" height="20" loading="lazy">Kości, 16, 32, 64</td><td data-th="Dwa atuty">Strzały szkieletów słabsze o jedną trzecią, i jeszcze o jedną trzecią</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/spider.png" alt="" width="24" height="24" loading="lazy">Паучья матерь (Pajęcza Matka)</td><td data-th="Podarunek według stopnia"><img class="i" src="/assets/img/items/string.png" alt="" width="20" height="20" loading="lazy">Nić, 16, 32, 64</td><td data-th="Dwa atuty">Pająki biją o jedną trzecią słabiej, i jeszcze o jedną trzecią</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/creeper.png" alt="" width="24" height="24" loading="lazy">Король подрывников (Król Saperów)</td><td data-th="Podarunek według stopnia"><img class="i" src="/assets/img/items/gunpowder.png" alt="" width="20" height="20" loading="lazy">Proch strzelniczy, 12, 24, 48</td><td data-th="Dwa atuty">Wybuchy creeperów słabsze o jedną trzecią, wszystkie wybuchy o połowę</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/pillager.png" alt="" width="24" height="24" loading="lazy">Вожак мародёров (Przywódca Grabieżców)</td><td data-th="Podarunek według stopnia"><img class="i" src="/assets/img/items/emerald.png" alt="" width="20" height="20" loading="lazy">Szmaragdy, 8, 16, 32</td><td data-th="Dwa atuty">Grabieżcy biją o ćwierć słabiej, można z nimi rozmawiać</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/piglin.png" alt="" width="24" height="24" loading="lazy">Король пиглинов (Król Piglinów)</td><td data-th="Podarunek według stopnia"><img class="i" src="/assets/img/items/gold_ingot.png" alt="" width="20" height="20" loading="lazy">Złote sztabki, 12, 24, 48</td><td data-th="Dwa atuty">Piglini znoszą brak złota, można z nimi rozmawiać</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/drowned.png" alt="" width="24" height="24" loading="lazy">Король утопленников (Król Topielców)</td><td data-th="Podarunek według stopnia"><img class="i" src="/assets/img/items/copper_ingot.png" alt="" width="20" height="20" loading="lazy">Miedziane sztabki, 16, 32, 64</td><td data-th="Dwa atuty">Topielcy biją o ćwierć słabiej, i jeszcze o jedną trzecią, z trójzębami też</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/blaze.png" alt="" width="24" height="24" loading="lazy">Владыка пламени (Władca Płomieni)</td><td data-th="Podarunek według stopnia"><img class="i" src="/assets/img/items/blaze_powder.png" alt="" width="20" height="20" loading="lazy">Płonący proszek, 12, 24, 48</td><td data-th="Dwa atuty">Ogień i lawa o połowę słabsze, kule blaze'ów słabsze o jedną trzecią</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/wither_skeleton.png" alt="" width="24" height="24" loading="lazy">Иссохший король (Wyschnięty Król)</td><td data-th="Podarunek według stopnia"><img class="i" src="/assets/img/items/coal.png" alt="" width="20" height="20" loading="lazy">Węgiel, 16, 32, 64</td><td data-th="Dwa atuty">Efekt withera i ciosy szkieletów Withera o połowę słabsze, i jeszcze o jedną trzecią</td></tr>
+      <tr><td><img class="i" src="/assets/img/mobs/enderman.png" alt="" width="24" height="24" loading="lazy">Владыка странников (Władca Wędrowców)</td><td data-th="Podarunek według stopnia"><img class="i" src="/assets/img/items/ender_pearl.png" alt="" width="20" height="20" loading="lazy">Perły Endu, 4, 8, 16</td><td data-th="Dwa atuty">Endermani nie złoszczą się za spojrzenie, upadek o połowę słabszy</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Plemion jest dziesięć, każde ma swojego króla i własne dwa perki. Kliknij ołtarz pustą ręką — sam wypisze, co przyjmuje i kiedy znów będzie można wzywać. Najpierw idą trzy fale świty, potem sam król. Ze świty nie wypada nic, tylko doświadczenie. Dawniej zostawiała dokładnie to, czym się za nią płaci, i wezwanie spłacało się samo. Przed królem nie da się schować: jeśli długo nie można cię dosięgnąć, przychodzi sam. Porzucisz walkę albo odejdziesz daleko — plemię odchodzi, a ofiara przepada. Następne wezwanie u tego samego gracza możliwe jest po półtorej godziny.</p>
+<p>Materiałów z króla nie ma. Daje za to doświadczenie, 3 punkty sezonu za każdy stopień podarunku i księgę profitu. Z pierwszego stopnia w 35 przypadkach na sto, z drugiego w 55, z trzeciego w 75. Wypada tylko ta księga, której jeszcze nie masz, więc po drugi profit plemienia trzeba iść jeszcze raz.</p>
+<p>Z trzeciego stopnia w jednej czwartej przypadków wypada róg burzy, z drugiego trzy razy rzadziej. Wzywa się nim <a href="/pl/wiki/season/#reyd">Władcę Burzy</a>. Z trzeciego stopnia czasem wypada też <a href="#obereg">pogrzebowy amulet</a>. Kto ma już oba profity plemienia, może dostać amulet z każdego stopnia — inaczej do takiego plemienia nie byłoby po co wracać.</p>
+<div class="note">
+  <p>Król Saperów i jego świta wybuchają, ale bloków nie rwą: rytuał wzywa się u siebie w domu, a rozwalanie własnego domu za własne surowce to nie trudność. Sam król po wybuchu zostaje żywy i zapala lont od nowa.</p>
+</div>
+
+<div class="note">
+  <p>Na świtę, samego króla i innych bossów profity nie działają — inaczej wyuczony profit odebrałby sens wszystkim następnym wezwaniom tego plemienia.</p>
+</div>
+
+<h2 id="razgovor">Rozmowa z plemionami</h2>
+<p>Z perkiem «Слово мародёров» (Słowo grabieżców) albo «Речь пиглинов» (Mowa piglinów) kliknij pustą ręką dowolnego z nich — otworzy się rozmowa. Jeśli twoje sterowanie nie potrafi „wejść w interakcję” z wrogim mobem, przyklęknij i uderz go pustą ręką — wyjdzie na to samo. Prośby są płatne. Piglini biorą złotem, grabieżcy szmaragdami.</p>
+<ul>
+  <li>Poprosić o ochronę — dwóch albo trzech pójdzie za tobą i będzie walczyć po twojej stronie trzy minuty. Osiem złotych sztabek albo cztery szmaragdy.</li>
+  <li>Zapytać o okolicę — wskażą najbliższą budowlę w promieniu 256 bloków i stronę, w którą iść. Trzy sztabki albo dwa szmaragdy, i płacisz tylko wtedy, gdy mają co powiedzieć.</li>
+</ul>
+
+<h2 id="tropa">Szlak królów</h2>
+<p>Gdy wyuczone są wszystkie dwadzieścia profitów, od królów nie ma się już czego uczyć. Wtedy otwiera się szlak — dziesięciu królów z rzędu przy jednym ołtarzu, bez wytchnienia.</p>
+<ul>
+  <li>Kliknij ołtarz <strong>gwiazdą Netheru</strong>. Poza nią potrzebne jest podarunek każdego z dziesięciu plemion.</li>
+  <li>Królowie idą jeden po drugim, każdy trzeciego stopnia. Kolejność za każdym razem jest inna.</li>
+  <li>Śmierć, wyjście z gry albo odejście daleko przerywa szlak, a wszystko, co wydane, przepada.</li>
+  <li>Przeszedłeś — zostaje korona: złote iskry nad tobą, wpis w kronice, tytuł «Венец тропы» i 40 <a href="/pl/wiki/season/#ochki">punktów sezonu</a>. Ani doświadczenia, ani przedmiotów szlak nie daje, a amulet z jego królów nie wypada.</li>
+  <li>Potem wszystkie dziesięć plemion odpoczywa swoje półtorej godziny: szlak to wezwanie wszystkich królów naraz.</li>
+</ul>
+
+<h2 id="obereg">«Погребальный оберег» (pogrzebowy amulet)</h2>
+<p>Rzadkie znalezisko z królów trzeciego stopnia. Przy śmierci spala się i zatrzymuje dokładnie jeden przedmiot — ten, który był w ręce. Wszystko inne wypada jak zwykle, więc śmierć nadal dużo kosztuje. Przedmiot wróci po odrodzeniu.</p>
+
+<h2 id="pyl">Zagęszczanie arkanowego pyłu</h2>
+<p>Pył do <a href="/pl/wiki/crafts/#tomes">«арканных томов» (arkanowe tomy)</a> dawniej zdobywało się tylko przez rozbieranie klejnotów. Teraz można go zagęszczać. Obłóż próbkę prostszym pyłem — dostaniesz dwa razy więcej próbki. Wyższego pyłu nie da się złożyć „z niczego”, potrzebna jest choć jedna prawdziwa próbka.</p>
+
+<h2 id="gubka">«Счастливая губка» (szczęśliwa gąbka)</h2>
+<p>Zakład na jeden raz: postaw i rozbij. W jakiejś jednej trzeciej przypadków czeka znalezisko, trochę częściej — zwykłe materiały, a w kolejnej jednej trzeciej — kłopot: piorun, nieproszeni goście albo wybuch. Wybuch nie niszczy bloków, ale tobie się dostanie.</p>
+
+<h2 id="zima">Zimowy śnieg</h2>
+<p>Dopóki trwa zima, wokół po cichu narasta śnieg — do trzech warstw. Potem tak samo po cichu schodzi. Na wiosnę, w lecie i w jesieni. Kładzie się tylko na blokach z równym wierzchem: schody, płoty, murki i pochodnie zostają czyste. W śnieżnych biomach, na polach uprawnych i pod dachem nic się nie zmienia.</p>
+
+<h2 id="predmety">Przedmioty i bloki</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Mechanika</th><th>Jak działa</th></tr></thead>
+    <tbody>
+      <tr><td>Zbieranie łódek i wagoników</td><td><kbd>Shift</kbd> + PPM na łódce albo wagoniku wkłada je z powrotem do ekwipunku.</td></tr>
+      <tr><td>Sprytna kopaczka</td><td>PPM kopaczką na dojrzałym zasiewie zbiera plon i od razu sadzi na nowo.</td></tr>
+      <tr><td>Złote zdobienie</td><td>Zbroja ze złotym zdobieniem uspokaja piglinów tak samo jak złota zbroja.</td></tr>
+      <tr><td>Ślepota</td><td>Oślepione moby tracą cię z oczu.</td></tr>
+      <tr><td>Dyniowe głowy</td><td>Część mobów pojawia się z dynią ze świeczką na głowie.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="metat">Przedmioty do rzucania</h2>
+<p>Te przedmioty można rzucać PPM. Rzucony przedmiot się zużywa.</p>
+<ul class="cols">
+  <li>Śnieżki — z przymrożeniem</li>
+  <li>Szlam</li>
+  <li>Magmowy krem</li>
+  <li>Worki atramentu, zwykłe i świecące</li>
+  <li>Kulki gliny</li>
+</ul>
+
+<h2 id="voronka">Lej filtrujący</h2>
+<p>Lej przemianowany na kowadle zamienia się w filtr. Nazwa decyduje o tym, które przedmioty przepuszcza. Wpisuje się angielskie nazwy przedmiotów z gry, takie jak w komendzie <span class="mono-inline">/give</span>, bez przedrostka <span class="mono-inline">minecraft:</span>, małymi literami.</p>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Nazwa leja</th><th>Co przepuszcza</th></tr></thead>
+    <tbody>
+      <tr><td><span class="mono-inline">iron_ingot</span></td><td>Tylko żelazne sztabki.</td></tr>
+      <tr><td><span class="mono-inline">s:oak</span></td><td>Przedmioty, których nazwa zaczyna się od <span class="mono-inline">oak</span>.</td></tr>
+      <tr><td><span class="mono-inline">c:ore</span></td><td>Przedmioty, które mają w nazwie <span class="mono-inline">ore</span>.</td></tr>
+      <tr><td><span class="mono-inline">x:dirt</span></td><td>Wszystko poza ziemią.</td></tr>
+      <tr><td><span class="mono-inline">n:seeds</span></td><td>Wszystko, co nie ma w nazwie <span class="mono-inline">seeds</span>.</td></tr>
+      <tr><td><span class="mono-inline">iron_ingot|gold_ingot</span></td><td>Kilka warunków rozdzielonych pionową kreską.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<figure class="shots"><div class="gallery"><a href="/assets/img/gallery/hoppers/01.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/hoppers/01.jpg" alt="Leje filtrujące: zrzut 1" width="1280" height="720" loading="lazy"></a></div><figcaption>Leje filtrujące, zrzuty: kcbleeker</figcaption></figure>
+
+<h2 id="istoriya">Historia przedmiotów</h2>
+<p>Broń, narzędzia i zbroja same zapisują swoją historię w opisie przedmiotu. Nic nie trzeba włączać.</p>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Co się zapisuje</th><th>Na jakich przedmiotach</th></tr></thead>
+    <tbody>
+      <tr><td>Kto przedmiot zrobił, wyłowił, znalazł albo wymienił i kiedy</td><td>Broń, narzędzia, zbroja, wędka, tarcza</td></tr>
+      <tr><td>Z jakiego moba wypadł</td><td>Wszystko, co spada z mobów</td></tr>
+      <tr><td>Zabite moby i gracze, zadane obrażenia, trafienia krytyczne</td><td>Miecze, siekiery, łuki, trójząb, buława, włócznia</td></tr>
+      <tr><td>Zabite withery i smoki Endu</td><td>Broń</td></tr>
+      <tr><td>Wykopane bloki</td><td>Kilofy, łopaty, siekiery, kopaczki, nożyce</td></tr>
+      <tr><td>Zebrane plony, ociosane kłody, ostrzyżone owce</td><td>Kopaczki, siekiery, nożyce</td></tr>
+      <tr><td>Złowione ryby</td><td>Wędka</td></tr>
+      <tr><td>Przyjęte obrażenia</td><td>Zbroja</td></tr>
+      <tr><td>Wystrzelone strzały, rzuty trójzębem, czas w powietrzu</td><td>Łuki, kusze, trójząb, elytra</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="ryukzaki">Plecaki</h2>
+<p>Trzy rozmiary — na 9, 27 i 54 miejsca, tylko z wytwarzania. Przepisy i komendy znajdziesz w rozdziale <a href="/pl/wiki/crafts/#backpacks">„Wytwarzanie”</a>.</p>
+
+<h2 id="pozy">Pozy</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Komenda</th><th>Poza</th></tr></thead>
+    <tbody>
+      <tr><td><code>/sit</code></td><td>Usiąść.</td></tr>
+      <tr><td><code>/lay</code></td><td>Położyć się.</td></tr>
+      <tr><td><code>/crawl</code></td><td>Czołgać się.</td></tr>
+      <tr><td><code>/spin</code></td><td>Kręcić się w miejscu.</td></tr>
+      <tr><td><code>/bellyflop</code></td><td>Położyć się na brzuchu.</td></tr>
+      <tr><td><code>/layback</code></td><td>Odchylić się na plecy.</td></tr>
+    </tbody>
+  </table>
+</div>
+<figure class="shots"><div class="gallery"><a href="/assets/img/gallery/poses/01.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/poses/01.jpg" alt="Pozy: zrzut 1" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/poses/02.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/poses/02.jpg" alt="Pozy: zrzut 2" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/poses/03.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/poses/03.jpg" alt="Pozy: zrzut 3" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/poses/04.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/poses/04.jpg" alt="Pozy: zrzut 4" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/poses/05.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/poses/05.jpg" alt="Pozy: zrzut 5" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/poses/06.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/poses/06.jpg" alt="Pozy: zrzut 6" width="1280" height="720" loading="lazy"></a></div><figcaption>Pozy, zrzuty: gecolay</figcaption></figure>
+
+<h2 id="zashchita">Ochrona przed botami i cheatami</h2>
+<ul>
+  <li>Po około 10 złowionych rybach pojawia się sprawdzenie. Trzeba kliknąć szmaragd. Automatyczne łowienie tego nie przejdzie.</li>
+  <li>Zdrowie innych graczy jest ukryte przed modami, które je pokazują.</li>
+  <li>Wydobycie rud jest śledzone pod kątem podejrzanych tras. Moderator widzi oznaczenie i wzywa na <a href="/pl/rules/">sprawdzenie</a>.</li>
+</ul>
+
+<h2 id="stash">Nieodebrane nagrody</h2>
+<p>Jeśli nagroda za zadanie nie weszła do ekwipunku, nie przepada. Wpisz <code>/stash</code> i odbierz ją stamtąd.</p>
+
+<h2 id="zagovor">Zaklęcie (Заговор)</h2>
+<p>Rzadkie zaklęcie. Stół do zaklinania go nie daje, a książki z nim trafiają się tylko w skrzyniach budowli. Jeśli zginiesz z tak zaczarowanymi rzeczami, najcenniejsza z nich zostanie przy tobie i wróci po odrodzeniu, a zaklęcie z niej spadnie.</p>
+
+<h2 id="melochi">Drobiazgi i receptury</h2>
+<ul>
+  <li>Znacznik z imieniem «тихо» albo «молчи» (cicho) ucisza moba, a «громко» (głośno) oddaje mu głos. Znacznik się zużywa.</li>
+  <li>Z zegarem w ręce widać godzinę, z kompasem stronę świata. Kompas magnetytowy i kompas odzyskiwania pokazują też odległość.</li>
+  <li>Z mobów zabitych przez gracza czasem wypada ich głowa.</li>
+  <li>Zwykły wędrowny handlarz z lamami sprzedaje miniaturowe bloki do ozdoby. Kliknij go drugi raz, żeby zobaczyć nowe towary.</li>
+  <li>Cement wrzucony do kotła z wodą twardnieje w beton.</li>
+  <li>Liście bez drzewa szybko opadają, a endermani nie zabierają już bloków.</li>
+</ul>
+<ul>
+  <li>Schody wychodzą po 8, klapy po 12, drewno po 4.</li>
+  <li>Płyty i schody składa się z powrotem w bloki, a zbity lód i blok netherowej brodawki da się rozłożyć.</li>
+  <li>Szkło, wełnę, terakotę, cement i świece można przefarbować dowolnym barwnikiem. Szkłu i świecom da się przywrócić pierwotny kolor, a piasek i piaskowiec zafarbować na czerwono.</li>
+  <li>Kolorowy cement przetapia się na barwione szkło, a zgniłe mięso na skórę.</li>
+  <li>Czarny barwnik robi się z węgla, nić z wełny, a żwir z krzemienia.</li>
+  <li>Z receptur powstają zbroja dla konia, dozownik z podajnika i łuku, zasilane tory z miedzi i skrzynia shulkerowa z dwóch skorup i skrzyni.</li>
+  <li>Czerniak zastępuje bruk w tłoku, dozowniku, statywie alchemicznym i innych mechanizmach.</li>
+</ul>
+<p class="muted">Nazwy przedmiotów, zadań i umiejętności zostawiono tak, jak w grze — po rosyjsku. Dzięki temu łatwiej je znaleźć w samej grze.</p></div></div></article></main></div>
+
+<footer class="foot"><div class="in">
+  <nav aria-label="Linki w stopce"><a href="/pl/start/">Jak zacząć</a><a href="/pl/wiki/">Wiki</a><a href="/pl/rules/">Zasady</a><a href="/pl/changelog/">Zmiany</a><a href="http://solocraft.dat.gg:17170" rel=noopener>Mapa świata</a><a href="/pl/privacy/">Prywatność</a><a href="/pl/authors/">Autorzy</a><a href="https://vk.ru/solocraft_mc" rel=noopener>VK</a><a href="https://discord.gg/ZYMVwPHPAq" rel=noopener>Discord</a></nav>
+  <p>SoloCraft, serwer Minecraft 26.3 na Javie. Niezwiązany z Mojang ani Microsoft. Tekstury przedmiotów należą do Mojang.</p>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
