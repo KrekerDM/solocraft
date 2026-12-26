@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Команди й сервіси — SoloCraft</title>
+<meta name="description" content="Усі команди, доступні гравцям SoloCraft, а також карта світу, голосовий чат, скіни та повідомлення про помилки.">
+<meta name="theme-color" content="#f5f3ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoloCraft">
+<meta property="og:title" content="Команди й сервіси — SoloCraft">
+<meta property="og:description" content="Усі команди, доступні гравцям SoloCraft, а також карта світу, голосовий чат, скіни та повідомлення про помилки.">
+<meta property="og:image" content="https://solocraftmc.uk/assets/brand/card.jpg">
+<link rel="canonical" href="https://solocraftmc.uk/uk/wiki/commands/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/img/icon.png">
+<link rel="alternate" hreflang="ru" href="https://solocraftmc.uk/wiki/commands/">
+<link rel="alternate" hreflang="uk" href="https://solocraftmc.uk/uk/wiki/commands/">
+<link rel="alternate" hreflang="be" href="https://solocraftmc.uk/be/wiki/commands/">
+<link rel="alternate" hreflang="en" href="https://solocraftmc.uk/en/wiki/commands/">
+<link rel="alternate" hreflang="pl" href="https://solocraftmc.uk/pl/wiki/commands/">
+<link rel="alternate" hreflang="x-default" href="https://solocraftmc.uk/wiki/commands/">
+<script>(function(){var L=["uk", "be", "en", "pl"],K="solocraft-lang",s;try{s=window.localStorage}catch(e){return}document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[hreflang]");if(a){try{s.setItem(K,a.getAttribute("hreflang"))}catch(e){}}},true);var p=location.pathname;if(p==="/404"||L.indexOf(p.split("/")[1])>=0)return;var want=null;try{want=s.getItem(K)}catch(e){}if(!want){var list=navigator.languages||[navigator.language||""];for(var i=0;i<list.length&&!want;i++){var c=String(list[i]).toLowerCase().split("-")[0];if(c==="ru")want="ru";else if(L.indexOf(c)>=0)want=c}want=want||"ru";try{s.setItem(K,want)}catch(e){}}if(want==="ru")return;location.replace("/"+want+p+location.search+location.hash)})();</script>
+<link rel="preload" href="/assets/fonts/plex-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?4e1890b8">
+<link rel="stylesheet" href="/assets/win/windows.css?4e1890b8">
+</head>
+<body>
+
+<a class="skip" href="#main">До змісту</a>
+<header class="top"><div class="in">
+  <a class="brand" href="/uk/"><img src="/assets/brand/mark.webp" alt="" width="42" height="38">SoloCraft</a>
+  <nav aria-label="Головне меню"><a href="/uk/start/">Як почати</a><a href="/uk/wiki/season/">Сезон</a><a href="/uk/wiki/" aria-current="page">Вікі</a><a href="/uk/rules/">Правила</a><a href="/uk/changelog/">Зміни</a></nav>
+  <span class="grow"></span>
+  <details class="lang"><summary aria-label="Мова">Українська</summary><div><a href="/wiki/commands/" hreflang="ru" lang="ru">Русский</a><a href="/uk/wiki/commands/" hreflang="uk" lang="uk" aria-current="true">Українська</a><a href="/be/wiki/commands/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/commands/" hreflang="en" lang="en">English</a><a href="/pl/wiki/commands/" hreflang="pl" lang="pl">Polski</a></div></details>
+  <button class="address" type="button" data-copy="solocraft.dat.gg" data-done="скопійовано"><span>solocraft.dat.gg</span><small>скопіювати</small></button>
+  <details class="burger"><summary>Меню</summary><div><a href="/uk/start/">Як почати</a><a href="/uk/wiki/season/">Сезон</a><a href="/uk/wiki/" aria-current="page">Вікі</a><a href="/uk/rules/">Правила</a><a href="/uk/changelog/">Зміни</a><div class="langs"><a href="/wiki/commands/" hreflang="ru" lang="ru">Русский</a><a href="/uk/wiki/commands/" hreflang="uk" lang="uk" aria-current="true">Українська</a><a href="/be/wiki/commands/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/commands/" hreflang="en" lang="en">English</a><a href="/pl/wiki/commands/" hreflang="pl" lang="pl">Polski</a></div></div></details>
+</div></header>
+<div class="shell"><div class="side-col"><form class="ask" role="search" data-seek="/assets/seek/uk.json?9bcf5095" data-say="{&quot;none&quot;: &quot;Нічого не знайшлося.&quot;, &quot;part&quot;: &quot;Усіх цих слів разом ніде немає, ось найближче.&quot;, &quot;maybe&quot;: &quot;Може,&quot;, &quot;fail&quot;: &quot;Пошук не завантажився. Перевірте зв’язок і спробуйте ще раз.&quot;, &quot;found&quot;: [&quot;місце&quot;, &quot;місця&quot;, &quot;місць&quot;]}" hidden><label class="ask-field"><img src="/assets/ico/search.png" alt="" width="24" height="24"><input type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Пошук у вікі" aria-label="Пошук у вікі" aria-expanded="false"><kbd aria-hidden="true">/</kbd></label><div class="ask-out" hidden><p class="ask-try">Наприклад <button type="button" data-try>ділянка</button><button type="button" data-try>могила</button><button type="button" data-try>маяк</button><button type="button" data-try>збитень</button><button type="button" data-try>рейд</button></p><p class="ask-say" role="status"></p><ul></ul><button type="button" class="ask-more" hidden>Ще</button></div></form><aside class="side" aria-label="Розділи вікі"><p class="group">Основи</p><a href="/uk/wiki/"><img src="/assets/ico/wiki.png" alt="" width="24" height="24">Огляд</a><a href="/uk/wiki/season/"><img src="/assets/ico/season.png" alt="" width="24" height="24">Сезон і події</a><a href="/uk/wiki/posad/"><img src="/assets/ico/posad.png" alt="" width="24" height="24">Застава, посад і ярмарок</a><a href="/uk/wiki/world/"><img src="/assets/ico/world.png" alt="" width="24" height="24">Світ і пори року</a><a href="/uk/wiki/places/"><img src="/assets/ico/places.png" alt="" width="24" height="24">Нові місця</a><a href="/uk/wiki/claims/"><img src="/assets/ico/claims.png" alt="" width="24" height="24">Ділянки, могили й бої</a><a href="/uk/wiki/commands/" aria-current="page"><img src="/assets/ico/commands.png" alt="" width="24" height="24">Команди та сервіси</a><a href="/uk/wiki/mining/"><img src="/assets/ico/mining.png" alt="" width="24" height="24">Видобуток</a><p class="group">Розвиток</p><a href="/uk/wiki/quests/"><img src="/assets/ico/quests.png" alt="" width="24" height="24">Завдання</a><a href="/uk/wiki/skills/"><img src="/assets/ico/skills.png" alt="" width="24" height="24">Навички</a><a href="/uk/wiki/goals/"><img src="/assets/ico/goals.png" alt="" width="24" height="24">Цілі й титули</a><p class="group">Небезпеки</p><a href="/uk/wiki/mobs/"><img src="/assets/ico/mobs.png" alt="" width="24" height="24">Моби</a><a href="/uk/wiki/bosses/"><img src="/assets/ico/bosses.png" alt="" width="24" height="24">Боси</a><a href="/uk/wiki/kings/"><img src="/assets/ico/kings.png" alt="" width="24" height="24">Королі племен</a><a href="/uk/wiki/dungeons/"><img src="/assets/ico/dungeons.png" alt="" width="24" height="24">Підземелля</a><a href="/uk/wiki/beasts/"><img src="/assets/ico/beasts.png" alt="" width="24" height="24">Звірі та книга істот</a><a href="/uk/wiki/winter/"><img src="/assets/ico/winter.png" alt="" width="24" height="24">Зимовий акт</a><a href="/uk/wiki/wounds/"><img src="/assets/ico/wounds.png" alt="" width="24" height="24">Рани і смерть</a><p class="group">Промисловість</p><a href="/uk/wiki/machines/"><img src="/assets/ico/machines.png" alt="" width="24" height="24">Машини</a><a href="/uk/wiki/energy/"><img src="/assets/ico/energy.png" alt="" width="24" height="24">Енергія</a><a href="/uk/wiki/cables/"><img src="/assets/ico/cables.png" alt="" width="24" height="24">Кабелі</a><a href="/uk/wiki/processing/"><img src="/assets/ico/processing.png" alt="" width="24" height="24">Обробка</a><a href="/uk/wiki/quarry/"><img src="/assets/ico/quarry.png" alt="" width="24" height="24">Кар’єр</a><a href="/uk/wiki/autofarms/"><img src="/assets/ico/autofarms.png" alt="" width="24" height="24">Ферми й моби</a><a href="/uk/wiki/builder/"><img src="/assets/ico/builder.png" alt="" width="24" height="24">Конструктор</a><p class="group">Спорядження</p><a href="/uk/wiki/gear/"><img src="/assets/ico/gear.png" alt="" width="24" height="24">Рідкісне спорядження</a><a href="/uk/wiki/crafts/"><img src="/assets/ico/crafts.png" alt="" width="24" height="24">Крафти</a><a href="/uk/wiki/parts/"><img src="/assets/ico/parts.png" alt="" width="24" height="24">Рецепти машин</a><a href="/uk/wiki/hammers/"><img src="/assets/ico/hammers.png" alt="" width="24" height="24">Молоти й реактивні ранці</a><a href="/uk/wiki/smithing/"><img src="/assets/ico/smithing.png" alt="" width="24" height="24">Ковальська справа</a><a href="/uk/wiki/structures/"><img src="/assets/ico/structures.png" alt="" width="24" height="24">Арканні споруди</a><p class="group">Життя у світі</p><a href="/uk/wiki/home/"><img src="/assets/ico/home.png" alt="" width="24" height="24">Дім і вогнище</a><a href="/uk/wiki/travel/"><img src="/assets/ico/travel.png" alt="" width="24" height="24">У дорогу</a><a href="/uk/wiki/wilds/"><img src="/assets/ico/wilds.png" alt="" width="24" height="24">Дикі місця</a><a href="/uk/wiki/finds/"><img src="/assets/ico/finds.png" alt="" width="24" height="24">Торговець і знахідки</a><a href="/uk/wiki/fishing/"><img src="/assets/ico/fishing.png" alt="" width="24" height="24">Риболовля</a><a href="/uk/wiki/villages/"><img src="/assets/ico/villages.png" alt="" width="24" height="24">Села</a><a href="/uk/wiki/mechanics/"><img src="/assets/ico/mechanics.png" alt="" width="24" height="24">Дрібниці</a></aside></div><main id="main"><details class="side-fold"><summary>Розділи вікі</summary><div class="side"><p class="group">Основи</p><a href="/uk/wiki/"><img src="/assets/ico/wiki.png" alt="" width="24" height="24">Огляд</a><a href="/uk/wiki/season/"><img src="/assets/ico/season.png" alt="" width="24" height="24">Сезон і події</a><a href="/uk/wiki/posad/"><img src="/assets/ico/posad.png" alt="" width="24" height="24">Застава, посад і ярмарок</a><a href="/uk/wiki/world/"><img src="/assets/ico/world.png" alt="" width="24" height="24">Світ і пори року</a><a href="/uk/wiki/places/"><img src="/assets/ico/places.png" alt="" width="24" height="24">Нові місця</a><a href="/uk/wiki/claims/"><img src="/assets/ico/claims.png" alt="" width="24" height="24">Ділянки, могили й бої</a><a href="/uk/wiki/commands/" aria-current="page"><img src="/assets/ico/commands.png" alt="" width="24" height="24">Команди та сервіси</a><a href="/uk/wiki/mining/"><img src="/assets/ico/mining.png" alt="" width="24" height="24">Видобуток</a><p class="group">Розвиток</p><a href="/uk/wiki/quests/"><img src="/assets/ico/quests.png" alt="" width="24" height="24">Завдання</a><a href="/uk/wiki/skills/"><img src="/assets/ico/skills.png" alt="" width="24" height="24">Навички</a><a href="/uk/wiki/goals/"><img src="/assets/ico/goals.png" alt="" width="24" height="24">Цілі й титули</a><p class="group">Небезпеки</p><a href="/uk/wiki/mobs/"><img src="/assets/ico/mobs.png" alt="" width="24" height="24">Моби</a><a href="/uk/wiki/bosses/"><img src="/assets/ico/bosses.png" alt="" width="24" height="24">Боси</a><a href="/uk/wiki/kings/"><img src="/assets/ico/kings.png" alt="" width="24" height="24">Королі племен</a><a href="/uk/wiki/dungeons/"><img src="/assets/ico/dungeons.png" alt="" width="24" height="24">Підземелля</a><a href="/uk/wiki/beasts/"><img src="/assets/ico/beasts.png" alt="" width="24" height="24">Звірі та книга істот</a><a href="/uk/wiki/winter/"><img src="/assets/ico/winter.png" alt="" width="24" height="24">Зимовий акт</a><a href="/uk/wiki/wounds/"><img src="/assets/ico/wounds.png" alt="" width="24" height="24">Рани і смерть</a><p class="group">Промисловість</p><a href="/uk/wiki/machines/"><img src="/assets/ico/machines.png" alt="" width="24" height="24">Машини</a><a href="/uk/wiki/energy/"><img src="/assets/ico/energy.png" alt="" width="24" height="24">Енергія</a><a href="/uk/wiki/cables/"><img src="/assets/ico/cables.png" alt="" width="24" height="24">Кабелі</a><a href="/uk/wiki/processing/"><img src="/assets/ico/processing.png" alt="" width="24" height="24">Обробка</a><a href="/uk/wiki/quarry/"><img src="/assets/ico/quarry.png" alt="" width="24" height="24">Кар’єр</a><a href="/uk/wiki/autofarms/"><img src="/assets/ico/autofarms.png" alt="" width="24" height="24">Ферми й моби</a><a href="/uk/wiki/builder/"><img src="/assets/ico/builder.png" alt="" width="24" height="24">Конструктор</a><p class="group">Спорядження</p><a href="/uk/wiki/gear/"><img src="/assets/ico/gear.png" alt="" width="24" height="24">Рідкісне спорядження</a><a href="/uk/wiki/crafts/"><img src="/assets/ico/crafts.png" alt="" width="24" height="24">Крафти</a><a href="/uk/wiki/parts/"><img src="/assets/ico/parts.png" alt="" width="24" height="24">Рецепти машин</a><a href="/uk/wiki/hammers/"><img src="/assets/ico/hammers.png" alt="" width="24" height="24">Молоти й реактивні ранці</a><a href="/uk/wiki/smithing/"><img src="/assets/ico/smithing.png" alt="" width="24" height="24">Ковальська справа</a><a href="/uk/wiki/structures/"><img src="/assets/ico/structures.png" alt="" width="24" height="24">Арканні споруди</a><p class="group">Життя у світі</p><a href="/uk/wiki/home/"><img src="/assets/ico/home.png" alt="" width="24" height="24">Дім і вогнище</a><a href="/uk/wiki/travel/"><img src="/assets/ico/travel.png" alt="" width="24" height="24">У дорогу</a><a href="/uk/wiki/wilds/"><img src="/assets/ico/wilds.png" alt="" width="24" height="24">Дикі місця</a><a href="/uk/wiki/finds/"><img src="/assets/ico/finds.png" alt="" width="24" height="24">Торговець і знахідки</a><a href="/uk/wiki/fishing/"><img src="/assets/ico/fishing.png" alt="" width="24" height="24">Риболовля</a><a href="/uk/wiki/villages/"><img src="/assets/ico/villages.png" alt="" width="24" height="24">Села</a><a href="/uk/wiki/mechanics/"><img src="/assets/ico/mechanics.png" alt="" width="24" height="24">Дрібниці</a></div></details><article class="window w-signs"><header class="scene"><i class="cloud signs"></i><h1 class="plate long">Команди й сервіси</h1></header><div class="table"><div class="sheet doc"><p class="lead">Тут основні команди, повний список покаже /help.</p><nav class="toc" aria-label="На цій сторінці">
+  <a href="#vhod">Вхід</a> <a href="#menu">Меню й довідка</a> <a href="#sezon">Сезон</a> <a href="#torgovlya">Торгівля</a> <a href="#obshchenie">Спілкування</a> <a href="#igra">Гра</a> <a href="#servisy">Сервіси</a>
+</nav>
+
+<h2 id="vhod">Вхід і акаунт</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Команда</th><th>Що робить</th></tr></thead>
+    <tbody>
+      <tr><td><code>/changepassword старий новий</code></td><td>Зміна пароля. Також <code>/cp</code>.</td></tr>
+      <tr><td><code>/logout</code></td><td>Вийти з акаунта, не від’єднуючись.</td></tr>
+      <tr><td><code>/login пароль</code></td><td>Увійти знову після <code>/logout</code>. Під час звичайного входу пароль питає вікно.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="menu">Меню й довідка</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Команда</th><th>Що робить</th></tr></thead>
+    <tbody>
+      <tr><td><code>/menu</code></td><td>Головне меню сервера.</td></tr>
+      <tr><td><code>/guide</code></td><td>Довідник про механіки.</td></tr>
+      <tr><td><code>/kakigrat</code></td><td>Як почати грати.</td></tr>
+      <tr><td><code>/rules</code></td><td>Правила сервера.</td></tr>
+      <tr><td><code>/help</code></td><td>Список доступних команд.</td></tr>
+      <tr><td><code>/sb</code></td><td>Сховати або показати панель праворуч.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="sezon">Сезон</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Команда</th><th>Що робить</th></tr></thead>
+    <tbody>
+      <tr><td><code>/calendar</code></td><td>Що і коли відкриється. Докладно у розділі <a href="/uk/wiki/season/">«Сезон і події»</a>.</td></tr>
+      <tr><td><code>/pass</code></td><td>Перепустка сезону та її нагороди.</td></tr>
+      <tr><td><code>/top</code></td><td>Таблиця очок сезону.</td></tr>
+      <tr><td><code>/raid</code></td><td>Коли рейд бурі. Під час збору переносить на арену.</td></tr>
+      <tr><td><code>/starfall</code></td><td>Коли впаде наступна зірка.</td></tr>
+      <tr><td><code>/podzemelya</code></td><td>Де входи в <a href="/uk/wiki/dungeons/">підземелля</a> і який у вас найкращий час.</td></tr>
+      <tr><td><code>/kuznya</code></td><td>Де <a href="/uk/wiki/bosses/#plavilshchik">кузня Плавильника</a> і хто переміг його найшвидше.</td></tr>
+      <tr><td><code>/titles</code></td><td>Ваші титули.</td></tr>
+      <tr><td><code>/vote</code></td><td>Сайти для голосування. Жетони витрачають у <code>/voteshop</code>.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="torgovlya">Торгівля</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Команда</th><th>Що робить</th></tr></thead>
+    <tbody>
+      <tr><td><code>/bal</code></td><td>Скільки у вас <a href="/uk/wiki/posad/#yantar">бурштину</a>. Передати: <code>/pay нік скільки</code>.</td></tr>
+      <tr><td><code>/posad</code></td><td>Де посад і чи є вільні крамниці.</td></tr>
+      <tr><td><code>/lavki</code></td><td>Товари всіх наметів на торгу.</td></tr>
+      <tr><td><code>/orders</code></td><td>Дошка замовлень. Своє замовлення: <code>/orders new скільки нагорода</code>.</td></tr>
+      <tr><td><code>/yamshik</code></td><td>Покликати візника від свого сторожового вогню.</td></tr>
+      <tr><td><code>/fair</code></td><td>Що сьогодні на ярмарку. Паспорт відкриває <code>/fair passport</code>.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="obshchenie">Спілкування</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Команда</th><th>Що робить</th></tr></thead>
+    <tbody>
+      <tr><td><code>/msg нік текст</code></td><td>Особисте повідомлення. Також <code>/tell</code> і <code>/w</code>.</td></tr>
+      <tr><td><code>/r текст</code></td><td>Відповісти на останнє особисте повідомлення.</td></tr>
+      <tr><td><code>/friend add нік</code></td><td>Запропонувати дружбу. <code>/friend</code> покаже, хто з друзів у грі та в якому боці.</td></tr>
+      <tr><td><code>/friend code</code></td><td>Код, за яким друг-новачок вийде з міста прямо до вашого вогню або до вас самих.</td></tr>
+      <tr><td><code>/me дія</code></td><td>Повідомлення від третьої особи.</td></tr>
+      <tr><td><code>/ignore нік</code></td><td>Не отримувати повідомлень від гравця.</td></tr>
+      <tr><td><code>/helpop текст</code></td><td>Повідомлення адміністрації.</td></tr>
+      <tr><td><code>/list</code></td><td>Хто зараз на сервері.</td></tr>
+      <tr><td><code>/afk</code></td><td>Позначити, що ви відійшли.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="igra">Гра</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Команда</th><th>Що робить</th></tr></thead>
+    <tbody>
+      <tr><td><code>/quests</code></td><td><a href="/uk/wiki/quests/">Завдання</a>. Нагороди, які не влізли в інвентар, чекають у <code>/stash</code>.</td></tr>
+      <tr><td><code>/boi</code></td><td><a href="/uk/wiki/bosses/">Боси</a> зі своїми місцями і дорога до кожного.</td></tr>
+      <tr><td><code>/luna</code></td><td>Коли зійде <a href="/uk/wiki/season/#luna">кривавий місяць</a>.</td></tr>
+      <tr><td><code>/skills</code></td><td><a href="/uk/wiki/skills/">Навички</a>. Кожна навичка має свою команду, наприклад <code>/mining</code>.</td></tr>
+      <tr><td><code>/trust нік</code></td><td>Пустити друга на <a href="/uk/wiki/claims/">ділянку</a>. Там само решта команд для ділянок.</td></tr>
+      <tr><td><code>/graves</code></td><td>Ваші <a href="/uk/wiki/wounds/#mogila">могили</a>.</td></tr>
+      <tr><td><code>/pvp</code></td><td>Увімкнути або вимкнути <a href="/uk/wiki/claims/#boi">бої з гравцями</a>.</td></tr>
+      <tr><td><code>/mark set назва</code></td><td>Поставити мітку, до п’яти штук. <code>/mark назва</code> покаже дорогу, <code>/mark list</code> перелічить усі мітки.</td></tr>
+      <tr><td><code>/emf gui</code></td><td><a href="/uk/wiki/fishing/">Риболовля</a>: <code>/emf journal</code>, <code>/emf next</code>, <code>/emf top</code>.</td></tr>
+      <tr><td><code>/zip</code></td><td><a href="/uk/wiki/crafts/#backpacks">Рюкзаки</a>: <code>/zip link</code>, <code>/zip pickup</code>.</td></tr>
+      <tr><td><code>/sit</code>, <code>/lay</code>, <code>/crawl</code></td><td><a href="/uk/wiki/mechanics/#pozy">Пози</a>, а також <code>/spin</code>, <code>/bellyflop</code>, <code>/layback</code>.</td></tr>
+      <tr><td><code>/ping</code></td><td>Ваш пінг. <code>/pingdisplay</code> вмикає постійний показ.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="servisy">Сервіси</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Сервіс</th><th>Як користуватися</th></tr></thead>
+    <tbody>
+      <tr><td>Карта світу</td><td>У браузері: <a href="http://solocraft.dat.gg:17170" rel="noopener">solocraft.dat.gg:17170</a>. Верхній світ, Незер і Енд, гравців позначено на карті.</td></tr>
+      <tr><td>Голосовий чат</td><td>Мод Simple Voice Chat. Чути тих, хто поруч, є групи. Налаштування відкриває <code>/voicechat</code>.</td></tr>
+      <tr><td>Скіни</td><td><code>/skin</code> ставить скін за ніком або з меню <code>/skins</code>.</td></tr>
+      <tr><td>Discord</td><td><code>/discord</code> дає посилання на наш сервер. Прив’язувати акаунт не обов’язково.</td></tr>
+      <tr><td>Повідомити про помилку</td><td><code>/bugreport</code> для помилок, там є вибір категорії. Коротко <code>/br</code>.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<figure class="shots"><div class="gallery"><a href="/assets/img/gallery/web-map/01.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/web-map/01.jpg" alt="Карта світу в браузері: знімок 1" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/web-map/02.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/web-map/02.jpg" alt="Карта світу в браузері: знімок 2" width="1280" height="725" loading="lazy"></a><a href="/assets/img/gallery/web-map/03.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/web-map/03.jpg" alt="Карта світу в браузері: знімок 3" width="1280" height="733" loading="lazy"></a><a href="/assets/img/gallery/web-map/04.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/web-map/04.jpg" alt="Карта світу в браузері: знімок 4" width="1280" height="729" loading="lazy"></a></div><figcaption>Карта світу в браузері, знімки BlueColored</figcaption></figure>
+<figure class="shots"><div class="gallery"><a href="/assets/img/gallery/voice/01.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/voice/01.jpg" alt="Голосовий чат: знімок 1" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/voice/02.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/voice/02.jpg" alt="Голосовий чат: знімок 2" width="1280" height="720" loading="lazy"></a></div><figcaption>Голосовий чат, знімки BreadLoaf, henkelmax</figcaption></figure>
+<figure class="shots"><div class="gallery"><a href="/assets/img/gallery/skins/01.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/skins/01.jpg" alt="Вибір скіна: знімок 1" width="854" height="480" loading="lazy"></a></div><figcaption>Вибір скіна, знімки knat, AlexProgrammerDE, Th3Tr0LLeR, McLive, DoNotSpamPls</figcaption></figure>
+
+<div class="note">
+  <p>Команд <strong>/home</strong>, <strong>/spawn</strong>, <strong>/tpa</strong>, <strong>/warp</strong>, <strong>/rtp</strong> і <strong>/kit</strong> на сервері немає і не буде.</p>
+</div>
+</div></div></article></main></div>
+
+<footer class="foot"><div class="in">
+  <nav aria-label="Посилання внизу сторінки"><a href="/uk/start/">Як почати</a><a href="/uk/wiki/">Вікі</a><a href="/uk/rules/">Правила</a><a href="/uk/changelog/">Зміни</a><a href="http://solocraft.dat.gg:17170" rel=noopener>Карта світу</a><a href="/uk/privacy/">Конфіденційність</a><a href="/uk/authors/">Автори</a><a href="https://vk.ru/solocraft_mc" rel=noopener>VK</a><a href="https://discord.gg/ZYMVwPHPAq" rel=noopener>Discord</a></nav>
+  <p>SoloCraft, сервер Minecraft 26.3 на Java. Не пов’язаний з Mojang і Microsoft. Текстури предметів належать Mojang.</p>
+</div></footer>
+<script src="/assets/site.js?4e1890b8" defer></script>
+<script src="/assets/seek.js?81add5f5" defer></script>
+</body>
+</html>

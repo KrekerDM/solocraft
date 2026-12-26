@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Builder — SoloCraft</title>
+<meta name="description" content="Put together a setup from SoloCraft machines right in your browser and check whether there is enough energy and how many resources you need.">
+<meta name="theme-color" content="#f5f3ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoloCraft">
+<meta property="og:title" content="Builder — SoloCraft">
+<meta property="og:description" content="Put together a setup from SoloCraft machines right in your browser and check whether there is enough energy and how many resources you need.">
+<meta property="og:image" content="https://solocraftmc.uk/assets/brand/card.jpg">
+<link rel="canonical" href="https://solocraftmc.uk/en/wiki/builder/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/img/icon.png">
+<link rel="alternate" hreflang="ru" href="https://solocraftmc.uk/wiki/builder/">
+<link rel="alternate" hreflang="uk" href="https://solocraftmc.uk/uk/wiki/builder/">
+<link rel="alternate" hreflang="be" href="https://solocraftmc.uk/be/wiki/builder/">
+<link rel="alternate" hreflang="en" href="https://solocraftmc.uk/en/wiki/builder/">
+<link rel="alternate" hreflang="pl" href="https://solocraftmc.uk/pl/wiki/builder/">
+<link rel="alternate" hreflang="x-default" href="https://solocraftmc.uk/wiki/builder/">
+<script>(function(){var L=["uk", "be", "en", "pl"],K="solocraft-lang",s;try{s=window.localStorage}catch(e){return}document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[hreflang]");if(a){try{s.setItem(K,a.getAttribute("hreflang"))}catch(e){}}},true);var p=location.pathname;if(p==="/404"||L.indexOf(p.split("/")[1])>=0)return;var want=null;try{want=s.getItem(K)}catch(e){}if(!want){var list=navigator.languages||[navigator.language||""];for(var i=0;i<list.length&&!want;i++){var c=String(list[i]).toLowerCase().split("-")[0];if(c==="ru")want="ru";else if(L.indexOf(c)>=0)want=c}want=want||"ru";try{s.setItem(K,want)}catch(e){}}if(want==="ru")return;location.replace("/"+want+p+location.search+location.hash)})();</script>
+<link rel="preload" href="/assets/fonts/plex-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?4e1890b8">
+<link rel="stylesheet" href="/assets/win/windows.css?4e1890b8">
+<link rel="stylesheet" href="/assets/industry/bench.css?173cd2cd">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="in">
+  <a class="brand" href="/en/"><img src="/assets/brand/mark.webp" alt="" width="42" height="38">SoloCraft</a>
+  <nav aria-label="Main menu"><a href="/en/start/">Getting started</a><a href="/en/wiki/season/">Season</a><a href="/en/wiki/" aria-current="page">Wiki</a><a href="/en/rules/">Rules</a><a href="/en/changelog/">Changelog</a></nav>
+  <span class="grow"></span>
+  <details class="lang"><summary aria-label="Language">English</summary><div><a href="/wiki/builder/" hreflang="ru" lang="ru">Русский</a><a href="/uk/wiki/builder/" hreflang="uk" lang="uk">Українська</a><a href="/be/wiki/builder/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/builder/" hreflang="en" lang="en" aria-current="true">English</a><a href="/pl/wiki/builder/" hreflang="pl" lang="pl">Polski</a></div></details>
+  <button class="address" type="button" data-copy="solocraft.dat.gg" data-done="copied"><span>solocraft.dat.gg</span><small>copy</small></button>
+  <details class="burger"><summary>Menu</summary><div><a href="/en/start/">Getting started</a><a href="/en/wiki/season/">Season</a><a href="/en/wiki/" aria-current="page">Wiki</a><a href="/en/rules/">Rules</a><a href="/en/changelog/">Changelog</a><div class="langs"><a href="/wiki/builder/" hreflang="ru" lang="ru">Русский</a><a href="/uk/wiki/builder/" hreflang="uk" lang="uk">Українська</a><a href="/be/wiki/builder/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/builder/" hreflang="en" lang="en" aria-current="true">English</a><a href="/pl/wiki/builder/" hreflang="pl" lang="pl">Polski</a></div></div></details>
+</div></header>
+<main id="main" class="shell bench-page"><section class="bench" id="bench" aria-labelledby="b-title">
+  <header class="b-top">
+    <h1 id="b-title">Builder</h1>
+    <label class="b-pick"><span>Ready-made setup</span>
+      <select>
+        <option value="">Choose</option>
+        <option value="press">First press</option>
+        <option value="double">Double ore</option>
+        <option value="solar">Solar roof</option>
+        <option value="lava">Lava station</option>
+        <option value="sand">Cobblestone, gravel, sand</option>
+        <option value="trees">Wind-powered sawmill</option>
+        <option value="craft">Auto-crafted cables</option>
+        <option value="quarry">Quarry</option>
+        <option value="farm">Wheat field</option>
+        <option value="mobs">Mob farm</option>
+        <option value="star">Star dust</option>
+        <option value="fish">Fishing</option>
+      </select>
+    </label>
+    <div class="b-tools">
+      <button type="button" class="btn" data-do="undo">Undo</button>
+      <button type="button" class="btn" data-do="redo">Redo</button>
+      <button type="button" class="btn" data-do="clear">Clear</button>
+      <button type="button" class="btn" data-do="share">Share</button>
+    </div>
+  </header>
+
+  <div class="b-phone">
+    <p>Building here needs a computer and a mouse. You can't place blocks on a phone, but you can turn the ready-made setups around and see how many resources they take.</p>
+    <button type="button" class="btn" data-do="copy">Copy the page address</button>
+  </div>
+
+  <div class="b-none"><section class="b-none-say"><h2>3D is switched off in this browser</h2><p>The builder draws machines in 3D and can&#x27;t open without it.</p><ul><li>In LibreWolf, open Settings, go to the LibreWolf section and tick &quot;Enable WebGL&quot;.</li><li>In Chrome, open Settings, go to System and turn on &quot;Use graphics acceleration when available&quot;.</li><li>In another browser, look for hardware acceleration in the settings.</li></ul><p>Then refresh the page. If 3D still doesn&#x27;t show, open the page in a different browser.</p><button type="button" class="btn" data-copy="https://solocraftmc.uk/en/wiki/builder/" data-done="Address copied"><span>Copy the page address</span></button></section><section><h2>Ready-made setups</h2><p>You can see these without 3D. Each setup&#x27;s page shows every step and counts the raw materials.</p><div class="b-plans"><a href="/en/wiki/machines/#shema-press"><img src="/assets/industry/still/press-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>First press</span></a><a href="/en/wiki/processing/#shema-double"><img src="/assets/industry/still/double-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Double ore</span></a><a href="/en/wiki/energy/#shema-solar"><img src="/assets/industry/still/solar-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Solar roof</span></a><a href="/en/wiki/energy/#shema-lava"><img src="/assets/industry/still/lava-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Lava station</span></a><a href="/en/wiki/processing/#shema-sand"><img src="/assets/industry/still/sand-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Cobblestone, gravel, sand</span></a><a href="/en/wiki/autofarms/#shema-trees"><img src="/assets/industry/still/trees-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Wind-powered sawmill</span></a><a href="/en/wiki/processing/#shema-craft"><img src="/assets/industry/still/craft-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Auto-crafted cables</span></a><a href="/en/wiki/quarry/#shema-quarry"><img src="/assets/industry/still/quarry-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Quarry</span></a><a href="/en/wiki/autofarms/#shema-farm"><img src="/assets/industry/still/farm-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Wheat field</span></a><a href="/en/wiki/autofarms/#shema-mobs"><img src="/assets/industry/still/mobs-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Mob farm</span></a><a href="/en/wiki/quarry/#shema-star"><img src="/assets/industry/still/star-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Star dust</span></a><a href="/en/wiki/autofarms/#shema-fish"><img src="/assets/industry/still/fish-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>fishing</span></a></div></section></div>
+
+  <div class="b-main">
+    <div class="b-field">
+      <canvas tabindex="0" aria-label="A field of 16 by 16 blocks. The arrow keys turn the view."></canvas>
+      <div class="b-layers" hidden>
+        <button type="button" class="btn" data-layer="i">Items</button>
+        <button type="button" class="btn" data-layer="e">Energy</button>
+        <button type="button" class="btn" data-layer="f">Fluids</button>
+      </div>
+      <div class="b-cam">
+        <button type="button" class="btn" data-do="fit">Show everything</button>
+        <button type="button" class="btn" data-do="near" aria-label="Closer">+</button>
+        <button type="button" class="btn" data-do="far" aria-label="Further">−</button>
+      </div>
+      <div class="b-tag" hidden></div>
+      <p class="b-say" role="status">Loading the machine models</p>
+    </div>
+
+    <div class="b-clock">
+      <div class="b-speed">
+        <button type="button" class="btn" data-do="play">Pause</button>
+        <button type="button" class="btn" data-speed="1" aria-pressed="true">×1</button>
+        <button type="button" class="btn" data-speed="5" aria-pressed="false">×5</button>
+        <button type="button" class="btn" data-speed="20" aria-pressed="false">×20</button>
+        <button type="button" class="btn" data-do="again">Start over</button>
+        <button type="button" class="btn" data-do="hour">Skip an hour</button>
+      </div>
+      <span class="b-past"></span>
+      <label class="b-day" hidden><span>Time of day</span><input type="range" min="0" max="23999" step="250" value="6500"><output></output></label>
+      <label class="b-high" hidden><span>Height, y</span><input type="number" min="-60" max="300" value="64"></label>
+    </div>
+
+    <div class="b-store">
+      <div class="b-hands" role="group" aria-label="Tools">
+        <button type="button" class="btn" data-tool="hand">Hand</button>
+        <button type="button" class="btn" data-tool="wrench">Wrench</button>
+        <button type="button" class="btn" data-tool="pick">Pickaxe</button>
+        <button type="button" class="btn" data-do="turn">Turn</button>
+      </div>
+      <div>
+        <div class="b-tabs" role="tablist" aria-label="What to place"></div>
+        <div class="b-cells" id="b-cells" role="tabpanel"></div>
+      </div>
+    </div>
+
+    <div class="b-sums">
+      <section class="b-total" hidden><h2>Made</h2><div class="b-got"><span>Produced</span><div></div></div><div class="b-gone"><span>Used up</span><div></div></div><p class="muted"></p></section>
+      <section class="b-bill" hidden><h2>What to place</h2><div class="b-need"></div><h2>Raw materials</h2><div class="b-raw"></div></section>
+    </div>
+  </div>
+
+  <aside class="b-side" aria-label="About this setup">
+    <section class="b-power" hidden><h2>Energy</h2><div class="b-body"></div></section>
+    <section class="b-bad" hidden><h2>What to fix</h2><ul></ul></section>
+    <section class="b-win" hidden></section>
+    <section class="b-how"><h2>How to build</h2>
+      <ul>
+        <li>Pick a block below and click the field. Click the same block below again, and your hand is empty.</li>
+        <li>Hold Shift and blocks go down in a row, which is a quicker way to run cable.</li>
+        <li>The right mouse button removes a block. Hold it and drag, and the field moves.</li>
+        <li>The wheel zooms in, the R key turns the machine.</li>
+        <li>Click a machine with an empty hand, and its window opens.</li>
+      </ul>
+    </section>
+  </aside>
+</section>
+
+<script type="application/json" id="bench-words">
+{
+  "broken": "The models did not load. Refresh the page, and if that doesn't help, open it in another browser.",
+  "tabs": { "power": "Energy", "links": "Cables and storage", "work": "Processing", "world": "Mining", "farm": "Farms", "land": "Blocks" },
+  "hint": {
+    "hand": "Click a machine to open its window. Turn the field with the mouse or a finger.",
+    "wrench": "Click a side of a machine to switch between input and output. A click on a cable cuts it or joins it again.",
+    "pick": "Click a block to remove it.",
+    "item": "{name} in your hand. Click the field to place it.",
+    "phone": "Turn the field with a finger, tap a machine to see its name."
+  },
+  "no": {
+    "outside": "The field ends here.",
+    "taken": "This spot is taken.",
+    "tall": "A wind turbine needs three more free blocks above it.",
+    "frame": "The quarry frame does not fit here."
+  },
+  "shut": "{name} takes nothing and gives nothing on this side.",
+  "close": "Close the window",
+  "empty": "Empty",
+  "thousand": "k",
+  "plainblock": "An ordinary block, it plays no part in the numbers.",
+  "cable": "Carries {e} J and {f} mB per tick, and {i} items per second.",
+  "flow": "{n} J per tick right now.",
+  "noflow": "No energy is flowing right now.",
+  "energy": "{n} of {m} J",
+  "fluid": "{name}, {n} of {m} mB",
+  "charge": "Charge",
+  "drain": "Empty it",
+  "pour": "Pour in: {name}",
+  "pace": "One job takes {t}. Made per hour: {name}, {n}.",
+  "burns": "One lasts for {t}, that is {n} J.",
+  "eats": "Uses {n} J per tick.",
+  "eatsnight": "Works only at night and uses up to {n} J per tick.",
+  "nightly": "One job takes {t}. It gathers 4 star dust in a night.",
+  "sec": "{n} s",
+  "min": "{n} min",
+  "minsec": "{m} min {s} s",
+  "hourmin": "{h} h {m} min",
+  "rough": "For this machine the builder only counts the energy it uses.",
+  "want": "Needs: {name}",
+  "lay": "What to put in",
+  "laysay": "A click puts in 64, with Shift held just one.",
+  "nofit": "There is no room for more.",
+  "mode": "What to do",
+  "pickrecipe": "What to craft",
+  "modes": { "plate": "Plates", "gear": "Gears", "insert": "Fill", "extract": "Drain", "replace": "Replace with dirt", "pump": "Only pump" },
+  "frame": "Side of the pit",
+  "reach": "Reach",
+  "ups": "Upgrades",
+  "up": { "speed": "Speed", "efficiency": "Efficiency", "energy": "Energy storage", "fluid": "Fluid storage", "range": "Range" },
+  "upsay": {
+    "speed": "Works faster but uses more too.",
+    "efficiency": "Uses less, and a generator gives more.",
+    "energy": "Holds more energy.",
+    "fluid": "Holds more fluid.",
+    "range": "Reaches further."
+  },
+  "turn": "Turn",
+  "remove": "Remove",
+  "recipe": "Recipe and description",
+  "items": "/wiki/parts/",
+  "sides": "Side Config",
+  "side": ["Front", "Left", "Back", "Right", "Top", "Bottom"],
+  "layer": { "i": "Items", "e": "Energy", "f": "Fluids" },
+  "modeside": { "no": "None", "in": "Input", "out": "Output", "buf": "Input & Output" },
+  "noside": "closed",
+  "sidehint": "A click changes the direction, like the wrench in the game.",
+  "state": {
+    "makes": "Makes {n} J per tick",
+    "brim": "The buffer is full, nobody takes the energy",
+    "shut": "The block above hides the sun",
+    "night": "Night, no sun",
+    "storm": "Waiting for a thunderstorm",
+    "fuel": "No fuel",
+    "thirst_water": "Needs water",
+    "thirst_lava": "Needs lava",
+    "plug": "Not connected to power",
+    "bolt": "Not enough energy",
+    "runs": "Making: {name}",
+    "waits": "Starting work",
+    "empty": "Nothing to process",
+    "full": "Nowhere to put the result",
+    "spill": "Nowhere to put it, the result falls on the ground",
+    "flood": "The tank is full",
+    "wrong": "This item needs a different fluid",
+    "recipe": "No recipe chosen",
+    "lack": "Missing: {name}",
+    "day": "Waiting for the night",
+    "aims": "Looking for a falling star",
+    "pumps": "Pumping: {name}",
+    "dry": "No fluid under the pump",
+    "digs": "Digging",
+    "sows": "Planting",
+    "sown": "Every plot is sown",
+    "reaps": "Harvesting",
+    "grows": "Waiting for it to grow",
+    "feeds": "Spreading bone meal",
+    "fishes": "Fishing",
+    "land": "No water below",
+    "rod": "Needs a fishing rod",
+    "breeds": "Creating a mob",
+    "catcher": "Needs a mob catcher with a caught mob",
+    "hits": "Hitting mobs",
+    "mobless": "Waiting for mobs",
+    "bin": "Destroys everything that gets inside",
+    "waters": "Watering",
+    "keeps": "Keeps the area loaded",
+    "charge": "Charge {p}%",
+    "holds": "{name}, {n} mB",
+    "void": "Empty",
+    "stock": "Items inside: {n}",
+    "rough": "Working"
+  },
+  "bad": {
+    "alone": "{name} has no energy. Run a cable to it or put a generator next to it.",
+    "below": "{name} takes energy only from below. Put a cable or a power cell under it.",
+    "above": "{name} connects only from above. Run the cable over it.",
+    "gives": "{name} gives energy only downwards. Put a cable or a power cell under it.",
+    "lone": "{name} is not sending its energy anywhere.",
+    "shade": "There is a block over the solar panel. Glass does not block the sun, everything else does.",
+    "short": "There is not enough energy. The generators give {a} and the machines need {b} J per tick, so they work at about {p}% speed.",
+    "thin": "{name} carries only {n} J per tick, which is not enough here.",
+    "tier": "{a} and {b} don't join. Put a power cell, a tank or a machine between them.",
+    "front": "The cable runs into the front. {name} does not connect on the front.",
+    "closed": "{name} does not connect on this side.",
+    "both": "The fluid does not move, both sides are open for input and output. Set one of them to \"Output\".",
+    "loop": "The furnace sends its ingots back to the pulverizer, which grinds them again. Close the furnace output on that side."
+  },
+  "net": "Network {n}",
+  "balance": "The generators give {a} J per tick, the machines need {b}.",
+  "spare": "The generators give {a} J per tick, nothing uses it yet.",
+  "nogen": "The machines need {b} J per tick, there are no generators.",
+  "sunny": "At noon {n} J, the figure here is the average for a whole day.",
+  "starry": "The star collector works only at night, its use is a whole-day average too.",
+  "stacks": "{n}, that is {s} × 64 and {r} more",
+  "sofar": "Made",
+  "perhour": "Made in an hour",
+  "spent": "Made {a} J, used {b} J.",
+  "pause": "Pause",
+  "play": "Start",
+  "copied": "The link to the setup is copied.",
+  "address": "The address is copied, open it on a computer.",
+  "inbar": "The link to the setup is now in the address bar, copy it from there.",
+  "badlink": "There was no setup in the link, so here is an empty field.",
+  "about": {"furnace_generator": "Burns coal, wood and other fuel. While it burns it gives 80 J per tick.", "lava_generator": "Burns lava and gives 20 J per tick. One bucket burns for 1 minute 40 seconds.", "solar_panel": "Works by day under the open sky and gives 40 J per tick at noon. Gives its energy only downwards.", "wind_turbine": "The higher it stands, the more it gives. At the top of the world that is 100 J per tick.", "lightning_exchanger": "Catches lightning in a thunderstorm and stores its energy. Gives it only downwards.", "basic_power_cell": "Stores 1,000,000 J and gives them out when the generators can't keep up.", "advanced_power_cell": "Stores 10,000,000 J and gives them out when the generators can't keep up.", "elite_power_cell": "Stores 100,000,000 J and gives them out when the generators can't keep up.", "ultimate_power_cell": "Stores 1,000,000,000 J and gives them out when the generators can't keep up.", "charger": "Charges the jetpack you put into it, 500 J per tick.", "wireless_charger": "Charges the jetpacks of everyone who stands within 4 blocks of it.", "storage_unit": "Stores one kind of item, up to 2,147,483,647 of them.", "fluid_storage_unit": "Stores one fluid with no limit.", "basic_fluid_tank": "Holds 10,000 mB, which is 10 in buckets.", "advanced_fluid_tank": "Holds 50,000 mB, which is 50 in buckets.", "elite_fluid_tank": "Holds 250,000 mB, which is 250 in buckets.", "ultimate_fluid_tank": "Holds 1,250,000 mB, which is 1,250 in buckets.", "vacuum_chest": "Gathers items lying on the ground within 2 blocks.", "trash_can": "Destroys items and fluids, there is no getting them back.", "mechanical_press": "Presses ingots and gems into plates or gears.", "pulverizer": "Grinds ore into dust. Iron and gold come out double.", "electric_furnace": "Smelts twice as fast as an ordinary furnace and needs no fuel.", "auto_crafter": "Crafts one item by its recipe for as long as there are materials.", "fluid_infuser": "Fills buckets, bottles and sponges. In its other mode it drains the fluid from them into the tank.", "freezer": "Makes ice out of water.", "cobblestone_generator": "Makes cobblestone, stone or obsidian. It needs both water and lava.", "electric_brewing_stand": "Brews three potions at a time with the effects you choose. It needs no blaze powder.", "crystallizer": "Grows a star crystal out of a block of star dust. The cable comes from below.", "block_breaker": "Breaks the block in front of it and takes what drops.", "block_placer": "Places blocks in front of it, each one takes 200 J.", "quarry": "Digs a pit with sides of up to 30 blocks and takes everything it digs.", "pump": "Pumps out the water and lava below it. The cable connects only from above.", "chunk_loader": "Keeps the area awake when nobody is around.", "star_collector": "Gathers star dust at night, one takes 120,000 J.", "planter": "Plants seeds and saplings in front of it. With a hoe it tills the soil itself.", "harvester": "Cuts everything that has grown in front of it. Trees need an axe.", "fertilizer": "Spreads bone meal on the crops in front of it.", "sprinkler": "Waters the farmland around it. It needs only water.", "tree_factory": "Grows a tree inside itself and gives you the logs. The sapling is not used up.", "auto_fisher": "Catches fish in the water below it. It needs a rod, and the rod wears out.", "breeder": "Feeds the animals in front of it, and they have young.", "mob_killer": "Hits any mobs in front of it, animals too.", "mob_duplicator": "Once every 20 seconds it creates the mob you caught.", "basic_cable": "Carries 500 J and 100 mB per tick, and 8 items per second.", "advanced_cable": "Carries 2,000 J and 400 mB per tick, and 16 items per second.", "elite_cable": "Carries 20,000 J and 1,600 mB per tick, and 32 items per second.", "ultimate_cable": "Carries 100,000 J and 6,400 mB per tick, and 64 items per second.", "chest": "An ordinary chest. A machine next to it takes from it and puts into it by itself.", "barrel": "The same as a chest. It opens even with a block on top.", "water": "The pump and the auto fisher need it.", "lava": "The pump needs it.", "glass": "A solar panel gets light through it.", "torch": "Keeps water next to it from freezing."},
+  "plans": {
+    "press": "The generator burns coal and powers the press. The press takes ingots from the chest and puts the plates back into it.",
+    "double": "The pulverizer makes two dust from one ore, and the furnace melts them into ingots.",
+    "solar": "By day ten panels feed the press and charge the cells, and at night it runs on what they stored.",
+    "lava": "The pump draws lava, and the cable carries it to the generators and brings their energy to the cell.",
+    "sand": "Water and lava make cobblestone. The first pulverizer grinds it into gravel, the second into sand.",
+    "trees": "The factory grows a tree inside itself, and the sapling isn't used up. At height 70 two wind turbines are enough for it.",
+    "craft": "The crafter puts cables together for as long as there is iron and redstone dust in the chest.",
+    "quarry": "The quarry digs a pit of 7 by 7 behind itself, and what it digs goes along the cable into the chest.",
+    "farm": "The harvester cuts the ripe wheat and the planter sows the seeds again. In winter a field under the open sky stops growing, it needs a solid roof and lamps.",
+    "mobs": "The duplicator creates the caught mob, the killer hits it, and the vacuum chest gathers the loot.",
+    "star": "By day the panels store energy in the cell, and at night the collectors use it to catch star dust.",
+    "fish": "The auto fisher needs water right below it, and a torch next to it keeps the water from freezing in snowy lands. It takes rods from the chest and puts the catch back there."
+  }
+}
+</script>
+</main>
+
+<footer class="foot"><div class="in">
+  <nav aria-label="Footer links"><a href="/en/start/">Getting started</a><a href="/en/wiki/">Wiki</a><a href="/en/rules/">Rules</a><a href="/en/changelog/">Changelog</a><a href="http://solocraft.dat.gg:17170" rel=noopener>World map</a><a href="/en/privacy/">Privacy</a><a href="/en/authors/">Authors</a><a href="https://vk.ru/solocraft_mc" rel=noopener>VK</a><a href="https://discord.gg/ZYMVwPHPAq" rel=noopener>Discord</a></nav>
+  <p>SoloCraft, a Minecraft 26.3 server for Java Edition. Not affiliated with Mojang or Microsoft. Item textures belong to Mojang.</p>
+</div></footer>
+<script src="/assets/site.js?4e1890b8" defer></script>
+<script src="/assets/industry.js?173cd2cd" defer></script>
+<script src="/assets/industry/sim.js?173cd2cd" defer></script>
+<script src="/assets/industry/live.js?173cd2cd" defer></script>
+<script src="/assets/industry/bench.js?173cd2cd" defer></script>
+</body>
+</html>

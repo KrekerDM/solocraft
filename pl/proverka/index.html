@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sprawdzanie pod kątem cheatów — SoloCraft</title>
+<meta name="description" content="Jak na SoloCraft wygląda sprawdzanie pod kątem cheatów: jak zostaniesz wezwany, jak uruchomić program sprawdzający, co sprawdza na komputerze i czego nie dotyka.">
+<meta name="theme-color" content="#f5f3ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoloCraft">
+<meta property="og:title" content="Sprawdzanie pod kątem cheatów — SoloCraft">
+<meta property="og:description" content="Jak na SoloCraft wygląda sprawdzanie pod kątem cheatów: jak zostaniesz wezwany, jak uruchomić program sprawdzający, co sprawdza na komputerze i czego nie dotyka.">
+<meta property="og:image" content="https://solocraftmc.uk/assets/brand/card.jpg">
+<link rel="canonical" href="https://solocraftmc.uk/pl/proverka/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/img/icon.png">
+<link rel="alternate" hreflang="ru" href="https://solocraftmc.uk/proverka/">
+<link rel="alternate" hreflang="uk" href="https://solocraftmc.uk/uk/proverka/">
+<link rel="alternate" hreflang="be" href="https://solocraftmc.uk/be/proverka/">
+<link rel="alternate" hreflang="en" href="https://solocraftmc.uk/en/proverka/">
+<link rel="alternate" hreflang="pl" href="https://solocraftmc.uk/pl/proverka/">
+<link rel="alternate" hreflang="x-default" href="https://solocraftmc.uk/proverka/">
+<script>(function(){var L=["uk", "be", "en", "pl"],K="solocraft-lang",s;try{s=window.localStorage}catch(e){return}document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[hreflang]");if(a){try{s.setItem(K,a.getAttribute("hreflang"))}catch(e){}}},true);var p=location.pathname;if(p==="/404"||L.indexOf(p.split("/")[1])>=0)return;var want=null;try{want=s.getItem(K)}catch(e){}if(!want){var list=navigator.languages||[navigator.language||""];for(var i=0;i<list.length&&!want;i++){var c=String(list[i]).toLowerCase().split("-")[0];if(c==="ru")want="ru";else if(L.indexOf(c)>=0)want=c}want=want||"ru";try{s.setItem(K,want)}catch(e){}}if(want==="ru")return;location.replace("/"+want+p+location.search+location.hash)})();</script>
+<link rel="preload" href="/assets/fonts/plex-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?4e1890b8">
+<link rel="stylesheet" href="/assets/win/windows.css?4e1890b8">
+</head>
+<body>
+
+<a class="skip" href="#main">Przejdź do treści</a>
+<header class="top"><div class="in">
+  <a class="brand" href="/pl/"><img src="/assets/brand/mark.webp" alt="" width="42" height="38">SoloCraft</a>
+  <nav aria-label="Menu główne"><a href="/pl/start/">Jak zacząć</a><a href="/pl/wiki/season/">Sezon</a><a href="/pl/wiki/">Wiki</a><a href="/pl/rules/">Zasady</a><a href="/pl/changelog/">Zmiany</a></nav>
+  <span class="grow"></span>
+  <details class="lang"><summary aria-label="Język">Polski</summary><div><a href="/proverka/" hreflang="ru" lang="ru">Русский</a><a href="/uk/proverka/" hreflang="uk" lang="uk">Українська</a><a href="/be/proverka/" hreflang="be" lang="be">Беларуская</a><a href="/en/proverka/" hreflang="en" lang="en">English</a><a href="/pl/proverka/" hreflang="pl" lang="pl" aria-current="true">Polski</a></div></details>
+  <button class="address" type="button" data-copy="solocraft.dat.gg" data-done="skopiowano"><span>solocraft.dat.gg</span><small>kopiuj</small></button>
+  <details class="burger"><summary>Menu</summary><div><a href="/pl/start/">Jak zacząć</a><a href="/pl/wiki/season/">Sezon</a><a href="/pl/wiki/">Wiki</a><a href="/pl/rules/">Zasady</a><a href="/pl/changelog/">Zmiany</a><div class="langs"><a href="/proverka/" hreflang="ru" lang="ru">Русский</a><a href="/uk/proverka/" hreflang="uk" lang="uk">Українська</a><a href="/be/proverka/" hreflang="be" lang="be">Беларуская</a><a href="/en/proverka/" hreflang="en" lang="en">English</a><a href="/pl/proverka/" hreflang="pl" lang="pl" aria-current="true">Polski</a></div></div></details>
+</div></header>
+<main id="main" class="shell solo"><article class="window w-scroll"><header class="scene"><h1 class="plate long">Sprawdzanie pod kątem cheatów</h1></header><div class="table"><div class="sheet doc"><p class="lead">Moderator wzywa na sprawdzanie, jeśli serwer oznaczył podejrzane wydobycie albo przyszła skarga. Tu opisano, jak to wygląda i co masz zrobić.</p><nav class="toc" aria-label="Na tej stronie">
+  <a href="#vyzov">Wezwanie</a>
+  <a href="#zvonok">Rozmowa</a>
+  <a href="#programma">Program sprawdzający</a>
+  <a href="#chto-smotrit">Co sprawdza</a>
+  <a href="#itog">Jak czytać podsumowanie</a>
+  <a href="#voprosy">Gdy coś nie działa</a>
+</nav>
+
+<figure class="clip">
+  <video controls preload="none" playsinline width="1920" height="1080" poster="/assets/video/proverka-poster.jpg"><source src="/assets/video/proverka-solocraft.mp4" type="video/mp4"></video>
+  <figcaption>Cała weryfikacja w filmie na dwie i pół minuty, po rosyjsku. Ten sam film <a href="https://vkvideo.ru/video-243868681_456239017" rel="noopener">w VK Video</a>.</figcaption>
+</figure>
+
+<h2 id="vyzov">Wezwanie</h2>
+<p>Na czacie gry przyjdzie wiadomość, że wezwano cię na sprawdzanie. W ciągu pięciu minut dołącz do rozmowy i nie wychodź z serwera. Odmowa albo wyjście po wezwaniu są karane tak samo jak cheaty.</p>
+
+<h2 id="zvonok">Rozmowa</h2>
+<ul>
+  <li>Rozmowa odbywa się na Discordzie, na kanale głosowym «Проверка», albo na VK, jak ci wygodniej.</li>
+  <li>Udostępniasz cały ekran, a nie jedno okno, i wszystko robisz sam. Moderator może sterować twoim komputerem przez AnyDesk tylko za twoją zgodą.</li>
+  <li>Moderator nie patrzy na hasła, wiadomości, prywatne pliki i zdjęcia i nie przysyła plików. Jeśli o to poprosi, przerwij udostępnianie i napisz do administracji na VK. To nie jest odmowa.</li>
+  <li>Moderator nagrywa swój ekran, żeby sprawdzanie było uczciwe dla was obu.</li>
+</ul>
+
+<h2 id="programma">Program sprawdzający</h2>
+<p>Najpierw moderator poprosi o uruchomienie naszego programu. W minutę lub dwie sprawdza to, co ręcznie zajęłoby pół godziny.</p>
+<ol>
+  <li>Wejdź na SoloCraft i zostaw grę otwartą.</li>
+  <li>Naciśnij razem klawisze <kbd>Win</kbd> i <kbd>R</kbd>. Otworzy się małe okno «Uruchamianie».</li>
+  <li>Skopiuj polecenie poniżej i wklej je do tego okna.</li>
+  <li>Naciśnij razem <kbd>Ctrl</kbd>, <kbd>Shift</kbd> i <kbd>Enter</kbd>. Wtedy program uruchomi się jako administrator. Windows zapyta, czy pozwolić mu wprowadzać zmiany, i trzeba kliknąć «Tak». Program niczego nie zmienia, ale bez tych uprawnień część śladów jest niewidoczna.</li>
+  <li>Wpisz słowo, które poda moderator, i naciśnij <kbd>Enter</kbd>. Słowo jest za każdym razem nowe, więc nagrane wcześniej wideo ze sprawdzania nie przejdzie.</li>
+  <li>Poczekaj minutę lub dwie i nie zamykaj okna. Na dole pojawi się podsumowanie «Итог». Pokaż je moderatorowi.</li>
+</ol>
+<button class="address cmd" type="button" data-copy="powershell -nop -noexit -ep bypass -c &quot;[Net.ServicePointManager]::SecurityProtocol=3072;iex([Text.Encoding]::UTF8.GetString((New-Object Net.WebClient).DownloadData('https://solocraftmc.uk/assets/proverka.ps1')).TrimStart([char]65279))&quot;" data-done="skopiowano"><span>powershell -nop -noexit -ep bypass -c "[Net.ServicePointManager]::SecurityProtocol=3072;iex([Text.Encoding]::UTF8.GetString((New-Object Net.WebClient).DownloadData('https://solocraftmc.uk/assets/proverka.ps1')).TrimStart([char]65279))"</span><small>kopiuj</small></button>
+
+<h2 id="chto-smotrit">Co sprawdza</h2>
+<p>Program nie szuka cheatów po nazwach, bo łatwo je zmienić. Sprawdza, czy wszystko, co uruchomione, jest oryginalne.</p>
+<ul>
+  <li>Plik gry i jej biblioteki są porównywane z oryginałami Mojang po odciskach.</li>
+  <li>Każdy mod jest porównywany z Modrinth. Przy modzie, którego tam nie ma, widać, jakie ma klasy i czy celowo go zaciemniono.</li>
+  <li>Wszystkie mody, które gra wczytała przy starcie, muszą leżeć w folderze. Mod usunięty po starcie dalej działa i to widać.</li>
+  <li>Do gry nie są podłączone agenty, debugger ani obce biblioteki.</li>
+  <li>Gra łączy się prosto z serwerem, a nie przez pośrednika czy drugi komputer.</li>
+  <li>Windows pamięta, jakie programy uruchamiano i jakie pliki usuwano w ciągu tygodnia. Czyszczenie tych śladów też widać.</li>
+  <li>Clickery, makra myszy i piaskownice.</li>
+</ul>
+<p>Program niczego nie usuwa ani nie zmienia i nie otwiera dokumentów, zdjęć, wiadomości, przeglądarki ani haseł. Do internetu wysyła tylko zapytanie o adres serwera, listę wersji Mojang i odciski modów dla Modrinth, bez nazw plików i danych o tobie. Wszystko, co znajdzie, widać tylko na ekranie. Kod programu jest otwarty, każdy może go <a href="/assets/proverka.ps1">przeczytać na stronie</a>.</p>
+
+<h2 id="itog">Jak czytać podsumowanie</h2>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Oznaczenie</th><th>Co znaczy</th></tr></thead>
+    <tbody>
+      <tr><td><code>[!]</code></td><td>Naruszenie albo coś bardzo podobnego. Moderator obejrzy to miejsce na własne oczy.</td></tr>
+      <tr><td><code>[?]</code></td><td>Pytanie, a nie oskarżenie. Pokaż to miejsce i wyjaśnij, co to jest.</td></tr>
+      <tr><td><code>[ok]</code></td><td>Tu wszystko w porządku.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="voprosy">Gdy coś nie działa</h2>
+<ul>
+  <li>Brak uprawnień administratora. Uruchom polecenie zwykłym <kbd>Enter</kbd>. Program przejdzie, ale nie zobaczy części śladów, i moderator obejrzy je ręcznie.</li>
+  <li>Okno «Uruchamianie» się nie otwiera. Kliknij «Start», wpisz «Uruchom» i otwórz je stamtąd.</li>
+  <li>Grasz przez TLauncher, inny launcher albo bez modów. To nie przeszkadza: program sam znajduje folder uruchomionej gry.</li>
+</ul>
+</div></div></article></main>
+
+<footer class="foot"><div class="in">
+  <nav aria-label="Linki w stopce"><a href="/pl/start/">Jak zacząć</a><a href="/pl/wiki/">Wiki</a><a href="/pl/rules/">Zasady</a><a href="/pl/changelog/">Zmiany</a><a href="http://solocraft.dat.gg:17170" rel=noopener>Mapa świata</a><a href="/pl/privacy/">Prywatność</a><a href="/pl/authors/">Autorzy</a><a href="https://vk.ru/solocraft_mc" rel=noopener>VK</a><a href="https://discord.gg/ZYMVwPHPAq" rel=noopener>Discord</a></nav>
+  <p>SoloCraft, serwer Minecraft 26.3 na Javie. Niezwiązany z Mojang ani Microsoft. Tekstury przedmiotów należą do Mojang.</p>
+</div></footer>
+<script src="/assets/site.js?4e1890b8" defer></script>
+<script src="/assets/seek.js?81add5f5" defer></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+.fish-ware { --s: 32px; display: block; flex: none; width: var(--s); height: var(--s); background: url(/assets/wiki/fishing.webp?173cd2cd) calc(var(--x, 0) * var(--s) * -1) calc(var(--y, 0) * var(--s) * -1) / calc(var(--s) * 12) auto; }
+
+.fq { display: inline-block; padding: 1px 7px 2px; background: #17120f; font-weight: 600; white-space: nowrap; color: #e9e1d9; }
+.fq-0 { color: #b4b4b4; }
+.fq-1 { color: #55ffff; }
+.fq-2 { color: #ff7dff; }
+.fq-3 { color: #ffaa00; }
+
+.lore .fl-0 { color: #aaaaaa; }
+.lore .fl-1 { color: #55ffff; }
+.lore .fl-2 { color: #ff55ff; }
+.lore .fl-3 { color: #ffaa00; }
+.lore span b { font-weight: 400; color: #fff; }
+.lore .lore-name i { font-style: normal; }
+.lore .fl-tale { display: block; margin-top: 10px; color: #aaaaaa; }
+.lore .fl-tale + .fl-tale { margin-top: 0; }
+.lore .fl-rank { margin-top: 10px; font-weight: 700; }
+.lore .fl-tale + .fl-rank { margin-top: 0; }
+.lore .fl-mark { color: #7d7d7d; }
+.lore .fl-own { color: #8a8a8a; }
+.lore .fl-none { color: #8a8a8a; }
+
+.pond { container: pond / inline-size; margin: 0 0 1.5em; }
+.pond [hidden], .fj[hidden], .fj [hidden] { display: none; }
+.pond .beast { margin-bottom: 14px; }
+.pond[data-night] .beast-view { background: #0f182b; }
+.pd-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; min-height: 48px; margin: 0 0 14px; }
+.pd-sets { margin-top: 24px; }
+.pd-cast { min-width: 148px; min-height: 44px; justify-content: center; background: #2f7a3a; box-shadow: inset 2px 2px 0 #7fce8a, inset -2px -2px 0 #1c4d24, 0 0 0 2px #000; }
+.pd-cast:hover { background: #3a9247; box-shadow: inset 2px 2px 0 #9be2a5, inset -2px -2px 0 #235c2c, 0 0 0 2px #fff; }
+.pd-cast.now { background: #b8322a; box-shadow: inset 2px 2px 0 #f08b80, inset -2px -2px 0 #6d1a15, 0 0 0 2px #000; }
+.pd-cast:disabled { background: #6e6e6e; box-shadow: inset 2px 2px 0 #a8a8a8, inset -2px -2px 0 #4a4a4a, 0 0 0 2px #000; }
+.doc .pd-now { flex: 1 1 200px; margin: 0; font-weight: 600; }
+.pd-set { display: grid; grid-template-columns: 148px minmax(0, 1fr); margin: 0 0 10px; }
+.doc .pd-set p { margin: 0; padding: 9px 0 0; color: var(--muted); }
+.pd-set > div { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.pd-set .slot { display: grid; place-items: center; padding: 0; border: 0; appearance: none; cursor: pointer; }
+.pd-set .slot[aria-pressed="true"] { background: #fff; outline: 3px solid #111; outline-offset: -1px; z-index: 1; }
+.pd-set .slot:focus-visible, .pd-grid .slot:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; z-index: 2; }
+.pd-hook { margin-left: 8px; }
+.doc .pd-head { margin: 18px 0 8px; color: var(--muted); }
+.doc .pd-odds { display: grid; grid-template-columns: repeat(7, auto); gap: 2px; margin: 0; background: #17120f; padding: 8px 6px 9px; }
+.pd-odds div { min-width: 0; padding: 0 4px; }
+.pd-odds dt { margin: 0; }
+.pd-odds .fq { padding: 0; font-size: 14px; }
+.doc .pd-odds dd { margin: 0; color: #fff; font: 400 16px/22px var(--mono); }
+.pd-row { display: grid; grid-template-columns: 384px minmax(0, 1fr); gap: 20px; align-items: start; }
+.pd-chest { margin: 3px; padding: 10px 9px 11px; background: #c6c6c6; box-shadow: inset 3px 3px 0 #fff, inset -3px -3px 0 #555, 0 0 0 3px #000; }
+.doc .pd-chest p { margin: 0 0 8px; font: 400 16px/20px var(--pixel); color: #3f3f3f; }
+.pd-grid { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); }
+.pd-grid .slot { position: relative; display: grid; place-items: center; width: 100%; height: auto; aspect-ratio: 1; padding: 0; border: 0; appearance: none; cursor: pointer; }
+.pd-grid .slot:disabled { cursor: default; }
+.pd-grid .slot .fish-ware { --s: 78%; width: 32px; height: 32px; --s: 32px; }
+.pd-grid .slot.fs-1 { background: #6f9b9b; }
+.pd-grid .slot.fs-2 { background: #a678a6; }
+.pd-grid .slot.fs-3 { background: #c79a45; }
+.pd-grid .slot.on { outline: 3px solid #fff; outline-offset: -3px; z-index: 1; }
+.pd-tip .lore { min-height: 96px; margin: 3px; }
+.doc .pd-tally { margin: 12px 3px 0; }
+
+.fj { display: grid; grid-template-columns: minmax(0, 1fr) 268px; gap: 22px; align-items: start; margin: 0 0 1.5em; }
+.fj-book { margin: 3px; padding: 12px 12px 4px; background: #c6c6c6; box-shadow: inset 3px 3px 0 #fff, inset -3px -3px 0 #555, 0 0 0 3px #000; }
+.doc .fj-group > p { margin: 0 0 6px; }
+.fj-group > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px; margin: 0 0 12px; }
+.fj-group button { display: flex; align-items: center; gap: 7px; min-width: 0; min-height: 36px; padding: 2px 6px 2px 4px; border: 0; appearance: none; background: #b3b3b3; color: #1d1d1d; font: 500 14px/17px inherit; font-family: inherit; text-align: left; cursor: pointer; }
+.fj-group button:hover { background: #d9d9d9; }
+.fj-group button[aria-pressed="true"] { background: #fff; outline: 3px solid #111; outline-offset: -1px; z-index: 1; position: relative; }
+.fj-group button:focus-visible { outline: 3px solid var(--link); outline-offset: 1px; z-index: 2; position: relative; }
+.fj-group button span { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
+.fj-group button b { flex: none; font: 400 14px/17px var(--mono); }
+.fj-group .fish-ware { --s: 24px; }
+.fj-card { position: sticky; top: 92px; min-width: 0; }
+.fj-card .lore { margin: 3px 3px 16px; }
+.doc .fj-card dl { margin: 0 0 14px; }
+.fj-card dl div { margin: 0 0 9px; }
+.fj-card dt { margin: 0; font-size: 14px; line-height: 19px; color: var(--muted); }
+.doc .fj-card dd { margin: 0; font-weight: 600; line-height: 22px; }
+.doc .fj-card p { margin: 0; }
+
+.fb-name { display: flex; align-items: center; gap: 8px; }
+.doc .fish-next { padding: 12px 16px; background: #17120f; color: #e9e1d9; }
+.fish-next b { color: #55ffff; font-weight: 600; }
+
+@container pond (max-width: 600px) {
+  .pd-row { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .pd-set { grid-template-columns: minmax(0, 1fr); }
+  .doc .pd-set p { padding: 0 0 4px; }
+  .doc .pd-odds { grid-template-columns: repeat(4, auto); row-gap: 8px; }
+}
+@container pond (max-width: 400px) {
+  .doc .pd-odds { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pd-bar .btn { flex: 1 1 100%; justify-content: center; }
+  .doc .pd-now { min-height: 48px; }
+  .pd-grid .slot .fish-ware { width: 24px; height: 24px; --s: 24px; }
+}
+@media (max-width: 759px) {
+  .fj { display: block; }
+  .fj-card { position: static; margin: 0 0 16px; padding: 4px 6px 12px; background: #fff; color: #1d1d1d; }
+  .fj-card dt { color: #555; }
+}

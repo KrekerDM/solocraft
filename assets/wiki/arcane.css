@@ -1,0 +1,37 @@
+.doc .arc { margin: 0 0 2.2em; }
+.arc > .beast { margin: 0 0 14px; }
+.doc .arc-names, .doc .arc-more { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 14px; }
+.doc .arc .rule + .arc-more { margin-top: 14px; }
+.arc-names img { margin: -4px 8px -4px 0; image-rendering: pixelated; }
+.arc-line { display: grid; grid-template-columns: 88px minmax(0, 1fr) auto; gap: 8px 14px; align-items: start; margin: 0 0 12px; }
+.doc .arc-line > p { margin: 0; font-size: 16px; line-height: 40px; white-space: nowrap; color: var(--muted); }
+.arc-line > .arc-take { grid-column: 2 / -1; }
+.arc-shelf { grid-template-columns: max-content minmax(0, 1fr); }
+.arc-put, .arc-take, .arc-store { display: flex; flex-wrap: wrap; gap: 4px; }
+.arc .slot { position: relative; appearance: none; border: 0; padding: 0; font: inherit; }
+.arc button.slot { cursor: pointer; }
+.arc button.slot:hover { background: #b4b4b4; }
+.arc button.slot:disabled { background: #5d5d5d; cursor: default; }
+.arc button.slot:disabled img { opacity: .35; }
+.arc .slot.best { background: #6d79ad; box-shadow: inset 0 0 0 2px #fff; }
+.arc button.slot:focus-visible { outline: 3px solid var(--link); outline-offset: 1px; z-index: 1; }
+.arc .slot b { position: absolute; right: 3px; bottom: 2px; font: 400 16px/14px var(--pixel); color: #fff; text-shadow: 2px 2px 0 #3f3f3f; pointer-events: none; }
+.arc-take > span { display: grid; justify-items: center; }
+.arc-take small { font-size: 15px; line-height: 1.5; color: var(--muted); }
+.arc-take > .none { opacity: .35; }
+.doc .arc-say { min-height: 3.5em; margin: 14px 0 0; }
+.doc .arc-say p { margin: 0 0 4px; }
+.arc .rule { margin: 0; }
+.arc .rule input:disabled, .arc .btn:disabled { opacity: .55; cursor: default; }
+.arc-dust { display: inline-flex; align-items: center; gap: 10px; }
+.arc-dust img { image-rendering: pixelated; }
+.doc .arc [hidden] { display: none; }
+
+@media (max-width: 640px) {
+  .arc-line, .arc-shelf { grid-template-columns: minmax(0, 1fr) auto; }
+  .arc-line > div, .arc-line > .arc-take { grid-column: 1 / -1; }
+  .arc-line > .btn { grid-area: 1 / 2; }
+  .arc-store { display: grid; grid-template-columns: repeat(4, 40px); }
+  .doc .arc-say { min-height: 6.8em; }
+  .arc-take { display: grid; grid-template-columns: repeat(5, 40px); gap: 4px 12px; }
+}

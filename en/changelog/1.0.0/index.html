@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The big update — SoloCraft</title>
+<meta name="description" content="SoloCraft 1.0.0: quests, skills, bosses, rare gear, smarter mobs, villages and balance changes.">
+<meta name="theme-color" content="#f5f3ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoloCraft">
+<meta property="og:title" content="The big update — SoloCraft">
+<meta property="og:description" content="SoloCraft 1.0.0: quests, skills, bosses, rare gear, smarter mobs, villages and balance changes.">
+<meta property="og:image" content="https://solocraftmc.uk/assets/img/cards/update-1.0.0-en.png">
+<link rel="canonical" href="https://solocraftmc.uk/en/changelog/1.0.0/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/img/icon.png">
+<link rel="alternate" hreflang="ru" href="https://solocraftmc.uk/changelog/1.0.0/">
+<link rel="alternate" hreflang="uk" href="https://solocraftmc.uk/uk/changelog/1.0.0/">
+<link rel="alternate" hreflang="be" href="https://solocraftmc.uk/be/changelog/1.0.0/">
+<link rel="alternate" hreflang="en" href="https://solocraftmc.uk/en/changelog/1.0.0/">
+<link rel="alternate" hreflang="pl" href="https://solocraftmc.uk/pl/changelog/1.0.0/">
+<link rel="alternate" hreflang="x-default" href="https://solocraftmc.uk/changelog/1.0.0/">
+<script>(function(){var L=["uk", "be", "en", "pl"],K="solocraft-lang",s;try{s=window.localStorage}catch(e){return}document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[hreflang]");if(a){try{s.setItem(K,a.getAttribute("hreflang"))}catch(e){}}},true);var p=location.pathname;if(p==="/404"||L.indexOf(p.split("/")[1])>=0)return;var want=null;try{want=s.getItem(K)}catch(e){}if(!want){var list=navigator.languages||[navigator.language||""];for(var i=0;i<list.length&&!want;i++){var c=String(list[i]).toLowerCase().split("-")[0];if(c==="ru")want="ru";else if(L.indexOf(c)>=0)want=c}want=want||"ru";try{s.setItem(K,want)}catch(e){}}if(want==="ru")return;location.replace("/"+want+p+location.search+location.hash)})();</script>
+<link rel="preload" href="/assets/fonts/plex-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?4e1890b8">
+<link rel="stylesheet" href="/assets/win/windows.css?4e1890b8">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="in">
+  <a class="brand" href="/en/"><img src="/assets/brand/mark.webp" alt="" width="42" height="38">SoloCraft</a>
+  <nav aria-label="Main menu"><a href="/en/start/">Getting started</a><a href="/en/wiki/season/">Season</a><a href="/en/wiki/">Wiki</a><a href="/en/rules/">Rules</a><a href="/en/changelog/" aria-current="page">Changelog</a></nav>
+  <span class="grow"></span>
+  <details class="lang"><summary aria-label="Language">English</summary><div><a href="/changelog/1.0.0/" hreflang="ru" lang="ru">Русский</a><a href="/uk/changelog/1.0.0/" hreflang="uk" lang="uk">Українська</a><a href="/be/changelog/1.0.0/" hreflang="be" lang="be">Беларуская</a><a href="/en/changelog/1.0.0/" hreflang="en" lang="en" aria-current="true">English</a><a href="/pl/changelog/1.0.0/" hreflang="pl" lang="pl">Polski</a></div></details>
+  <button class="address" type="button" data-copy="solocraft.dat.gg" data-done="copied"><span>solocraft.dat.gg</span><small>copy</small></button>
+  <details class="burger"><summary>Menu</summary><div><a href="/en/start/">Getting started</a><a href="/en/wiki/season/">Season</a><a href="/en/wiki/">Wiki</a><a href="/en/rules/">Rules</a><a href="/en/changelog/" aria-current="page">Changelog</a><div class="langs"><a href="/changelog/1.0.0/" hreflang="ru" lang="ru">Русский</a><a href="/uk/changelog/1.0.0/" hreflang="uk" lang="uk">Українська</a><a href="/be/changelog/1.0.0/" hreflang="be" lang="be">Беларуская</a><a href="/en/changelog/1.0.0/" hreflang="en" lang="en" aria-current="true">English</a><a href="/pl/changelog/1.0.0/" hreflang="pl" lang="pl">Polski</a></div></div></details>
+</div></header>
+<main id="main" class="shell solo"><article class="window w-orders"><header class="scene"><h1 class="plate">The big update</h1></header><div class="table"><div class="sheet doc"><p class="lead">The server was rebuilt almost from the ground up. This is what it became in September.</p><p class="muted">This entry is about the last season. How things work now is in the <a href="/en/wiki/">wiki</a>.</p><h2>World</h2>
+<ul>
+  <li>Mountains got higher, valleys deeper, coasts and riverbeds more varied. All the usual structures of the game stayed.</li>
+  <li>The world border is 20,000 × 20,000 blocks, in the Nether 2,500 × 2,500.</li>
+  <li>Seasons and temperature were added. In the cold you slow down and freeze, in the heat you get hungry sooner.</li>
+</ul>
+
+<h2>Quests and skills</h2>
+<ul>
+  <li>Three daily quests arrive every midnight, and three weekly ones on the night before Monday.</li>
+  <li>One-off quests come in three chains for mining, combat and travel.</li>
+  <li>Quests raise your quest level. Levels give iron, diamonds, obsidian and gold.</li>
+  <li>11 skills grow on their own as you play and add health, strength, toughness and luck.</li>
+  <li>8 abilities use mana. "Лесоповал" fells a whole tree, "Комбайнер" replants the crop.</li>
+  <li>The advancements screen has a SoloCraft tab with goals. There are no rewards for them.</li>
+</ul>
+
+<h2>Bosses and gear</h2>
+<ul>
+  <li>The server has bosses of its own. Лютый вожак walks the Overworld, Пепельный владыка the Nether and Страж пустоты the End. They drop loot only if a player was nearby.</li>
+  <li>Every 30–55 minutes a wandering boss appears near one of the players. It may drop rare gear.</li>
+  <li>Rare gear drops from mobs and lies in chests. It can have perks and sockets for gems.</li>
+  <li>The arcane chisel, the secret library, the arcane decomposition table, arcane tomes and the enchanter's lantern were added.</li>
+  <li>Zombies, creepers, skeletons and piglins drop their head three times in a hundred.</li>
+</ul>
+
+<h2>Mobs and villages</h2>
+<ul>
+  <li>Zombies flank you, skeletons keep their distance, pillagers move in formation.</li>
+  <li>Hulking creepers, venomous zombies, kidnapping phantoms, web-spinning spiders, teleporting archers, mummies with a retinue and wither knights appeared.</li>
+  <li>Villagers hid, worked and talked, and a village had an elder. This was switched off in <a href="/en/changelog/1.0.1/">1.0.1</a>.</li>
+  <li>A villager can be carried in an empty bucket.</li>
+</ul>
+
+<h2>Mechanics</h2>
+<ul>
+  <li>Shift and right-click pick up a boat or a minecart. A hoe harvests and replants crops.</li>
+  <li>You can throw cobwebs, fire charges, slimeballs and other items.</li>
+  <li>There are backpacks in three sizes, made on a crafting table.</li>
+  <li>You can sit, lie down and crawl with <code>/sit</code>, <code>/lay</code>, <code>/crawl</code>, <code>/spin</code>, <code>/bellyflop</code> and <code>/layback</code>.</li>
+  <li>The <code>/menu</code> menu, the <code>/guide</code> handbook, skins with <code>/skin</code>, bug reports with <code>/bugreport</code>, a world map in the browser and voice chat were added.</li>
+</ul>
+
+<h2>Balance</h2>
+<ul>
+  <li>Skills add half as much. With every skill at level 30 you have about 16 hearts, it used to be 25.</li>
+  <li>Area digging is limited to 5 × 5.</li>
+  <li>Leaves and wool no longer soften a fall, and burning zombies set you on fire again.</li>
+  <li>After about ten fish the server checks that a person is fishing.</li>
+  <li>Gone are the perk that returned an item after death, flying boots and the flying horse, the portable ender chest and taking tools apart on a crafting table.</li>
+</ul>
+<p class="muted">Update 1.0.0, 14 September 2026. <a href="/en/changelog/">All changes</a></p></div></div></article></main>
+
+<footer class="foot"><div class="in">
+  <nav aria-label="Footer links"><a href="/en/start/">Getting started</a><a href="/en/wiki/">Wiki</a><a href="/en/rules/">Rules</a><a href="/en/changelog/">Changelog</a><a href="http://solocraft.dat.gg:17170" rel=noopener>World map</a><a href="/en/privacy/">Privacy</a><a href="/en/authors/">Authors</a><a href="https://vk.ru/solocraft_mc" rel=noopener>VK</a><a href="https://discord.gg/ZYMVwPHPAq" rel=noopener>Discord</a></nav>
+  <p>SoloCraft, a Minecraft 26.3 server for Java Edition. Not affiliated with Mojang or Microsoft. Item textures belong to Mojang.</p>
+</div></footer>
+<script src="/assets/site.js?4e1890b8" defer></script>
+</body>
+</html>

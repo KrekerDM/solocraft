@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Моби — SoloCraft</title>
+<meta name="description" content="Як поводяться моби на SoloCraft: тактика зомбі та скелетів, небезпечні варіанти кріперів, павуків, фантомів та інших, захист стад і ґолемів.">
+<meta name="theme-color" content="#f5f3ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoloCraft">
+<meta property="og:title" content="Моби — SoloCraft">
+<meta property="og:description" content="Як поводяться моби на SoloCraft: тактика зомбі та скелетів, небезпечні варіанти кріперів, павуків, фантомів та інших, захист стад і ґолемів.">
+<meta property="og:image" content="https://solocraftmc.uk/assets/brand/card.jpg">
+<link rel="canonical" href="https://solocraftmc.uk/uk/wiki/mobs/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/img/icon.png">
+<link rel="alternate" hreflang="ru" href="https://solocraftmc.uk/wiki/mobs/">
+<link rel="alternate" hreflang="uk" href="https://solocraftmc.uk/uk/wiki/mobs/">
+<link rel="alternate" hreflang="be" href="https://solocraftmc.uk/be/wiki/mobs/">
+<link rel="alternate" hreflang="en" href="https://solocraftmc.uk/en/wiki/mobs/">
+<link rel="alternate" hreflang="pl" href="https://solocraftmc.uk/pl/wiki/mobs/">
+<link rel="alternate" hreflang="x-default" href="https://solocraftmc.uk/wiki/mobs/">
+<script>(function(){var L=["uk", "be", "en", "pl"],K="solocraft-lang",s;try{s=window.localStorage}catch(e){return}document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[hreflang]");if(a){try{s.setItem(K,a.getAttribute("hreflang"))}catch(e){}}},true);var p=location.pathname;if(p==="/404"||L.indexOf(p.split("/")[1])>=0)return;var want=null;try{want=s.getItem(K)}catch(e){}if(!want){var list=navigator.languages||[navigator.language||""];for(var i=0;i<list.length&&!want;i++){var c=String(list[i]).toLowerCase().split("-")[0];if(c==="ru")want="ru";else if(L.indexOf(c)>=0)want=c}want=want||"ru";try{s.setItem(K,want)}catch(e){}}if(want==="ru")return;location.replace("/"+want+p+location.search+location.hash)})();</script>
+<link rel="preload" href="/assets/fonts/plex-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?4e1890b8">
+<link rel="stylesheet" href="/assets/win/windows.css?4e1890b8">
+</head>
+<body>
+
+<a class="skip" href="#main">До змісту</a>
+<header class="top"><div class="in">
+  <a class="brand" href="/uk/"><img src="/assets/brand/mark.webp" alt="" width="42" height="38">SoloCraft</a>
+  <nav aria-label="Головне меню"><a href="/uk/start/">Як почати</a><a href="/uk/wiki/season/">Сезон</a><a href="/uk/wiki/" aria-current="page">Вікі</a><a href="/uk/rules/">Правила</a><a href="/uk/changelog/">Зміни</a></nav>
+  <span class="grow"></span>
+  <details class="lang"><summary aria-label="Мова">Українська</summary><div><a href="/wiki/mobs/" hreflang="ru" lang="ru">Русский</a><a href="/uk/wiki/mobs/" hreflang="uk" lang="uk" aria-current="true">Українська</a><a href="/be/wiki/mobs/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/mobs/" hreflang="en" lang="en">English</a><a href="/pl/wiki/mobs/" hreflang="pl" lang="pl">Polski</a></div></details>
+  <button class="address" type="button" data-copy="solocraft.dat.gg" data-done="скопійовано"><span>solocraft.dat.gg</span><small>скопіювати</small></button>
+  <details class="burger"><summary>Меню</summary><div><a href="/uk/start/">Як почати</a><a href="/uk/wiki/season/">Сезон</a><a href="/uk/wiki/" aria-current="page">Вікі</a><a href="/uk/rules/">Правила</a><a href="/uk/changelog/">Зміни</a><div class="langs"><a href="/wiki/mobs/" hreflang="ru" lang="ru">Русский</a><a href="/uk/wiki/mobs/" hreflang="uk" lang="uk" aria-current="true">Українська</a><a href="/be/wiki/mobs/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/mobs/" hreflang="en" lang="en">English</a><a href="/pl/wiki/mobs/" hreflang="pl" lang="pl">Polski</a></div></div></details>
+</div></header>
+<div class="shell"><div class="side-col"><form class="ask" role="search" data-seek="/assets/seek/uk.json?9bcf5095" data-say="{&quot;none&quot;: &quot;Нічого не знайшлося.&quot;, &quot;part&quot;: &quot;Усіх цих слів разом ніде немає, ось найближче.&quot;, &quot;maybe&quot;: &quot;Може,&quot;, &quot;fail&quot;: &quot;Пошук не завантажився. Перевірте зв’язок і спробуйте ще раз.&quot;, &quot;found&quot;: [&quot;місце&quot;, &quot;місця&quot;, &quot;місць&quot;]}" hidden><label class="ask-field"><img src="/assets/ico/search.png" alt="" width="24" height="24"><input type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Пошук у вікі" aria-label="Пошук у вікі" aria-expanded="false"><kbd aria-hidden="true">/</kbd></label><div class="ask-out" hidden><p class="ask-try">Наприклад <button type="button" data-try>ділянка</button><button type="button" data-try>могила</button><button type="button" data-try>маяк</button><button type="button" data-try>збитень</button><button type="button" data-try>рейд</button></p><p class="ask-say" role="status"></p><ul></ul><button type="button" class="ask-more" hidden>Ще</button></div></form><aside class="side" aria-label="Розділи вікі"><p class="group">Основи</p><a href="/uk/wiki/"><img src="/assets/ico/wiki.png" alt="" width="24" height="24">Огляд</a><a href="/uk/wiki/season/"><img src="/assets/ico/season.png" alt="" width="24" height="24">Сезон і події</a><a href="/uk/wiki/posad/"><img src="/assets/ico/posad.png" alt="" width="24" height="24">Застава, посад і ярмарок</a><a href="/uk/wiki/world/"><img src="/assets/ico/world.png" alt="" width="24" height="24">Світ і пори року</a><a href="/uk/wiki/places/"><img src="/assets/ico/places.png" alt="" width="24" height="24">Нові місця</a><a href="/uk/wiki/claims/"><img src="/assets/ico/claims.png" alt="" width="24" height="24">Ділянки, могили й бої</a><a href="/uk/wiki/commands/"><img src="/assets/ico/commands.png" alt="" width="24" height="24">Команди та сервіси</a><a href="/uk/wiki/mining/"><img src="/assets/ico/mining.png" alt="" width="24" height="24">Видобуток</a><p class="group">Розвиток</p><a href="/uk/wiki/quests/"><img src="/assets/ico/quests.png" alt="" width="24" height="24">Завдання</a><a href="/uk/wiki/skills/"><img src="/assets/ico/skills.png" alt="" width="24" height="24">Навички</a><a href="/uk/wiki/goals/"><img src="/assets/ico/goals.png" alt="" width="24" height="24">Цілі й титули</a><p class="group">Небезпеки</p><a href="/uk/wiki/mobs/" aria-current="page"><img src="/assets/ico/mobs.png" alt="" width="24" height="24">Моби</a><a href="/uk/wiki/bosses/"><img src="/assets/ico/bosses.png" alt="" width="24" height="24">Боси</a><a href="/uk/wiki/kings/"><img src="/assets/ico/kings.png" alt="" width="24" height="24">Королі племен</a><a href="/uk/wiki/dungeons/"><img src="/assets/ico/dungeons.png" alt="" width="24" height="24">Підземелля</a><a href="/uk/wiki/beasts/"><img src="/assets/ico/beasts.png" alt="" width="24" height="24">Звірі та книга істот</a><a href="/uk/wiki/winter/"><img src="/assets/ico/winter.png" alt="" width="24" height="24">Зимовий акт</a><a href="/uk/wiki/wounds/"><img src="/assets/ico/wounds.png" alt="" width="24" height="24">Рани і смерть</a><p class="group">Промисловість</p><a href="/uk/wiki/machines/"><img src="/assets/ico/machines.png" alt="" width="24" height="24">Машини</a><a href="/uk/wiki/energy/"><img src="/assets/ico/energy.png" alt="" width="24" height="24">Енергія</a><a href="/uk/wiki/cables/"><img src="/assets/ico/cables.png" alt="" width="24" height="24">Кабелі</a><a href="/uk/wiki/processing/"><img src="/assets/ico/processing.png" alt="" width="24" height="24">Обробка</a><a href="/uk/wiki/quarry/"><img src="/assets/ico/quarry.png" alt="" width="24" height="24">Кар’єр</a><a href="/uk/wiki/autofarms/"><img src="/assets/ico/autofarms.png" alt="" width="24" height="24">Ферми й моби</a><a href="/uk/wiki/builder/"><img src="/assets/ico/builder.png" alt="" width="24" height="24">Конструктор</a><p class="group">Спорядження</p><a href="/uk/wiki/gear/"><img src="/assets/ico/gear.png" alt="" width="24" height="24">Рідкісне спорядження</a><a href="/uk/wiki/crafts/"><img src="/assets/ico/crafts.png" alt="" width="24" height="24">Крафти</a><a href="/uk/wiki/parts/"><img src="/assets/ico/parts.png" alt="" width="24" height="24">Рецепти машин</a><a href="/uk/wiki/hammers/"><img src="/assets/ico/hammers.png" alt="" width="24" height="24">Молоти й реактивні ранці</a><a href="/uk/wiki/smithing/"><img src="/assets/ico/smithing.png" alt="" width="24" height="24">Ковальська справа</a><a href="/uk/wiki/structures/"><img src="/assets/ico/structures.png" alt="" width="24" height="24">Арканні споруди</a><p class="group">Життя у світі</p><a href="/uk/wiki/home/"><img src="/assets/ico/home.png" alt="" width="24" height="24">Дім і вогнище</a><a href="/uk/wiki/travel/"><img src="/assets/ico/travel.png" alt="" width="24" height="24">У дорогу</a><a href="/uk/wiki/wilds/"><img src="/assets/ico/wilds.png" alt="" width="24" height="24">Дикі місця</a><a href="/uk/wiki/finds/"><img src="/assets/ico/finds.png" alt="" width="24" height="24">Торговець і знахідки</a><a href="/uk/wiki/fishing/"><img src="/assets/ico/fishing.png" alt="" width="24" height="24">Риболовля</a><a href="/uk/wiki/villages/"><img src="/assets/ico/villages.png" alt="" width="24" height="24">Села</a><a href="/uk/wiki/mechanics/"><img src="/assets/ico/mechanics.png" alt="" width="24" height="24">Дрібниці</a></aside></div><main id="main"><details class="side-fold"><summary>Розділи вікі</summary><div class="side"><p class="group">Основи</p><a href="/uk/wiki/"><img src="/assets/ico/wiki.png" alt="" width="24" height="24">Огляд</a><a href="/uk/wiki/season/"><img src="/assets/ico/season.png" alt="" width="24" height="24">Сезон і події</a><a href="/uk/wiki/posad/"><img src="/assets/ico/posad.png" alt="" width="24" height="24">Застава, посад і ярмарок</a><a href="/uk/wiki/world/"><img src="/assets/ico/world.png" alt="" width="24" height="24">Світ і пори року</a><a href="/uk/wiki/places/"><img src="/assets/ico/places.png" alt="" width="24" height="24">Нові місця</a><a href="/uk/wiki/claims/"><img src="/assets/ico/claims.png" alt="" width="24" height="24">Ділянки, могили й бої</a><a href="/uk/wiki/commands/"><img src="/assets/ico/commands.png" alt="" width="24" height="24">Команди та сервіси</a><a href="/uk/wiki/mining/"><img src="/assets/ico/mining.png" alt="" width="24" height="24">Видобуток</a><p class="group">Розвиток</p><a href="/uk/wiki/quests/"><img src="/assets/ico/quests.png" alt="" width="24" height="24">Завдання</a><a href="/uk/wiki/skills/"><img src="/assets/ico/skills.png" alt="" width="24" height="24">Навички</a><a href="/uk/wiki/goals/"><img src="/assets/ico/goals.png" alt="" width="24" height="24">Цілі й титули</a><p class="group">Небезпеки</p><a href="/uk/wiki/mobs/" aria-current="page"><img src="/assets/ico/mobs.png" alt="" width="24" height="24">Моби</a><a href="/uk/wiki/bosses/"><img src="/assets/ico/bosses.png" alt="" width="24" height="24">Боси</a><a href="/uk/wiki/kings/"><img src="/assets/ico/kings.png" alt="" width="24" height="24">Королі племен</a><a href="/uk/wiki/dungeons/"><img src="/assets/ico/dungeons.png" alt="" width="24" height="24">Підземелля</a><a href="/uk/wiki/beasts/"><img src="/assets/ico/beasts.png" alt="" width="24" height="24">Звірі та книга істот</a><a href="/uk/wiki/winter/"><img src="/assets/ico/winter.png" alt="" width="24" height="24">Зимовий акт</a><a href="/uk/wiki/wounds/"><img src="/assets/ico/wounds.png" alt="" width="24" height="24">Рани і смерть</a><p class="group">Промисловість</p><a href="/uk/wiki/machines/"><img src="/assets/ico/machines.png" alt="" width="24" height="24">Машини</a><a href="/uk/wiki/energy/"><img src="/assets/ico/energy.png" alt="" width="24" height="24">Енергія</a><a href="/uk/wiki/cables/"><img src="/assets/ico/cables.png" alt="" width="24" height="24">Кабелі</a><a href="/uk/wiki/processing/"><img src="/assets/ico/processing.png" alt="" width="24" height="24">Обробка</a><a href="/uk/wiki/quarry/"><img src="/assets/ico/quarry.png" alt="" width="24" height="24">Кар’єр</a><a href="/uk/wiki/autofarms/"><img src="/assets/ico/autofarms.png" alt="" width="24" height="24">Ферми й моби</a><a href="/uk/wiki/builder/"><img src="/assets/ico/builder.png" alt="" width="24" height="24">Конструктор</a><p class="group">Спорядження</p><a href="/uk/wiki/gear/"><img src="/assets/ico/gear.png" alt="" width="24" height="24">Рідкісне спорядження</a><a href="/uk/wiki/crafts/"><img src="/assets/ico/crafts.png" alt="" width="24" height="24">Крафти</a><a href="/uk/wiki/parts/"><img src="/assets/ico/parts.png" alt="" width="24" height="24">Рецепти машин</a><a href="/uk/wiki/hammers/"><img src="/assets/ico/hammers.png" alt="" width="24" height="24">Молоти й реактивні ранці</a><a href="/uk/wiki/smithing/"><img src="/assets/ico/smithing.png" alt="" width="24" height="24">Ковальська справа</a><a href="/uk/wiki/structures/"><img src="/assets/ico/structures.png" alt="" width="24" height="24">Арканні споруди</a><p class="group">Життя у світі</p><a href="/uk/wiki/home/"><img src="/assets/ico/home.png" alt="" width="24" height="24">Дім і вогнище</a><a href="/uk/wiki/travel/"><img src="/assets/ico/travel.png" alt="" width="24" height="24">У дорогу</a><a href="/uk/wiki/wilds/"><img src="/assets/ico/wilds.png" alt="" width="24" height="24">Дикі місця</a><a href="/uk/wiki/finds/"><img src="/assets/ico/finds.png" alt="" width="24" height="24">Торговець і знахідки</a><a href="/uk/wiki/fishing/"><img src="/assets/ico/fishing.png" alt="" width="24" height="24">Риболовля</a><a href="/uk/wiki/villages/"><img src="/assets/ico/villages.png" alt="" width="24" height="24">Села</a><a href="/uk/wiki/mechanics/"><img src="/assets/ico/mechanics.png" alt="" width="24" height="24">Дрібниці</a></div></details><article class="window w-pillagers"><header class="scene"><i class="fx pillagers-0"></i><h1 class="plate">Моби</h1></header><div class="table"><div class="sheet doc"><p class="lead">Моби тут не стоять на місці й не йдуть по прямій. Ніч небезпечніша, ніж у звичайному виживанні, особливо наодинці.</p><p>Новачка перші 20 хвилин за містом звичайні моби не чіпають, доки він не вдарить сам.</p>
+<h2>Поведінка</h2>
+<h3>Зомбі</h3>
+<ul>
+  <li>Якщо поряд кілька зомбі, вони обходять з флангів, а не йдуть ланцюжком.</li>
+  <li>Поранений зомбі відступає й може покликати інших.</li>
+  <li>Нападають гуртом, тож у вузькому проході безпечніше, ніж у полі.</li>
+</ul>
+<h3>Скелети</h3>
+<ul>
+  <li>Тримають дистанцію. Якщо підійти ближче, відійдуть.</li>
+  <li>Стріляють на ходу, зміщуючись убік, і займають вигідну позицію.</li>
+</ul>
+<h3>Ендермени</h3>
+<ul>
+  <li>Злостяться тільки тоді, коли подивитися їм прямо в очі.</li>
+  <li>Часто уникають стріл, телепортуючись за спину стрільцеві.</li>
+  <li>У близькому бою можуть перемістися вам за спину. У дощ шукають укриття.</li>
+</ul>
+<h3>Розбійники та набіги</h3>
+<ul>
+  <li>Розбійники ходять строєм і під час набігу швидко обирають ціль.</li>
+</ul>
+<h3>Тварини та ґолеми</h3>
+<ul>
+  <li>Корови, вівці й коні тримаються стадом. Ударите одну, і решта кинеться захищати.</li>
+  <li>Залізні ґолеми патрулюють село й помічають загрозу здалеку.</li>
+</ul>
+
+<h2>Поява мобів</h2>
+<p>Ворожі моби не виникають з повітря. Вони викопуються з-під землі, а ті, кому це не підходить, з’являються з хмаркою диму. Де земля осипається, там ось-ось хтось вилізе.</p>
+
+<figure class="shots"><div class="gallery"><a href="/assets/img/gallery/spawning/01.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/spawning/01.jpg" alt="Поява мобів: знімок 1" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/spawning/02.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/spawning/02.jpg" alt="Поява мобів: знімок 2" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/spawning/03.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/spawning/03.jpg" alt="Поява мобів: знімок 3" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/spawning/04.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/spawning/04.jpg" alt="Поява мобів: знімок 4" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/spawning/05.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/spawning/05.jpg" alt="Поява мобів: знімок 5" width="1280" height="720" loading="lazy"></a><a href="/assets/img/gallery/spawning/06.jpg" target="_blank" rel="noopener"><img src="/assets/img/gallery/spawning/06.jpg" alt="Поява мобів: знімок 6" width="1280" height="720" loading="lazy"></a></div><figcaption>Поява мобів, знімки Tschipcraft</figcaption></figure>
+
+<h2>Небезпечні варіанти</h2>
+<p>Звичайний моб під час появи може виявитися особливим варіантом. Шанс указано для кожної появи відповідного моба.</p>
+<div class="table-wrap"><table class="data"><thead><tr><th>Варіант</th><th>Хто</th><th>Шанс</th><th>Чим небезпечний</th></tr></thead><tbody><tr><td>Крипер-громила (Кріпер-здоровань)</td><td data-th="Хто">Кріпер</td><td data-th="Шанс" class='num'>14 %</td><td data-th="Чим небезпечний">Окрім вибуху, ще й б’є зблизька і відкидає назад.</td></tr><tr><td>Ядовитый зомби (Отруйний зомбі)</td><td data-th="Хто">Зомбі</td><td data-th="Шанс" class='num'>16 %</td><td data-th="Чим небезпечний">Удар отруює: отрута I на 4 с.</td></tr><tr><td>Фантом-похититель (Фантом-викрадач)</td><td data-th="Хто">фантом</td><td data-th="Шанс" class='num'>13 %</td><td data-th="Чим небезпечний">Хапає гравця, піднімає на 10–20 блоків і відпускає.</td></tr><tr><td>Паук-ловец (Павук-ловець)</td><td data-th="Хто">Павук</td><td data-th="Шанс" class='num'>7 %</td><td data-th="Чим небезпечний">Обплутує павутиною на 3 с із відстані до 6 блоків.</td></tr><tr><td>Паучья матка (Павуча матка)</td><td data-th="Хто">Павук</td><td data-th="Шанс" class='num'>5 %</td><td data-th="Чим небезпечний">Після смерті випускає 3 отруйних печерних павучків.</td></tr><tr><td>Арканный лучник (Арканний лучник)</td><td data-th="Хто">Скелет</td><td data-th="Шанс" class='num'>8 %</td><td data-th="Чим небезпечний">Скелет у залізних обладунках. Від ближнього бою тікає телепортом (до 2 разів), стріли сповільнюють (II, 3 с).</td></tr><tr><td>Предводитель мумий (Ватажок мумій)</td><td data-th="Хто">Висушень</td><td data-th="Шанс" class='num'>8 %</td><td data-th="Чим небезпечний">Лише в пустелі. Висушень у кольчузі, приводить почет із 6 прислужників.</td></tr><tr><td>Визер-рыцарь (Візер-лицар)</td><td data-th="Хто">Візер-скелет</td><td data-th="Шанс" class='num'>12 %</td><td data-th="Чим небезпечний">Підкидає в повітря й накладає висушення на 3 с.</td></tr><tr><td>Эндермен-скиталец (Ендермен-блукач)</td><td data-th="Хто">Ендермен</td><td data-th="Шанс" class='num'>19 %</td><td data-th="Чим небезпечний">У бою телепортується на відстань до 10 блоків.</td></tr></tbody></table></div>
+
+<h2>Боси</h2>
+<p>Зрідка замість звичайного моба з’являється бос, а мандрівні боси приходять до гравців самі. Усе про них у розділі <a href="/uk/wiki/bosses/">«Боси»</a>.</p>
+
+<h2 id="slozhnost">Складність зростає разом з вами</h2>
+<p>У вашого спорядження є ступінь, від першого до п’ятого, а з тавром до восьмого. Що кращий надітий набір, то він вищий, і про його зміну вам повідомляють. Моби навколо підлаштовуються під цей ступінь.</p>
+<div class="table-wrap">
+  <table class="data">
+    <thead><tr><th>Ступінь</th><th>Здоров’я мобів</th><th>Їхня шкода</th><th>Що додається</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><td data-th="Здоров’я мобів" class="num">звичайне</td><td data-th="Їхня шкода" class="num">звичайна</td><td data-th="Що додається">усе як у ванільній грі</td></tr>
+      <tr><td class="num">2</td><td data-th="Здоров’я мобів" class="num">×1,1</td><td data-th="Їхня шкода" class="num">×1,05</td><td data-th="Що додається">зомбі та павуки кидаються ривком</td></tr>
+      <tr><td class="num">3</td><td data-th="Здоров’я мобів" class="num">×1,2</td><td data-th="Їхня шкода" class="num">×1,1</td><td data-th="Що додається">лучники стріляють залпом із трьох стріл</td></tr>
+      <tr><td class="num">4</td><td data-th="Здоров’я мобів" class="num">×1,3</td><td data-th="Їхня шкода" class="num">×1,15</td><td data-th="Що додається">кріпер вибухає помітно швидше</td></tr>
+      <tr><td class="num">5</td><td data-th="Здоров’я мобів" class="num">×1,4</td><td data-th="Їхня шкода" class="num">×1,2</td><td data-th="Що додається">ватажки 10%, додаткова здобич 30%</td></tr>
+      <tr><td class="num">6</td><td data-th="Здоров’я мобів" class="num">×1,6</td><td data-th="Їхня шкода" class="num">×1,3</td><td data-th="Що додається">лише з тавром, ватажки 14%, здобич 38%</td></tr>
+      <tr><td class="num">7</td><td data-th="Здоров’я мобів" class="num">×1,8</td><td data-th="Їхня шкода" class="num">×1,4</td><td data-th="Що додається">лише з тавром, ватажки 18%, здобич 46%</td></tr>
+      <tr><td class="num">8</td><td data-th="Здоров’я мобів" class="num">×2</td><td data-th="Їхня шкода" class="num">×1,5</td><td data-th="Що додається">лише з тавром, ватажки 24%, здобич 55%</td></tr>
+    </tbody>
+  </table>
+</div>
+<ul>
+  <li>Ступінь береться в найближчого гравця в межах 64 блоків, тому поруч із новачком моби лишаються слабкими.</li>
+  <li>На найвищому ступені приблизно з кожного третього моба падає щось додаткове.</li>
+  <li>Зняти обладунки перед вилазкою не допоможе. Ступінь пам’ятає ваш найкращий набір за останні п’ять хвилин, а моб сильнішає в ту мить, коли обирає вас ціллю.</li>
+  <li>У босів і рідкісних громил складність своя, ступінь на них не впливає.</li>
+</ul>
+
+<h2 id="kleymo">Тавро</h2>
+<p>П’ятий ступінь означає повний незерит, далі спорядження не росте. Тавро продовжує шкалу. Ви самі піднімаєте складність, і моби вважають вас на ступінь вищим. Таврувати можна до трьох разів, до восьмого ступеня.</p>
+<ul>
+  <li>Тавро не зводиться. Натисніть прутом, потім присядьте й натисніть ще раз.</li>
+  <li>Що вищий ступінь, то частіше ватажки й додаткова здобич. <a href="/uk/wiki/season/#ochki">Очки сезону</a> перше тавро множить на 1,25, друге на 1,5, третє на 2.</li>
+  <li>Таврованого видно. Над ним проходять іскри душі, по одній на ступінь.</li>
+  <li>Тавро вважається вашим ступенем і для всього іншого. Моби поряд з вами міцніші, ніж поряд із вашим сусідом без тавра.</li>
+</ul>
+<p><a href="/uk/wiki/crafts/#brand_iron">Рецепт тавра</a></p>
+
+<h2 id="vozhaki">Ватажки</h2>
+<p>Зрідка замість звичайного моба з’являється ватажок. Він світиться, здоров’я в нього в півтора раза більше, а на удар він відповідає покликом. На поклик приходить рядова нечисть, але не більше двох разів за його життя.</p>
+<div class="note">
+  <p>Ватажка видно здалеку за світінням. Якщо не готові до довгого бою, обійдіть його, вічно він не переслідує.</p>
+</div>
+
+<h2 id="nashestviya">Навали</h2>
+<p>Приблизно кожна шоста ніч оголошується неспокійною. До тих, хто під відкритим небом, підтягуються додаткові моби, міцніші за звичайних, і здобичі з них удвічі більше. До світанку все закінчується.</p>
+
+<h2 id="ohota">Полювання</h2>
+<p>Раз на чотири години десь виходить іменний звір. В оголошенні є лише сторона світу й біом. Кожен, хто завдав хоча б десяту частину шкоди, отримує 25 очок сезону і трофей, два незеритові уламки. Трофей одразу лягає в сумку. Щовівторка й щочетверга звір виходить недалеко від застави, це <a href="/uk/wiki/season/#ohota">велике полювання</a>.</p>
+<p class="muted">Речі, які сама гра показує лише російською, і тут названо так само. Так їх легше знайти в грі.</p></div></div></article></main></div>
+
+<footer class="foot"><div class="in">
+  <nav aria-label="Посилання внизу сторінки"><a href="/uk/start/">Як почати</a><a href="/uk/wiki/">Вікі</a><a href="/uk/rules/">Правила</a><a href="/uk/changelog/">Зміни</a><a href="http://solocraft.dat.gg:17170" rel=noopener>Карта світу</a><a href="/uk/privacy/">Конфіденційність</a><a href="/uk/authors/">Автори</a><a href="https://vk.ru/solocraft_mc" rel=noopener>VK</a><a href="https://discord.gg/ZYMVwPHPAq" rel=noopener>Discord</a></nav>
+  <p>SoloCraft, сервер Minecraft 26.3 на Java. Не пов’язаний з Mojang і Microsoft. Текстури предметів належать Mojang.</p>
+</div></footer>
+<script src="/assets/site.js?4e1890b8" defer></script>
+<script src="/assets/seek.js?81add5f5" defer></script>
+</body>
+</html>

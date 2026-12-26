@@ -1,0 +1,115 @@
+.gear-ware { --s: 32px; display: block; flex: none; width: var(--s); height: var(--s); background: url(/assets/wiki/gear.webp?173cd2cd) calc(var(--x, 0) * var(--s) * -1) calc(var(--y, 0) * var(--s) * -1) / calc(var(--s) * 16) auto; }
+
+.gear-lore { padding: 12px 14px; background: #1b120c; box-shadow: 0 0 0 3px #1b120c, inset 0 0 0 2px #c08a2c; color: #bdb4ab; overflow-wrap: anywhere; }
+.gear-lore b { font-weight: 400; color: #fff; }
+.gear-lore .gl-name { display: block; font: 600 16px/22px var(--mono); }
+.gear-lore .r-common { color: #fff; }
+.gear-lore .r-uncommon { color: #55ff55; }
+.gear-lore .r-rare { color: #ff8cff; }
+.gear-lore .r-epic { color: #d27aff; }
+.gear-lore .r-mythic { color: #ffaa00; }
+.gear-lore .gl-head { margin-top: 12px; color: #ffb52e; }
+.gear-lore .gl-when { margin-top: 12px; }
+.gear-lore .gl-perk { padding-left: 16px; text-indent: -16px; }
+.gear-lore .gl-perk::before { content: "◆"; display: inline-block; width: 16px; color: #fff; font-size: 11px; text-indent: 0; }
+.gear-lore .gl-perk i { font-style: normal; color: #ffe95c; }
+.gear-lore .gl-perk em { color: #ff7a6b; }
+.gear-lore .gl-off { color: #93897f; }
+.gear-lore .gl-head ~ .gl-off::before { content: "• "; }
+.gear-lore .gl-gem { display: flex; align-items: center; gap: 8px; color: #e9e1d9; }
+.gear-lore .gl-gem .gear-ware { --s: 18px; }
+.gear-lore .curse { color: #ff7a6b; }
+.gear-lore .gl-good { color: #6fe06f; }
+.gear-lore .gl-mail { color: #9aa3ff; }
+.doc .gc-name { margin: 0 0 10px; min-height: 24px; font-weight: 600; }
+
+.gear-chest { container: chest / inline-size; margin: 0 0 1.5em; }
+.gear-chest [hidden], .gear-hall [hidden] { display: none; }
+.gc-where { display: grid; grid-template-columns: 124px minmax(0, 1fr); margin: 0 0 10px; }
+.doc .gc-where p { margin: 0; padding: 9px 0 0; color: var(--muted); }
+.gc-where > div, .doc .gc-more { display: flex; flex-wrap: wrap; gap: 4px; }
+.gc-where .btn { display: inline-flex; align-items: center; gap: 8px; }
+.gc-where .gear-ware, .gc-key .gear-ware { --s: 18px; }
+.doc .gc-key { display: flex; align-items: center; gap: 8px; margin: 14px 0; color: var(--muted); }
+.gc-row { display: grid; grid-template-columns: 384px minmax(0, 1fr); gap: 20px; align-items: start; min-height: 330px; }
+.gc-window { container: box / inline-size; margin: 3px; padding: 10px 9px 11px; background: #c6c6c6; box-shadow: inset 3px 3px 0 #fff, inset -3px -3px 0 #555, 0 0 0 3px #000; }
+.doc .gc-window p { margin: 0 0 8px; font: 400 16px/20px var(--pixel); color: #3f3f3f; }
+.gc-grid { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); }
+.gc-grid .slot { position: relative; width: 100%; height: auto; aspect-ratio: 1; padding: 0; border: 0; appearance: none; cursor: pointer; }
+.gc-grid .slot:disabled { cursor: default; }
+.gc-grid .slot b { position: absolute; right: 2px; bottom: 2px; font: 400 16px/12px var(--pixel); color: #fff; text-shadow: 2px 2px 0 #3f3f3f; }
+.gc-grid .slot.rare::after { content: ""; position: absolute; left: 2px; right: 2px; bottom: 2px; height: 3px; background: currentColor; }
+.gc-grid .slot:not(:disabled):hover { background-color: #b4b4b4; }
+.gc-grid .slot.on { z-index: 1; background-color: #c6c6c6; outline: 3px solid var(--ink); }
+.gc-grid .slot:focus-visible { z-index: 2; outline: 3px solid var(--link); }
+.gc-grid .r-common { color: #fff; }
+.gc-grid .r-uncommon { color: #55ff55; }
+.gc-grid .r-rare { color: #ff8cff; }
+.gc-grid .r-epic { color: #b04dff; }
+.gc-grid .r-mythic { color: #ffaa00; }
+.doc .gc-more { margin: 16px 0 10px; }
+.doc .gc-tally { margin: 0; }
+.gc-tally .rarity { display: inline-block; margin: 2px 0; }
+@container box (max-width: 340px) { .gc-grid .gear-ware { --s: 26px; } }
+@container chest (max-width: 639px) {
+  .gc-row { grid-template-columns: minmax(0, 1fr); gap: 16px; min-height: 0; }
+  .gc-window { max-width: 384px; }
+}
+
+.gear-hall { margin: 0 0 1.5em; }
+.doc .gear-hall .beast { margin: 0; }
+.gh-kinds { display: flex; flex-wrap: wrap; gap: 4px; margin: 10px 0 12px; }
+.gh-kinds .slot, .gh-slots .slot { padding: 0; border: 0; appearance: none; cursor: pointer; }
+.gh-kinds .slot:hover, .gh-slots .slot:not(:disabled):hover { background-color: #b4b4b4; }
+.gh-kinds .slot[aria-pressed="true"] { background-color: #c6c6c6; outline: 3px solid var(--ink); }
+.gh-kinds .slot:focus-visible, .gh-slots .slot:focus-visible, .gh-ranks button:focus-visible, .gh-name:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.gh-ranks { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 20px; }
+.gh-ranks button { min-height: 40px; padding: 6px 14px; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+.gh-ranks button[aria-pressed="true"] { box-shadow: 0 0 0 3px var(--ground), 0 0 0 6px var(--ink); }
+.gh-row { display: grid; grid-template: "list tip" auto "list about" auto "list slots" auto "list price" 1fr / minmax(0, 300px) minmax(0, 1fr); gap: 16px 24px; align-items: start; }
+.gh-list { grid-area: list; }
+.gh-tip { grid-area: tip; min-width: 0; }
+.gh-slots { grid-area: slots; }
+.doc .gh-price { grid-area: price; margin: 0; }
+.doc .gh-count { margin: 0 0 10px; font-weight: 600; }
+.doc .gh-list ul { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.doc .gh-list li { display: grid; grid-template-columns: minmax(0, 1fr) 40px 34px 40px; align-items: center; margin: 0; padding: 3px 0; border-bottom: 1px solid var(--line); }
+.doc .gh-list li::before { content: none; }
+.gh-name { min-height: 40px; padding: 4px 8px 4px 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.gh-name:hover, .gh-name[aria-pressed="true"] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.gh-list li.on .gh-name { font-weight: 600; }
+.gh-list .btn { width: 40px; min-height: 40px; padding: 0; justify-content: center; text-align: center; }
+.gh-list .btn:disabled { opacity: .35; cursor: default; }
+.gh-lv { text-align: center; font: 600 16px/1 var(--mono); }
+.doc .gh-about { grid-area: about; margin: 0; }
+.doc .gh-about:empty { display: none; }
+.doc .gh-slots p { margin: 0 0 8px; color: var(--muted); }
+.gh-slots > div { display: flex; flex-wrap: wrap; gap: 3px; margin: 0 0 14px; }
+.gh-slots .slot:disabled { cursor: default; }
+.gh-slots [data-gems] .slot:disabled .gear-ware { opacity: .4; }
+
+.gp-where { display: flex; flex-wrap: wrap; gap: 2px; width: 84px; }
+.gp-where .gear-ware { --s: 26px; }
+.gp-tops { display: inline-flex; background: #17120f; padding: 3px 2px; }
+.gp-tops i { width: 20px; font: 600 15px/20px var(--mono); text-align: center; }
+.gp-tops [data-no] { opacity: .45; }
+.gg-three { display: inline-flex; padding: 3px; background: #8b8b8b; }
+.gg-three .gear-ware { --s: 28px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .gear-chest.fresh .gc-grid .gear-ware { animation: gc-in .2s steps(3) backwards; animation-delay: calc(var(--n, 0) * 9ms); }
+  @keyframes gc-in { from { transform: translateY(-9px); opacity: 0; } }
+}
+
+@media (max-width: 1063px) { .gh-ranks button { padding: 6px 9px; font-size: 15px; } }
+@media (max-width: 759px) {
+  .gc-where { grid-template-columns: minmax(0, 1fr); }
+  .doc .gc-where p { padding: 0 0 6px; }
+  .gh-row { grid-template: "tip" "list" "about" "slots" "price" / minmax(0, 1fr); }
+  .doc .used .gh-about { position: sticky; bottom: 8px; z-index: 1; padding: 10px 12px; background: #fff; box-shadow: 0 0 0 3px var(--ink); }
+  .gh-kinds { display: grid; grid-template-columns: repeat(8, 1fr); }
+  .gh-kinds .slot { width: 100%; height: auto; aspect-ratio: 1; }
+  .gh-kinds .gear-ware { --s: 28px; }
+  .gp-where { width: auto; }
+}
+@media (max-width: 379px) { .gh-kinds .gear-ware { --s: 22px; } }

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Оборотень в посаде — SoloCraft</title>
+<meta name="description" content="Обновление SoloCraft 2.3.0. Дело об оборотне у знахарки, гонка гонцов за свёртками, походный костёр на первую ночь, зачарование «Заговор» и мелочи вроде голов мобов и мини-блоков.">
+<meta name="theme-color" content="#f5f3ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoloCraft">
+<meta property="og:title" content="Оборотень в посаде — SoloCraft">
+<meta property="og:description" content="Обновление SoloCraft 2.3.0. Дело об оборотне у знахарки, гонка гонцов за свёртками, походный костёр на первую ночь, зачарование «Заговор» и мелочи вроде голов мобов и мини-блоков.">
+<meta property="og:image" content="https://solocraftmc.uk/assets/img/cards/update-2.3.0.png">
+<link rel="canonical" href="https://solocraftmc.uk/changelog/2.3.0/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/img/icon.png">
+<link rel="alternate" hreflang="ru" href="https://solocraftmc.uk/changelog/2.3.0/">
+<link rel="alternate" hreflang="uk" href="https://solocraftmc.uk/uk/changelog/2.3.0/">
+<link rel="alternate" hreflang="be" href="https://solocraftmc.uk/be/changelog/2.3.0/">
+<link rel="alternate" hreflang="en" href="https://solocraftmc.uk/en/changelog/2.3.0/">
+<link rel="alternate" hreflang="pl" href="https://solocraftmc.uk/pl/changelog/2.3.0/">
+<link rel="alternate" hreflang="x-default" href="https://solocraftmc.uk/changelog/2.3.0/">
+<script>(function(){var L=["uk", "be", "en", "pl"],K="solocraft-lang",s;try{s=window.localStorage}catch(e){return}document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[hreflang]");if(a){try{s.setItem(K,a.getAttribute("hreflang"))}catch(e){}}},true);var p=location.pathname;if(p==="/404"||L.indexOf(p.split("/")[1])>=0)return;var want=null;try{want=s.getItem(K)}catch(e){}if(!want){var list=navigator.languages||[navigator.language||""];for(var i=0;i<list.length&&!want;i++){var c=String(list[i]).toLowerCase().split("-")[0];if(c==="ru")want="ru";else if(L.indexOf(c)>=0)want=c}want=want||"ru";try{s.setItem(K,want)}catch(e){}}if(want==="ru")return;location.replace("/"+want+p+location.search+location.hash)})();</script>
+<link rel="preload" href="/assets/fonts/plex-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?4e1890b8">
+<link rel="stylesheet" href="/assets/win/windows.css?4e1890b8">
+</head>
+<body>
+
+<a class="skip" href="#main">К содержанию</a>
+<header class="top"><div class="in">
+  <a class="brand" href="/"><img src="/assets/brand/mark.webp" alt="" width="42" height="38">SoloCraft</a>
+  <nav aria-label="Основное меню"><a href="/start/">Как начать</a><a href="/wiki/season/">Сезон</a><a href="/wiki/">Вики</a><a href="/rules/">Правила</a><a href="/changelog/" aria-current="page">Изменения</a></nav>
+  <span class="grow"></span>
+  <details class="lang"><summary aria-label="Язык">Русский</summary><div><a href="/changelog/2.3.0/" hreflang="ru" lang="ru" aria-current="true">Русский</a><a href="/uk/changelog/2.3.0/" hreflang="uk" lang="uk">Українська</a><a href="/be/changelog/2.3.0/" hreflang="be" lang="be">Беларуская</a><a href="/en/changelog/2.3.0/" hreflang="en" lang="en">English</a><a href="/pl/changelog/2.3.0/" hreflang="pl" lang="pl">Polski</a></div></details>
+  <button class="address" type="button" data-copy="solocraft.dat.gg" data-done="скопировано"><span>solocraft.dat.gg</span><small>скопировать</small></button>
+  <details class="burger"><summary>Меню</summary><div><a href="/start/">Как начать</a><a href="/wiki/season/">Сезон</a><a href="/wiki/">Вики</a><a href="/rules/">Правила</a><a href="/changelog/" aria-current="page">Изменения</a><div class="langs"><a href="/changelog/2.3.0/" hreflang="ru" lang="ru" aria-current="true">Русский</a><a href="/uk/changelog/2.3.0/" hreflang="uk" lang="uk">Українська</a><a href="/be/changelog/2.3.0/" hreflang="be" lang="be">Беларуская</a><a href="/en/changelog/2.3.0/" hreflang="en" lang="en">English</a><a href="/pl/changelog/2.3.0/" hreflang="pl" lang="pl">Polski</a></div></div></details>
+</div></header>
+<main id="main" class="shell solo"><article class="window w-orders"><header class="scene"><h1 class="plate long">Оборотень в посаде</h1></header><div class="table"><div class="sheet doc"><p class="lead">Всё новое можно пройти в одиночку.</p><h2 id="oboroten">Оборотень</h2>
+<ul>
+  <li>Один из посадских по ночам становится волком. Знахарка у избы раз в день даёт дело, а улики ищут в траве за избой, на плетне и в рассказах людей. <a href="/wiki/posad/#oboroten">Как вести дело</a>.</li>
+  <li>Угаданный выскакивает на площадь зверем. Перед прыжком он припадает к земле, и щит, поднятый в его сторону, его оглушает.</li>
+  <li>Раненый, он прячется в толпе посадских, но за ним остаются капли крови. Победителю дают титул «Волкодав».</li>
+</ul>
+
+<h2 id="gonka">Гонка гонцов</h2>
+<ul>
+  <li>Старшина гонцов прячет свёрток в 250 блоках от посада. Бегите к нему одни на время или вдвоём наперегонки, <a href="/wiki/posad/#gonka">подробнее</a>.</li>
+  <li>Свёрток видит только тот, кто бежит, а жемчуг, телепорт и полёт снимают с гонки.</li>
+</ul>
+
+<h2 id="koster">Первая ночь</h2>
+<ul>
+  <li>Если первая ночь застала новичка в мире, на закате ему дают походный костёр и вязанку брёвен. Чем больше дров, тем шире круг, куда не заходит нечисть. До рассвета у огня дают 15 очков и титул «Ночной сторож».</li>
+</ul>
+
+<h2 id="zagovor">Заговор и мелочи</h2>
+<ul>
+  <li><a href="/wiki/wounds/#zagovor">Заговор</a> встречается только в сундуках построек. Он один раз сохраняет при смерти самую ценную вещь.</li>
+  <li>Бирка «тихо» заставляет моба замолчать, с часами и компасом в руке видно время и сторону света.</li>
+  <li>С мобов падают головы, бродячий торговец продаёт мини-блоки, в котле с водой порошок твердеет в бетон, а эндермены больше не утаскивают блоки.</li>
+  <li>Ступени и люки выходят большими партиями, плиты собираются обратно в блоки, всё цветное перекрашивается. <a href="/wiki/mechanics/#melochi">Все рецепты</a>.</li>
+</ul>
+
+<h2 id="ispravleno">Исправлено</h2>
+<ul>
+  <li>В заставе и посаде щит, еда и лук работают, даже если смотреть в землю.</li>
+  <li>На жителях посада и заставы больше не появляются тыквы вместо шапок.</li>
+</ul>
+<p class="muted">Обновление 2.3.0, 15 декабря 2026. <a href="/changelog/">Все изменения</a></p></div></div></article></main>
+
+<footer class="foot"><div class="in">
+  <nav aria-label="Ссылки внизу страницы"><a href="/start/">Как начать</a><a href="/wiki/">Вики</a><a href="/rules/">Правила</a><a href="/changelog/">Изменения</a><a href="http://solocraft.dat.gg:17170" rel=noopener>Карта мира</a><a href="/privacy/">Конфиденциальность</a><a href="/authors/">Авторы</a><a href="https://vk.ru/solocraft_mc" rel=noopener>ВКонтакте</a><a href="https://discord.gg/ZYMVwPHPAq" rel=noopener>Discord</a></nav>
+  <p>SoloCraft, сервер Minecraft 26.3 на Java. Не связан с Mojang и Microsoft. Текстуры предметов принадлежат Mojang.</p>
+</div></footer>
+<script src="/assets/site.js?4e1890b8" defer></script>
+</body>
+</html>

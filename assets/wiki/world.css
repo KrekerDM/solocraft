@@ -1,0 +1,50 @@
+.wg { container: globe / inline-size; margin: 0 0 1.6em; }
+.wg [hidden] { display: none; }
+.on > .wg-in { display: grid; grid-template-columns: minmax(0, 1fr) 216px; gap: 0 20px; }
+.wg-say, .wg-sets { grid-column: 1 / -1; }
+.wg-big { display: none; }
+.wg .beast { margin: 0; }
+.wg .beast-view { background: #d3dee6; }
+.wg[data-night] .beast-view { background: #101a30; }
+.wg-mark { position: absolute; left: 4px; top: 0; font: 400 14px/20px var(--mono); color: #2b2320; pointer-events: none; }
+.wg[data-night] .wg-mark { color: #cfd6e6; }
+.wg-hud { padding: 10px 12px 12px; background: #1c1b1f; color: #fff; }
+.doc .wg-hud p { display: flex; align-items: center; gap: 8px; margin: 0 0 4px; font-weight: 700; }
+.wg-hud i { width: 14px; height: 14px; background: url(/assets/wiki/season.png?173cd2cd) 0 0 / 14px 14px no-repeat; image-rendering: pixelated; }
+.doc .wg-hud dl, .doc .wg-sum { margin: 0; }
+.wg-hud dl div, .wg-sum div { display: flex; justify-content: space-between; gap: 12px; }
+.wg-hud dt { margin: 0; font-weight: 400; color: #a8a8a8; }
+.doc .wg-hud dd { margin: 0; color: #fff; }
+.doc .wg-hud dd.gold { color: #ffc24d; }
+.doc .wg-hud dd.red { color: #ff6b63; }
+.doc .wg-sum { margin-top: 14px; }
+.wg-sum div { padding: 5px 0; border-bottom: 1px solid var(--line); }
+.wg-sum dt { margin: 0; font-weight: 400; color: var(--muted); }
+.doc .wg-sum dd { margin: 0; font: 400 16px/24px var(--mono); white-space: nowrap; }
+.doc .wg-say { min-height: 78px; margin: 16px 0 18px; font-weight: 600; }
+.wg-set { display: grid; grid-template-columns: 132px minmax(0, 1fr); margin: 0 0 10px; }
+.doc .wg-set p { margin: 0; padding: 9px 0 0; color: var(--muted); }
+.wg-set > div { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.wg-set .rule { flex: 1 1 100%; margin: 2px; }
+.wg-set .btn:disabled { opacity: .45; cursor: default; }
+
+.risky .num { white-space: nowrap; }
+.risky .wt-kill, .risky .wt-hurt, .risky .wt-cold, .risky .wt-hot, .risky .wt-burn { font-weight: 700; }
+.risky .wt-kill, .risky .wt-hurt { color: #1f4fae; }
+.risky .wt-cold { color: #2f6f96; }
+.risky .wt-hot { color: #9a5a00; }
+.risky .wt-burn { color: #b02a1c; }
+
+@container globe (max-width: 600px) {
+  .on > .wg-in { grid-template-columns: minmax(0, 1fr); }
+  .on .beast { position: sticky; top: 68px; z-index: 2; }
+  .wg-side { order: 1; margin-top: 10px; }
+  .wg-big { display: block; position: absolute; left: 12px; top: 8px; font: 400 32px/40px var(--pixel); color: #2b2320; pointer-events: none; }
+  .wg[data-night] .wg-big { color: #fff; }
+  .wg .wg-big.red { color: #c03028; }
+  .wg[data-night] .wg-big.red { color: #ff6b63; }
+  .wg .wg-big.gold { color: #9a5a00; }
+  .wg[data-night] .wg-big.gold { color: #ffc24d; }
+  .wg-set { grid-template-columns: minmax(0, 1fr); }
+  .doc .wg-set p { padding: 0 0 4px; }
+}

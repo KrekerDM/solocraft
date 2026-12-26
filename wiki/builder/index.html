@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Конструктор — SoloCraft</title>
+<meta name="description" content="Соберите схему из машин SoloCraft прямо в браузере и проверьте, хватит ли энергии и сколько нужно ресурсов.">
+<meta name="theme-color" content="#f5f3ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoloCraft">
+<meta property="og:title" content="Конструктор — SoloCraft">
+<meta property="og:description" content="Соберите схему из машин SoloCraft прямо в браузере и проверьте, хватит ли энергии и сколько нужно ресурсов.">
+<meta property="og:image" content="https://solocraftmc.uk/assets/brand/card.jpg">
+<link rel="canonical" href="https://solocraftmc.uk/wiki/builder/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/img/icon.png">
+<link rel="alternate" hreflang="ru" href="https://solocraftmc.uk/wiki/builder/">
+<link rel="alternate" hreflang="uk" href="https://solocraftmc.uk/uk/wiki/builder/">
+<link rel="alternate" hreflang="be" href="https://solocraftmc.uk/be/wiki/builder/">
+<link rel="alternate" hreflang="en" href="https://solocraftmc.uk/en/wiki/builder/">
+<link rel="alternate" hreflang="pl" href="https://solocraftmc.uk/pl/wiki/builder/">
+<link rel="alternate" hreflang="x-default" href="https://solocraftmc.uk/wiki/builder/">
+<script>(function(){var L=["uk", "be", "en", "pl"],K="solocraft-lang",s;try{s=window.localStorage}catch(e){return}document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[hreflang]");if(a){try{s.setItem(K,a.getAttribute("hreflang"))}catch(e){}}},true);var p=location.pathname;if(p==="/404"||L.indexOf(p.split("/")[1])>=0)return;var want=null;try{want=s.getItem(K)}catch(e){}if(!want){var list=navigator.languages||[navigator.language||""];for(var i=0;i<list.length&&!want;i++){var c=String(list[i]).toLowerCase().split("-")[0];if(c==="ru")want="ru";else if(L.indexOf(c)>=0)want=c}want=want||"ru";try{s.setItem(K,want)}catch(e){}}if(want==="ru")return;location.replace("/"+want+p+location.search+location.hash)})();</script>
+<link rel="preload" href="/assets/fonts/plex-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?4e1890b8">
+<link rel="stylesheet" href="/assets/win/windows.css?4e1890b8">
+<link rel="stylesheet" href="/assets/industry/bench.css?173cd2cd">
+</head>
+<body>
+
+<a class="skip" href="#main">К содержанию</a>
+<header class="top"><div class="in">
+  <a class="brand" href="/"><img src="/assets/brand/mark.webp" alt="" width="42" height="38">SoloCraft</a>
+  <nav aria-label="Основное меню"><a href="/start/">Как начать</a><a href="/wiki/season/">Сезон</a><a href="/wiki/" aria-current="page">Вики</a><a href="/rules/">Правила</a><a href="/changelog/">Изменения</a></nav>
+  <span class="grow"></span>
+  <details class="lang"><summary aria-label="Язык">Русский</summary><div><a href="/wiki/builder/" hreflang="ru" lang="ru" aria-current="true">Русский</a><a href="/uk/wiki/builder/" hreflang="uk" lang="uk">Українська</a><a href="/be/wiki/builder/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/builder/" hreflang="en" lang="en">English</a><a href="/pl/wiki/builder/" hreflang="pl" lang="pl">Polski</a></div></details>
+  <button class="address" type="button" data-copy="solocraft.dat.gg" data-done="скопировано"><span>solocraft.dat.gg</span><small>скопировать</small></button>
+  <details class="burger"><summary>Меню</summary><div><a href="/start/">Как начать</a><a href="/wiki/season/">Сезон</a><a href="/wiki/" aria-current="page">Вики</a><a href="/rules/">Правила</a><a href="/changelog/">Изменения</a><div class="langs"><a href="/wiki/builder/" hreflang="ru" lang="ru" aria-current="true">Русский</a><a href="/uk/wiki/builder/" hreflang="uk" lang="uk">Українська</a><a href="/be/wiki/builder/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/builder/" hreflang="en" lang="en">English</a><a href="/pl/wiki/builder/" hreflang="pl" lang="pl">Polski</a></div></div></details>
+</div></header>
+<main id="main" class="shell bench-page"><section class="bench" id="bench" aria-labelledby="b-title">
+  <header class="b-top">
+    <h1 id="b-title">Конструктор</h1>
+    <label class="b-pick"><span>Готовая схема</span>
+      <select>
+        <option value="">Выбрать</option>
+        <option value="press">Первый пресс</option>
+        <option value="double">Руда вдвое</option>
+        <option value="solar">Солнечная крыша</option>
+        <option value="lava">Лавовая станция</option>
+        <option value="sand">Булыжник, гравий, песок</option>
+        <option value="trees">Лесопилка на ветру</option>
+        <option value="craft">Кабели сами</option>
+        <option value="quarry">Карьер</option>
+        <option value="farm">Поле пшеницы</option>
+        <option value="mobs">Ферма мобов</option>
+        <option value="star">Звёздная пыль</option>
+        <option value="fish">Рыбалка</option>
+      </select>
+    </label>
+    <div class="b-tools">
+      <button type="button" class="btn" data-do="undo">Отменить</button>
+      <button type="button" class="btn" data-do="redo">Вернуть</button>
+      <button type="button" class="btn" data-do="clear">Очистить</button>
+      <button type="button" class="btn" data-do="share">Поделиться</button>
+    </div>
+  </header>
+
+  <div class="b-phone">
+    <p>Собирать схемы здесь нужно с компьютера, мышью. На телефоне блоки не расставить, зато готовые схемы можно покрутить и посмотреть, сколько на них уйдёт ресурсов.</p>
+    <button type="button" class="btn" data-do="copy">Скопировать адрес страницы</button>
+  </div>
+
+  <div class="b-none"><section class="b-none-say"><h2>В этом браузере 3D выключено</h2><p>Конструктор рисует машины в 3D и без него не откроется.</p><ul><li>В LibreWolf откройте «Настройки», раздел «LibreWolf», и поставьте галочку «Использовать WebGL».</li><li>В Chrome откройте «Настройки», раздел «Система», и включите «Использовать аппаратное ускорение графики, если оно доступно».</li><li>В другом браузере поищите в настройках аппаратное ускорение.</li></ul><p>Потом обновите страницу. Если 3D не появилось, откройте её в другом браузере.</p><button type="button" class="btn" data-copy="https://solocraftmc.uk/wiki/builder/" data-done="Адрес скопирован"><span>Скопировать адрес страницы</span></button></section><section><h2>Готовые схемы</h2><p>Их видно и без 3D. На странице схемы показаны все шаги и посчитано сырьё.</p><div class="b-plans"><a href="/wiki/machines/#shema-press"><img src="/assets/industry/still/press-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Первый пресс</span></a><a href="/wiki/processing/#shema-double"><img src="/assets/industry/still/double-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Руда вдвое</span></a><a href="/wiki/energy/#shema-solar"><img src="/assets/industry/still/solar-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Солнечная крыша</span></a><a href="/wiki/energy/#shema-lava"><img src="/assets/industry/still/lava-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Лавовая станция</span></a><a href="/wiki/processing/#shema-sand"><img src="/assets/industry/still/sand-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Булыжник, гравий, песок</span></a><a href="/wiki/autofarms/#shema-trees"><img src="/assets/industry/still/trees-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Лесопилка на ветру</span></a><a href="/wiki/processing/#shema-craft"><img src="/assets/industry/still/craft-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Кабели сами</span></a><a href="/wiki/quarry/#shema-quarry"><img src="/assets/industry/still/quarry-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Карьер</span></a><a href="/wiki/autofarms/#shema-farm"><img src="/assets/industry/still/farm-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Поле пшеницы</span></a><a href="/wiki/autofarms/#shema-mobs"><img src="/assets/industry/still/mobs-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Ферма мобов</span></a><a href="/wiki/quarry/#shema-star"><img src="/assets/industry/still/star-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Звёздная пыль</span></a><a href="/wiki/autofarms/#shema-fish"><img src="/assets/industry/still/fish-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Рыбалка</span></a></div></section></div>
+
+  <div class="b-main">
+    <div class="b-field">
+      <canvas tabindex="0" aria-label="Поле 16 на 16 блоков. Стрелки поворачивают вид."></canvas>
+      <div class="b-layers" hidden>
+        <button type="button" class="btn" data-layer="i">Предметы</button>
+        <button type="button" class="btn" data-layer="e">Энергия</button>
+        <button type="button" class="btn" data-layer="f">Жидкости</button>
+      </div>
+      <div class="b-cam">
+        <button type="button" class="btn" data-do="fit">Показать всё</button>
+        <button type="button" class="btn" data-do="near" aria-label="Ближе">+</button>
+        <button type="button" class="btn" data-do="far" aria-label="Дальше">−</button>
+      </div>
+      <div class="b-tag" hidden></div>
+      <p class="b-say" role="status">Загружаем модели машин</p>
+    </div>
+
+    <div class="b-clock">
+      <div class="b-speed">
+        <button type="button" class="btn" data-do="play">Пауза</button>
+        <button type="button" class="btn" data-speed="1" aria-pressed="true">×1</button>
+        <button type="button" class="btn" data-speed="5" aria-pressed="false">×5</button>
+        <button type="button" class="btn" data-speed="20" aria-pressed="false">×20</button>
+        <button type="button" class="btn" data-do="again">Сначала</button>
+        <button type="button" class="btn" data-do="hour">Час вперёд</button>
+      </div>
+      <span class="b-past"></span>
+      <label class="b-day" hidden><span>Время суток</span><input type="range" min="0" max="23999" step="250" value="6500"><output></output></label>
+      <label class="b-high" hidden><span>Высота места, y</span><input type="number" min="-60" max="300" value="64"></label>
+    </div>
+
+    <div class="b-store">
+      <div class="b-hands" role="group" aria-label="Инструменты">
+        <button type="button" class="btn" data-tool="hand">Рука</button>
+        <button type="button" class="btn" data-tool="wrench">Ключ</button>
+        <button type="button" class="btn" data-tool="pick">Кирка</button>
+        <button type="button" class="btn" data-do="turn">Повернуть</button>
+      </div>
+      <div>
+        <div class="b-tabs" role="tablist" aria-label="Что поставить"></div>
+        <div class="b-cells" id="b-cells" role="tabpanel"></div>
+      </div>
+    </div>
+
+    <div class="b-sums">
+      <section class="b-total" hidden><h2>Сделано</h2><div class="b-got"><span>Получилось</span><div></div></div><div class="b-gone"><span>Ушло</span><div></div></div><p class="muted"></p></section>
+      <section class="b-bill" hidden><h2>Что поставить</h2><div class="b-need"></div><h2>Сколько сырья</h2><div class="b-raw"></div></section>
+    </div>
+  </div>
+
+  <aside class="b-side" aria-label="О схеме">
+    <section class="b-power" hidden><h2>Энергия</h2><div class="b-body"></div></section>
+    <section class="b-bad" hidden><h2>Что исправить</h2><ul></ul></section>
+    <section class="b-win" hidden></section>
+    <section class="b-how"><h2>Как собирать</h2>
+      <ul>
+        <li>Возьмите блок внизу и нажмите на поле. Ещё раз на тот же блок внизу, и рука пустая.</li>
+        <li>С клавишей Shift блоки встают в ряд, так быстрее тянуть кабель.</li>
+        <li>Правая кнопка мыши убирает блок, если держать её и вести, поле двигается.</li>
+        <li>Колесо приближает, клавиша R поворачивает машину.</li>
+        <li>Нажмите на машину пустой рукой, и откроется её окно.</li>
+      </ul>
+    </section>
+  </aside>
+</section>
+
+<script type="application/json" id="bench-words">
+{
+  "broken": "Модели не загрузились. Обновите страницу, а если не помогло, откройте её в другом браузере.",
+  "tabs": { "power": "Энергия", "links": "Провода и хранение", "work": "Обработка", "world": "Добыча", "farm": "Фермы", "land": "Блоки" },
+  "hint": {
+    "hand": "Нажмите на машину, чтобы открыть её окно. Поле вращается мышью или пальцем.",
+    "wrench": "Нажимайте на сторону машины, чтобы сменить вход и выход. Нажатие на кабель режет его или соединяет снова.",
+    "pick": "Нажмите на блок, чтобы убрать его.",
+    "item": "{name} в руке. Нажмите на поле, чтобы поставить.",
+    "phone": "Поле вращается пальцем, нажмите на машину, чтобы узнать её название."
+  },
+  "no": {
+    "outside": "Поле кончилось.",
+    "taken": "Это место занято.",
+    "tall": "Ветряку нужно ещё три свободных блока над собой.",
+    "frame": "Рама карьера сюда не помещается."
+  },
+  "shut": "{name} с этой стороны ничего не принимает и не отдаёт.",
+  "close": "Закрыть окно",
+  "empty": "Пусто",
+  "thousand": "k",
+  "plainblock": "Обычный блок, в расчёте не участвует.",
+  "cable": "За тик проводит {e} J и {f} mB, за секунду до {i} предметов.",
+  "flow": "Сейчас идёт {n} J за тик.",
+  "noflow": "Сейчас ток не идёт.",
+  "energy": "{n} из {m} J",
+  "fluid": "{name}, {n} из {m} mB",
+  "charge": "Зарядить",
+  "drain": "Опустошить",
+  "pour": "Налить: {name}",
+  "pace": "Одна работа занимает {t}. Выход за час: {name}, {n}.",
+  "burns": "Одного хватает на {t}, это {n} J.",
+  "eats": "Тратит {n} J за тик.",
+  "eatsnight": "Работает только ночью и тратит до {n} J за тик.",
+  "nightly": "Одна работа занимает {t}. За ночь собирает 4 звёздной пыли.",
+  "sec": "{n} с",
+  "min": "{n} мин",
+  "minsec": "{m} мин {s} с",
+  "hourmin": "{h} ч {m} мин",
+  "rough": "Для этой машины конструктор считает только расход энергии.",
+  "want": "Нужно: {name}",
+  "lay": "Что положить",
+  "laysay": "Нажатие кладёт 64, с клавишей Shift одну штуку.",
+  "nofit": "Больше не помещается.",
+  "mode": "Что делать",
+  "pickrecipe": "Что собирать",
+  "modes": { "plate": "Пластины", "gear": "Шестерни", "insert": "Наливать", "extract": "Сливать", "replace": "Заменять землёй", "pump": "Только качать" },
+  "frame": "Сторона ямы",
+  "reach": "Дальность",
+  "ups": "Улучшения",
+  "up": { "speed": "Скорость", "efficiency": "Эффективность", "energy": "Энергоёмкость", "fluid": "Объём", "range": "Область" },
+  "upsay": {
+    "speed": "Работает быстрее, но и тратит больше.",
+    "efficiency": "Тратит меньше, генератор выдаёт больше.",
+    "energy": "Вмещает больше энергии.",
+    "fluid": "Вмещает больше жидкости.",
+    "range": "Достаёт дальше."
+  },
+  "turn": "Повернуть",
+  "remove": "Убрать",
+  "recipe": "Рецепт и описание",
+  "items": "/wiki/parts/",
+  "sides": "Настройка сторон",
+  "side": ["Спереди", "Слева", "Сзади", "Справа", "Сверху", "Снизу"],
+  "layer": { "i": "Предметы", "e": "Энергия", "f": "Жидкости" },
+  "modeside": { "no": "Ничего", "in": "Вход", "out": "Выход", "buf": "Вход + Выход" },
+  "noside": "глухая",
+  "sidehint": "Нажатие меняет направление, как гаечный ключ в игре.",
+  "state": {
+    "makes": "Вырабатывает {n} J за тик",
+    "brim": "Буфер полон, ток некому забрать",
+    "shut": "Блок сверху закрывает солнце",
+    "night": "Ночь, солнца нет",
+    "storm": "Ждёт грозу",
+    "fuel": "Нет топлива",
+    "thirst_water": "Нужна вода",
+    "thirst_lava": "Нужна лава",
+    "plug": "Не подключено к энергии",
+    "bolt": "Не хватает энергии",
+    "runs": "Делает: {name}",
+    "waits": "Начинает работу",
+    "empty": "Нечего обрабатывать",
+    "full": "Готовое некуда складывать",
+    "spill": "Складывать некуда, готовое падает на землю",
+    "flood": "Бак полон",
+    "wrong": "Для этой вещи нужна другая жидкость",
+    "recipe": "Рецепт не выбран",
+    "lack": "Не хватает: {name}",
+    "day": "Ждёт ночи",
+    "aims": "Ищет падающую звезду",
+    "pumps": "Качает: {name}",
+    "dry": "Под насосом нет жидкости",
+    "digs": "Копает",
+    "sows": "Сажает",
+    "sown": "Все грядки засеяны",
+    "reaps": "Собирает урожай",
+    "grows": "Ждёт, пока вырастет",
+    "feeds": "Сыплет костную муку",
+    "fishes": "Ловит рыбу",
+    "land": "Снизу нет воды",
+    "rod": "Нужна удочка",
+    "breeds": "Создаёт моба",
+    "catcher": "Нужен Покебол с пойманным мобом",
+    "hits": "Бьёт мобов",
+    "mobless": "Ждёт мобов",
+    "bin": "Уничтожает всё, что попало внутрь",
+    "waters": "Поливает",
+    "keeps": "Держит местность загруженной",
+    "charge": "Заряд {p} %",
+    "holds": "{name}, {n} mB",
+    "void": "Пусто",
+    "stock": "Предметов внутри: {n}",
+    "rough": "Работает"
+  },
+  "bad": {
+    "alone": "{name} без энергии. Подведите кабель или поставьте рядом генератор.",
+    "below": "{name} берёт энергию только снизу. Поставьте под неё кабель или ячейку.",
+    "above": "{name} подключается только сверху. Проведите кабель над ним.",
+    "gives": "{name} отдаёт энергию только вниз. Поставьте под неё кабель или ячейку.",
+    "lone": "{name} никуда не отдаёт энергию.",
+    "shade": "Над солнечной панелью стоит блок. Стекло солнцу не мешает, остальное мешает.",
+    "short": "Энергии не хватает. Генераторы дают {a}, машинам нужно {b} J за тик, поэтому они работают примерно на {p} % скорости.",
+    "thin": "{name} проводит только {n} J за тик, здесь этого мало.",
+    "tier": "{a} и {b} не соединяются. Поставьте между ними ячейку, бак или машину.",
+    "front": "Кабель упёрся в лицевую сторону. {name} спереди не подключается.",
+    "closed": "{name} с этой стороны не подключается.",
+    "both": "Жидкость стоит, обе стороны открыты и на вход, и на выход. Поставьте одной из них «Выход».",
+    "loop": "Печь возвращает слитки в дробитель, и он снова мелет их. Закройте печи выход в эту сторону."
+  },
+  "net": "Сеть {n}",
+  "balance": "Генераторы дают {a} J за тик, машинам нужно {b}.",
+  "spare": "Генераторы дают {a} J за тик, тратить пока некому.",
+  "nogen": "Машинам нужно {b} J за тик, генераторов нет.",
+  "sunny": "В полдень {n} J, здесь среднее за сутки.",
+  "starry": "Сборщик звёздной пыли работает только ночью, его расход тоже средний за сутки.",
+  "stacks": "{n}, это {s} по 64 и ещё {r}",
+  "sofar": "Сделано",
+  "perhour": "Сделано за час",
+  "spent": "Выработано {a} J, потрачено {b} J.",
+  "pause": "Пауза",
+  "play": "Пуск",
+  "copied": "Ссылка на схему скопирована.",
+  "address": "Адрес скопирован, откройте его на компьютере.",
+  "inbar": "Ссылка на схему теперь в адресной строке, скопируйте её оттуда.",
+  "badlink": "В ссылке не нашлось схемы, открываем пустое поле.",
+  "about": {"furnace_generator": "Сжигает уголь, дрова и другое топливо. Пока горит, даёт 80 J за тик.", "lava_generator": "Сжигает лаву и даёт 20 J за тик. Одно ведро горит 1 минута 40 секунд.", "solar_panel": "Работает днём под открытым небом, в полдень даёт 40 J за тик. Отдаёт энергию только вниз.", "wind_turbine": "Чем выше стоит, тем больше даёт. У верхней границы мира это 100 J за тик.", "lightning_exchanger": "Ловит молнии в грозу и запасает их энергию. Отдаёт её только вниз.", "basic_power_cell": "Запасает 1 000 000 J и отдаёт, когда генераторов не хватает.", "advanced_power_cell": "Запасает 10 000 000 J и отдаёт, когда генераторов не хватает.", "elite_power_cell": "Запасает 100 000 000 J и отдаёт, когда генераторов не хватает.", "ultimate_power_cell": "Запасает 1 000 000 000 J и отдаёт, когда генераторов не хватает.", "charger": "Заряжает джетпак, который в неё положили, по 500 J за тик.", "wireless_charger": "Заряжает джетпаки у всех, кто стоит не дальше 4 блоков от неё.", "storage_unit": "Хранит один вид вещей, до 2 147 483 647 штук.", "fluid_storage_unit": "Хранит одну жидкость без ограничения.", "basic_fluid_tank": "Вмещает 10 000 mB, в вёдрах это 10.", "advanced_fluid_tank": "Вмещает 50 000 mB, в вёдрах это 50.", "elite_fluid_tank": "Вмещает 250 000 mB, в вёдрах это 250.", "ultimate_fluid_tank": "Вмещает 1 250 000 mB, в вёдрах это 1 250.", "vacuum_chest": "Собирает вещи, которые лежат на земле не дальше 2 блоков.", "trash_can": "Уничтожает вещи и жидкости, вернуть их нельзя.", "mechanical_press": "Давит из слитков и самоцветов пластины или шестерёнки.", "pulverizer": "Мелет руду в пыль. Железа и золота выходит вдвое больше.", "electric_furnace": "Плавит вдвое быстрее обычной печи и не требует топлива.", "auto_crafter": "Собирает один предмет по рецепту, пока хватает материалов.", "fluid_infuser": "Наполняет вёдра, бутылки и губки. В другом режиме сливает из них жидкость в бак.", "freezer": "Делает лёд из воды.", "cobblestone_generator": "Делает булыжник, камень или обсидиан. Нужны и вода, и лава.", "electric_brewing_stand": "Варит по три зелья с выбранными эффектами. Огненный порошок не нужен.", "crystallizer": "Выращивает звёздный кристалл из блока звёздной пыли. Кабель подводят снизу.", "block_breaker": "Ломает блок перед собой и забирает то, что выпало.", "block_placer": "Ставит блоки перед собой, на каждый уходит 200 J.", "quarry": "Копает яму со стороной до 30 блоков и забирает всё, что выкопал.", "pump": "Выкачивает воду и лаву под собой. Кабель подходит только сверху.", "chunk_loader": "Не даёт местности уснуть, когда рядом никого нет.", "star_collector": "Ночью собирает звёздную пыль, на одну уходит 120 000 J.", "planter": "Сажает семена и саженцы перед собой. С мотыгой сам вспахивает землю.", "harvester": "Срезает всё, что выросло перед ним. Для деревьев нужен топор.", "fertilizer": "Сыплет костную муку на посевы перед собой.", "sprinkler": "Поливает грядки вокруг себя. Нужна только вода.", "tree_factory": "Выращивает дерево внутри себя и отдаёт брёвна. Саженец не тратится.", "auto_fisher": "Ловит рыбу в воде под собой. Нужна удочка, и она изнашивается.", "breeder": "Кормит животных перед собой, и у них появляется потомство.", "mob_killer": "Бьёт любых мобов перед собой, и животных тоже.", "mob_duplicator": "Раз в 20 секунд создаёт моба, которого вы поймали.", "basic_cable": "За тик проводит 500 J и 100 mB, за секунду до 8 предметов.", "advanced_cable": "За тик проводит 2 000 J и 400 mB, за секунду до 16 предметов.", "elite_cable": "За тик проводит 20 000 J и 1 600 mB, за секунду до 32 предметов.", "ultimate_cable": "За тик проводит 100 000 J и 6 400 mB, за секунду до 64 предметов.", "chest": "Сундук из обычной игры. Машина рядом сама берёт из него и складывает в него.", "barrel": "То же, что сундук. Открывается, даже если сверху стоит блок.", "water": "Нужна насосу и рыболову.", "lava": "Нужна насосу.", "glass": "Солнечной панели под ним светло.", "torch": "Не даёт воде рядом замёрзнуть."},
+  "plans": {
+    "press": "Генератор сжигает уголь и даёт энергию прессу. Слитки пресс берёт из сундука и туда же складывает пластины.",
+    "double": "Дробитель делает из одной руды две пыли, печь переплавляет их в слитки.",
+    "solar": "Днём десять панелей кормят пресс и заряжают ячейки, ночью он работает на запасе.",
+    "lava": "Насос качает лаву, кабель разносит её по генераторам и собирает с них энергию в ячейку.",
+    "sand": "Вода и лава дают булыжник. Первый дробитель мелет его в гравий, второй в песок.",
+    "trees": "Фабрика выращивает дерево внутри себя, саженец остаётся целым. На высоте 70 ей хватает двух ветряков.",
+    "craft": "Верстак собирает кабели, пока в сундуке есть железо и красная пыль.",
+    "quarry": "Карьер копает яму 7 на 7 позади себя, добыча уходит по кабелю в сундук.",
+    "farm": "Сборщик срезает спелую пшеницу, фермер сажает семена заново. Зимой под открытым небом поле стоит, ему нужны глухая крыша и лампы.",
+    "mobs": "Спаунер создаёт пойманного моба, убийца бьёт его, вакуумный сундук собирает добычу.",
+    "star": "Днём панели копят энергию в ячейке, ночью сборщики ловят на неё звёздную пыль.",
+    "fish": "Рыболову нужна вода прямо под ним, а факел рядом не даёт ей замёрзнуть в заснеженных землях. Удочки он берёт из сундука и туда же складывает улов."
+  }
+}
+</script>
+</main>
+
+<footer class="foot"><div class="in">
+  <nav aria-label="Ссылки внизу страницы"><a href="/start/">Как начать</a><a href="/wiki/">Вики</a><a href="/rules/">Правила</a><a href="/changelog/">Изменения</a><a href="http://solocraft.dat.gg:17170" rel=noopener>Карта мира</a><a href="/privacy/">Конфиденциальность</a><a href="/authors/">Авторы</a><a href="https://vk.ru/solocraft_mc" rel=noopener>ВКонтакте</a><a href="https://discord.gg/ZYMVwPHPAq" rel=noopener>Discord</a></nav>
+  <p>SoloCraft, сервер Minecraft 26.3 на Java. Не связан с Mojang и Microsoft. Текстуры предметов принадлежат Mojang.</p>
+</div></footer>
+<script src="/assets/site.js?4e1890b8" defer></script>
+<script src="/assets/industry.js?173cd2cd" defer></script>
+<script src="/assets/industry/sim.js?173cd2cd" defer></script>
+<script src="/assets/industry/live.js?173cd2cd" defer></script>
+<script src="/assets/industry/bench.js?173cd2cd" defer></script>
+</body>
+</html>

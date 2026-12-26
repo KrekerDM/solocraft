@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kreator — SoloCraft</title>
+<meta name="description" content="Zbuduj schemat z maszyn SoloCraft prosto w przeglądarce i sprawdź, czy wystarczy energii i ile potrzeba surowców.">
+<meta name="theme-color" content="#f5f3ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoloCraft">
+<meta property="og:title" content="Kreator — SoloCraft">
+<meta property="og:description" content="Zbuduj schemat z maszyn SoloCraft prosto w przeglądarce i sprawdź, czy wystarczy energii i ile potrzeba surowców.">
+<meta property="og:image" content="https://solocraftmc.uk/assets/brand/card.jpg">
+<link rel="canonical" href="https://solocraftmc.uk/pl/wiki/builder/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/img/icon.png">
+<link rel="alternate" hreflang="ru" href="https://solocraftmc.uk/wiki/builder/">
+<link rel="alternate" hreflang="uk" href="https://solocraftmc.uk/uk/wiki/builder/">
+<link rel="alternate" hreflang="be" href="https://solocraftmc.uk/be/wiki/builder/">
+<link rel="alternate" hreflang="en" href="https://solocraftmc.uk/en/wiki/builder/">
+<link rel="alternate" hreflang="pl" href="https://solocraftmc.uk/pl/wiki/builder/">
+<link rel="alternate" hreflang="x-default" href="https://solocraftmc.uk/wiki/builder/">
+<script>(function(){var L=["uk", "be", "en", "pl"],K="solocraft-lang",s;try{s=window.localStorage}catch(e){return}document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[hreflang]");if(a){try{s.setItem(K,a.getAttribute("hreflang"))}catch(e){}}},true);var p=location.pathname;if(p==="/404"||L.indexOf(p.split("/")[1])>=0)return;var want=null;try{want=s.getItem(K)}catch(e){}if(!want){var list=navigator.languages||[navigator.language||""];for(var i=0;i<list.length&&!want;i++){var c=String(list[i]).toLowerCase().split("-")[0];if(c==="ru")want="ru";else if(L.indexOf(c)>=0)want=c}want=want||"ru";try{s.setItem(K,want)}catch(e){}}if(want==="ru")return;location.replace("/"+want+p+location.search+location.hash)})();</script>
+<link rel="preload" href="/assets/fonts/plex-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?4e1890b8">
+<link rel="stylesheet" href="/assets/win/windows.css?4e1890b8">
+<link rel="stylesheet" href="/assets/industry/bench.css?173cd2cd">
+</head>
+<body>
+
+<a class="skip" href="#main">Przejdź do treści</a>
+<header class="top"><div class="in">
+  <a class="brand" href="/pl/"><img src="/assets/brand/mark.webp" alt="" width="42" height="38">SoloCraft</a>
+  <nav aria-label="Menu główne"><a href="/pl/start/">Jak zacząć</a><a href="/pl/wiki/season/">Sezon</a><a href="/pl/wiki/" aria-current="page">Wiki</a><a href="/pl/rules/">Zasady</a><a href="/pl/changelog/">Zmiany</a></nav>
+  <span class="grow"></span>
+  <details class="lang"><summary aria-label="Język">Polski</summary><div><a href="/wiki/builder/" hreflang="ru" lang="ru">Русский</a><a href="/uk/wiki/builder/" hreflang="uk" lang="uk">Українська</a><a href="/be/wiki/builder/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/builder/" hreflang="en" lang="en">English</a><a href="/pl/wiki/builder/" hreflang="pl" lang="pl" aria-current="true">Polski</a></div></details>
+  <button class="address" type="button" data-copy="solocraft.dat.gg" data-done="skopiowano"><span>solocraft.dat.gg</span><small>kopiuj</small></button>
+  <details class="burger"><summary>Menu</summary><div><a href="/pl/start/">Jak zacząć</a><a href="/pl/wiki/season/">Sezon</a><a href="/pl/wiki/" aria-current="page">Wiki</a><a href="/pl/rules/">Zasady</a><a href="/pl/changelog/">Zmiany</a><div class="langs"><a href="/wiki/builder/" hreflang="ru" lang="ru">Русский</a><a href="/uk/wiki/builder/" hreflang="uk" lang="uk">Українська</a><a href="/be/wiki/builder/" hreflang="be" lang="be">Беларуская</a><a href="/en/wiki/builder/" hreflang="en" lang="en">English</a><a href="/pl/wiki/builder/" hreflang="pl" lang="pl" aria-current="true">Polski</a></div></div></details>
+</div></header>
+<main id="main" class="shell bench-page"><section class="bench" id="bench" aria-labelledby="b-title">
+  <header class="b-top">
+    <h1 id="b-title">Kreator</h1>
+    <label class="b-pick"><span>Gotowy schemat</span>
+      <select>
+        <option value="">Wybierz</option>
+        <option value="press">Pierwsza prasa</option>
+        <option value="double">Podwójna ruda</option>
+        <option value="solar">Dach słoneczny</option>
+        <option value="lava">Stacja lawowa</option>
+        <option value="sand">Bruk, żwir, piasek</option>
+        <option value="trees">Tartak na wiatr</option>
+        <option value="craft">Kable same się robią</option>
+        <option value="quarry">Kamieniołom</option>
+        <option value="farm">Pole pszenicy</option>
+        <option value="mobs">Farma mobów</option>
+        <option value="star">Gwiezdny pył</option>
+        <option value="fish">Wędkarstwo</option>
+      </select>
+    </label>
+    <div class="b-tools">
+      <button type="button" class="btn" data-do="undo">Cofnij</button>
+      <button type="button" class="btn" data-do="redo">Ponów</button>
+      <button type="button" class="btn" data-do="clear">Wyczyść</button>
+      <button type="button" class="btn" data-do="share">Udostępnij</button>
+    </div>
+  </header>
+
+  <div class="b-phone">
+    <p>Budować tutaj trzeba na komputerze, myszą. Na telefonie nie ustawisz bloków, za to gotowe schematy można obracać i sprawdzić, ile pochłoną surowców.</p>
+    <button type="button" class="btn" data-do="copy">Skopiuj adres strony</button>
+  </div>
+
+  <div class="b-none"><section class="b-none-say"><h2>W tej przeglądarce 3D jest wyłączone</h2><p>Kreator rysuje maszyny w 3D i bez tego się nie otworzy.</p><ul><li>W LibreWolf otwórz „Ustawienia”, sekcję „LibreWolf”, i zaznacz „Włącz WebGL”.</li><li>W Chrome otwórz „Ustawienia”, sekcję „System”, i włącz „Używaj akceleracji grafiki, gdy jest dostępna”.</li><li>W innej przeglądarce poszukaj w ustawieniach akceleracji sprzętowej.</li></ul><p>Potem odśwież stronę. Jeśli 3D się nie pojawi, otwórz ją w innej przeglądarce.</p><button type="button" class="btn" data-copy="https://solocraftmc.uk/pl/wiki/builder/" data-done="Adres skopiowany"><span>Skopiuj adres strony</span></button></section><section><h2>Gotowe schematy</h2><p>Widać je też bez 3D. Na stronie schematu są wszystkie kroki i policzone surowce.</p><div class="b-plans"><a href="/pl/wiki/machines/#shema-press"><img src="/assets/industry/still/press-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Pierwsza prasa</span></a><a href="/pl/wiki/processing/#shema-double"><img src="/assets/industry/still/double-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Podwójna ruda</span></a><a href="/pl/wiki/energy/#shema-solar"><img src="/assets/industry/still/solar-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Dach słoneczny</span></a><a href="/pl/wiki/energy/#shema-lava"><img src="/assets/industry/still/lava-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Stacja lawowa</span></a><a href="/pl/wiki/processing/#shema-sand"><img src="/assets/industry/still/sand-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Bruk, żwir, piasek</span></a><a href="/pl/wiki/autofarms/#shema-trees"><img src="/assets/industry/still/trees-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Tartak na wiatr</span></a><a href="/pl/wiki/processing/#shema-craft"><img src="/assets/industry/still/craft-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Kable same się robią</span></a><a href="/pl/wiki/quarry/#shema-quarry"><img src="/assets/industry/still/quarry-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Kamieniołom</span></a><a href="/pl/wiki/autofarms/#shema-farm"><img src="/assets/industry/still/farm-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Pole pszenicy</span></a><a href="/pl/wiki/autofarms/#shema-mobs"><img src="/assets/industry/still/mobs-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Farma mobów</span></a><a href="/pl/wiki/quarry/#shema-star"><img src="/assets/industry/still/star-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>Gwiezdny pył</span></a><a href="/pl/wiki/autofarms/#shema-fish"><img src="/assets/industry/still/fish-0.webp?173cd2cd" width="674" height="424" alt="" loading="lazy" decoding="async"><span>wędkowanie</span></a></div></section></div>
+
+  <div class="b-main">
+    <div class="b-field">
+      <canvas tabindex="0" aria-label="Pole 16 na 16 bloków. Strzałki obracają widok."></canvas>
+      <div class="b-layers" hidden>
+        <button type="button" class="btn" data-layer="i">Przedmioty</button>
+        <button type="button" class="btn" data-layer="e">Energia</button>
+        <button type="button" class="btn" data-layer="f">Płyny</button>
+      </div>
+      <div class="b-cam">
+        <button type="button" class="btn" data-do="fit">Pokaż wszystko</button>
+        <button type="button" class="btn" data-do="near" aria-label="Bliżej">+</button>
+        <button type="button" class="btn" data-do="far" aria-label="Dalej">−</button>
+      </div>
+      <div class="b-tag" hidden></div>
+      <p class="b-say" role="status">Wczytujemy modele maszyn</p>
+    </div>
+
+    <div class="b-clock">
+      <div class="b-speed">
+        <button type="button" class="btn" data-do="play">Pauza</button>
+        <button type="button" class="btn" data-speed="1" aria-pressed="true">×1</button>
+        <button type="button" class="btn" data-speed="5" aria-pressed="false">×5</button>
+        <button type="button" class="btn" data-speed="20" aria-pressed="false">×20</button>
+        <button type="button" class="btn" data-do="again">Od początku</button>
+        <button type="button" class="btn" data-do="hour">Godzina do przodu</button>
+      </div>
+      <span class="b-past"></span>
+      <label class="b-day" hidden><span>Pora dnia</span><input type="range" min="0" max="23999" step="250" value="6500"><output></output></label>
+      <label class="b-high" hidden><span>Wysokość miejsca, y</span><input type="number" min="-60" max="300" value="64"></label>
+    </div>
+
+    <div class="b-store">
+      <div class="b-hands" role="group" aria-label="Narzędzia">
+        <button type="button" class="btn" data-tool="hand">Ręka</button>
+        <button type="button" class="btn" data-tool="wrench">Klucz</button>
+        <button type="button" class="btn" data-tool="pick">Kilof</button>
+        <button type="button" class="btn" data-do="turn">Obróć</button>
+      </div>
+      <div>
+        <div class="b-tabs" role="tablist" aria-label="Co postawić"></div>
+        <div class="b-cells" id="b-cells" role="tabpanel"></div>
+      </div>
+    </div>
+
+    <div class="b-sums">
+      <section class="b-total" hidden><h2>Zrobiono</h2><div class="b-got"><span>Powstało</span><div></div></div><div class="b-gone"><span>Zużyto</span><div></div></div><p class="muted"></p></section>
+      <section class="b-bill" hidden><h2>Co postawić</h2><div class="b-need"></div><h2>Ile surowca</h2><div class="b-raw"></div></section>
+    </div>
+  </div>
+
+  <aside class="b-side" aria-label="O schemacie">
+    <section class="b-power" hidden><h2>Energia</h2><div class="b-body"></div></section>
+    <section class="b-bad" hidden><h2>Co poprawić</h2><ul></ul></section>
+    <section class="b-win" hidden></section>
+    <section class="b-how"><h2>Jak budować</h2>
+      <ul>
+        <li>Weź blok na dole i kliknij pole. Jeszcze raz ten sam blok na dole i ręka jest pusta.</li>
+        <li>Z klawiszem Shift bloki stają w rzędzie, tak szybciej ciągnie się kabel.</li>
+        <li>Prawy przycisk myszy usuwa blok, a gdy go przytrzymasz i pociągniesz, pole się przesuwa.</li>
+        <li>Kółko przybliża, klawisz R obraca maszynę.</li>
+        <li>Kliknij maszynę pustą ręką, a otworzy się jej okno.</li>
+      </ul>
+    </section>
+  </aside>
+</section>
+
+<script type="application/json" id="bench-words">
+{
+  "broken": "Modele się nie wczytały. Odśwież stronę, a jeśli to nie pomoże, otwórz ją w innej przeglądarce.",
+  "tabs": { "power": "Energia", "links": "Przewody i magazyny", "work": "Obróbka", "world": "Wydobycie", "farm": "Farmy", "land": "Bloki" },
+  "hint": {
+    "hand": "Kliknij maszynę, żeby otworzyć jej okno. Pole obraca się myszą albo palcem.",
+    "wrench": "Klikaj bok maszyny, żeby zmienić wejście i wyjście. Kliknięcie kabla przecina go albo łączy z powrotem.",
+    "pick": "Kliknij blok, żeby go usunąć.",
+    "item": "{name} w ręce. Kliknij pole, żeby postawić.",
+    "phone": "Pole obraca się palcem, dotknij maszyny, żeby poznać jej nazwę."
+  },
+  "no": {
+    "outside": "Pole się skończyło.",
+    "taken": "To miejsce jest zajęte.",
+    "tall": "Turbina wiatrowa potrzebuje jeszcze trzech wolnych bloków nad sobą.",
+    "frame": "Rama kamieniołomu się tu nie zmieści."
+  },
+  "shut": "{name} z tej strony niczego nie przyjmuje ani nie oddaje.",
+  "close": "Zamknij okno",
+  "empty": "Pusto",
+  "thousand": "k",
+  "plainblock": "Zwykły blok, nie liczy się w obliczeniach.",
+  "cable": "Na tick przesyła {e} J i {f} mB, na sekundę do {i} przedmiotów.",
+  "flow": "Teraz płynie {n} J na tick.",
+  "noflow": "Teraz prąd nie płynie.",
+  "energy": "{n} z {m} J",
+  "fluid": "{name}, {n} z {m} mB",
+  "charge": "Naładuj",
+  "drain": "Opróżnij",
+  "pour": "Wlej: {name}",
+  "pace": "Jedna praca zajmuje {t}. W godzinę powstaje: {name}, {n}.",
+  "burns": "Jeden starcza na {t}, to {n} J.",
+  "eats": "Zużywa {n} J na tick.",
+  "eatsnight": "Działa tylko w nocy i zużywa do {n} J na tick.",
+  "nightly": "Jedna praca zajmuje {t}. Przez noc zbiera 4 sztuki gwiezdnego pyłu.",
+  "sec": "{n} s",
+  "min": "{n} min",
+  "minsec": "{m} min {s} s",
+  "hourmin": "{h} h {m} min",
+  "rough": "Dla tej maszyny kreator liczy tylko zużycie energii.",
+  "want": "Potrzeba: {name}",
+  "lay": "Co włożyć",
+  "laysay": "Kliknięcie wkłada 64, z klawiszem Shift jedną sztukę.",
+  "nofit": "Więcej się nie zmieści.",
+  "mode": "Co robić",
+  "pickrecipe": "Co składać",
+  "modes": { "plate": "Płytki", "gear": "Koła zębate", "insert": "Wlewać", "extract": "Zlewać", "replace": "Zastępować ziemią", "pump": "Tylko pompować" },
+  "frame": "Bok wykopu",
+  "reach": "Zasięg",
+  "ups": "Ulepszenia",
+  "up": { "speed": "Prędkość", "efficiency": "Wydajność", "energy": "Energia", "fluid": "Pojemność", "range": "Obszar" },
+  "upsay": {
+    "speed": "Działa szybciej, ale i więcej zużywa.",
+    "efficiency": "Zużywa mniej, a generator daje więcej.",
+    "energy": "Mieści więcej energii.",
+    "fluid": "Mieści więcej płynu.",
+    "range": "Sięga dalej."
+  },
+  "turn": "Obróć",
+  "remove": "Usuń",
+  "recipe": "Receptura i opis",
+  "items": "/wiki/parts/",
+  "sides": "Konfiguracja boczna",
+  "side": ["Przód", "Lewo", "Tył", "Prawo", "Góra", "Dół"],
+  "layer": { "i": "Przedmioty", "e": "Energia", "f": "Płyny" },
+  "modeside": { "no": "Nic", "in": "Wejście", "out": "Wyjście", "buf": "Wejście i wyjście" },
+  "noside": "zamknięta",
+  "sidehint": "Kliknięcie zmienia kierunek, jak klucz w grze.",
+  "state": {
+    "makes": "Wytwarza {n} J na tick",
+    "brim": "Bufor jest pełny, nikt nie odbiera prądu",
+    "shut": "Blok na górze zasłania słońce",
+    "night": "Noc, nie ma słońca",
+    "storm": "Czeka na burzę",
+    "fuel": "Brak paliwa",
+    "thirst_water": "Potrzebna woda",
+    "thirst_lava": "Potrzebna lawa",
+    "plug": "Nie podłączono do energii",
+    "bolt": "Za mało energii",
+    "runs": "Robi: {name}",
+    "waits": "Zaczyna pracę",
+    "empty": "Nie ma czego obrabiać",
+    "full": "Nie ma gdzie odłożyć gotowych rzeczy",
+    "spill": "Nie ma gdzie odłożyć, gotowe spada na ziemię",
+    "flood": "Zbiornik jest pełny",
+    "wrong": "Ta rzecz potrzebuje innego płynu",
+    "recipe": "Nie wybrano receptury",
+    "lack": "Brakuje: {name}",
+    "day": "Czeka na noc",
+    "aims": "Szuka spadającej gwiazdy",
+    "pumps": "Pompuje: {name}",
+    "dry": "Pod pompą nie ma płynu",
+    "digs": "Kopie",
+    "sows": "Sadzi",
+    "sown": "Wszystkie grządki obsiane",
+    "reaps": "Zbiera plony",
+    "grows": "Czeka, aż urośnie",
+    "feeds": "Sypie mączkę kostną",
+    "fishes": "Łowi ryby",
+    "land": "Pod spodem nie ma wody",
+    "rod": "Potrzebna wędka",
+    "breeds": "Tworzy moba",
+    "catcher": "Potrzebny łapacz mobów ze złapanym mobem",
+    "hits": "Bije moby",
+    "mobless": "Czeka na moby",
+    "bin": "Niszczy wszystko, co trafi do środka",
+    "waters": "Podlewa",
+    "keeps": "Utrzymuje teren wczytany",
+    "charge": "Ładunek {p}%",
+    "holds": "{name}, {n} mB",
+    "void": "Pusto",
+    "stock": "Przedmiotów w środku: {n}",
+    "rough": "Pracuje"
+  },
+  "bad": {
+    "alone": "{name} nie ma energii. Doprowadź kabel albo postaw obok generator.",
+    "below": "{name} bierze energię tylko od dołu. Podłóż pod spód kabel albo ogniwo.",
+    "above": "{name} podłącza się tylko od góry. Poprowadź kabel nad nią.",
+    "gives": "{name} oddaje energię tylko w dół. Podłóż pod spód kabel albo ogniwo.",
+    "lone": "{name} nigdzie nie oddaje energii.",
+    "shade": "Nad panelem słonecznym stoi blok. Szkło słońcu nie przeszkadza, reszta tak.",
+    "short": "Energii jest za mało. Generatory dają {a}, a maszyny potrzebują {b} J na tick, więc pracują z prędkością około {p}%.",
+    "thin": "{name} przesyła tylko {n} J na tick, tutaj to za mało.",
+    "tier": "{a} i {b} się nie łączą. Postaw między nimi ogniwo, zbiornik albo maszynę.",
+    "front": "Kabel trafia w przód. {name} od przodu się nie podłącza.",
+    "closed": "{name} z tej strony się nie podłącza.",
+    "both": "Płyn stoi, obie strony są otwarte i na wejście, i na wyjście. Ustaw jednej z nich „Wyjście”.",
+    "loop": "Piec oddaje sztabki do kruszarki, a ona znów je miele. Zamknij piecowi wyjście w tę stronę."
+  },
+  "net": "Sieć {n}",
+  "balance": "Generatory dają {a} J na tick, maszyny potrzebują {b}.",
+  "spare": "Generatory dają {a} J na tick, na razie nikt tego nie zużywa.",
+  "nogen": "Maszyny potrzebują {b} J na tick, generatorów nie ma.",
+  "sunny": "W południe {n} J, tutaj średnia z całej doby.",
+  "starry": "Zbieracz gwiezdnego pyłu działa tylko w nocy, jego zużycie to też średnia z doby.",
+  "stacks": "{n}, czyli {s} po 64 i jeszcze {r}",
+  "sofar": "Zrobiono",
+  "perhour": "Zrobiono w godzinę",
+  "spent": "Wytworzono {a} J, zużyto {b} J.",
+  "pause": "Pauza",
+  "play": "Start",
+  "copied": "Skopiowano link do schematu.",
+  "address": "Skopiowano adres, otwórz go na komputerze.",
+  "inbar": "Link do schematu jest teraz w pasku adresu, skopiuj go stamtąd.",
+  "badlink": "W linku nie było schematu, otwieramy puste pole.",
+  "about": {"furnace_generator": "Spala węgiel, drewno i inne paliwo. Dopóki się pali, daje 80 J na tick.", "lava_generator": "Spala lawę i daje 20 J na tick. Jedno wiadro pali się 1 minuta 40 sekund.", "solar_panel": "Działa w dzień pod gołym niebem, w południe daje 40 J na tick. Oddaje energię tylko w dół.", "wind_turbine": "Im wyżej stoi, tym więcej daje. Przy górnej granicy świata to 100 J na tick.", "lightning_exchanger": "Łapie pioruny w burzę i gromadzi ich energię. Oddaje ją tylko w dół.", "basic_power_cell": "Gromadzi 1 000 000 J i oddaje, gdy generatory nie nadążają.", "advanced_power_cell": "Gromadzi 10 000 000 J i oddaje, gdy generatory nie nadążają.", "elite_power_cell": "Gromadzi 100 000 000 J i oddaje, gdy generatory nie nadążają.", "ultimate_power_cell": "Gromadzi 1 000 000 000 J i oddaje, gdy generatory nie nadążają.", "charger": "Ładuje jetpack, który do niej włożysz, po 500 J na tick.", "wireless_charger": "Ładuje jetpacki wszystkich, którzy stoją nie dalej niż 4 bloków od niej.", "storage_unit": "Przechowuje jeden rodzaj rzeczy, do 2 147 483 647 sztuk.", "fluid_storage_unit": "Przechowuje jeden płyn bez ograniczeń.", "basic_fluid_tank": "Mieści 10 000 mB, w wiadrach to 10.", "advanced_fluid_tank": "Mieści 50 000 mB, w wiadrach to 50.", "elite_fluid_tank": "Mieści 250 000 mB, w wiadrach to 250.", "ultimate_fluid_tank": "Mieści 1 250 000 mB, w wiadrach to 1 250.", "vacuum_chest": "Zbiera rzeczy, które leżą na ziemi nie dalej niż 2 bloków.", "trash_can": "Niszczy rzeczy i płyny, nie da się ich odzyskać.", "mechanical_press": "Tłoczy ze sztabek i klejnotów płytki albo koła zębate.", "pulverizer": "Miele rudę na pył. Żelaza i złota wychodzi dwa razy więcej.", "electric_furnace": "Przetapia dwa razy szybciej niż zwykły piec i nie potrzebuje paliwa.", "auto_crafter": "Składa jeden przedmiot według receptury, dopóki starcza materiałów.", "fluid_infuser": "Napełnia wiadra, butelki i gąbki. W drugim trybie zlewa z nich płyn do zbiornika.", "freezer": "Robi lód z wody.", "cobblestone_generator": "Robi bruk, kamień albo obsydian. Potrzebuje i wody, i lawy.", "electric_brewing_stand": "Warzy po trzy mikstury z wybranymi efektami. Płomienny proszek nie jest potrzebny.", "crystallizer": "Hoduje gwiezdny kryształ z bloku gwiezdnego pyłu. Kabel doprowadza się od dołu.", "block_breaker": "Niszczy blok przed sobą i zabiera to, co wypadło.", "block_placer": "Stawia bloki przed sobą, na każdy idzie 200 J.", "quarry": "Kopie dół o boku do 30 bloków i zabiera wszystko, co wykopie.", "pump": "Wypompowuje wodę i lawę pod sobą. Kabel podchodzi tylko od góry.", "chunk_loader": "Nie pozwala okolicy zasnąć, gdy nikogo nie ma w pobliżu.", "star_collector": "W nocy zbiera gwiezdny pył, na jeden idzie 120 000 J.", "planter": "Sadzi nasiona i sadzonki przed sobą. Z motyką sama spulchnia ziemię.", "harvester": "Ścina wszystko, co przed nią wyrosło. Do drzew potrzebna jest siekiera.", "fertilizer": "Sypie mączkę kostną na uprawy przed sobą.", "sprinkler": "Podlewa grządki wokół siebie. Potrzebuje tylko wody.", "tree_factory": "Hoduje drzewo w środku i oddaje pnie. Sadzonka się nie zużywa.", "auto_fisher": "Łowi ryby w wodzie pod sobą. Potrzebuje wędki, a wędka się zużywa.", "breeder": "Karmi zwierzęta przed sobą, a one mają młode.", "mob_killer": "Bije wszystkie moby przed sobą, zwierzęta też.", "mob_duplicator": "Raz na 20 sekund tworzy moba, którego złapiesz.", "basic_cable": "Na tick przesyła 500 J i 100 mB, na sekundę do 8 przedmiotów.", "advanced_cable": "Na tick przesyła 2 000 J i 400 mB, na sekundę do 16 przedmiotów.", "elite_cable": "Na tick przesyła 20 000 J i 1 600 mB, na sekundę do 32 przedmiotów.", "ultimate_cable": "Na tick przesyła 100 000 J i 6 400 mB, na sekundę do 64 przedmiotów.", "chest": "Skrzynia ze zwykłej gry. Maszyna obok sama z niej bierze i do niej odkłada.", "barrel": "To samo co skrzynia. Otwiera się, nawet gdy na wierzchu stoi blok.", "water": "Potrzebuje jej pompa i rybiarka.", "lava": "Potrzebuje jej pompa.", "glass": "Panel słoneczny ma pod nim światło.", "torch": "Nie pozwala wodzie obok zamarznąć."},
+  "plans": {
+    "press": "Generator spala węgiel i zasila prasę. Prasa bierze sztabki ze skrzyni i tam też odkłada płytki.",
+    "double": "Kruszarka robi z jednej rudy dwa pyły, a piec przetapia je na sztabki.",
+    "solar": "W dzień dziesięć paneli zasila prasę i ładuje ogniwa, a w nocy działa ona na zapasie.",
+    "lava": "Pompa ciągnie lawę, a kabel rozprowadza ją po generatorach i zbiera z nich energię do ogniwa.",
+    "sand": "Woda i lawa dają bruk. Pierwsza kruszarka miele go na żwir, druga na piasek.",
+    "trees": "Fabryka hoduje drzewo w środku, a sadzonka zostaje cała. Na wysokości 70 wystarczą jej dwie turbiny wiatrowe.",
+    "craft": "Stół składa kable, dopóki w skrzyni jest żelazo i sproszkowany redstone.",
+    "quarry": "Kamieniołom kopie za sobą dół 7 na 7, a urobek idzie kablem do skrzyni.",
+    "farm": "Żniwiarka ścina dojrzałą pszenicę, a sadzarka sieje ją od nowa. Zimą pole pod gołym niebem stoi, potrzebuje pełnego dachu i lamp.",
+    "mobs": "Duplikator tworzy złapanego moba, zabójca go bije, a skrzynia próżniowa zbiera łup.",
+    "star": "W dzień panele gromadzą energię w ogniwie, a w nocy zbieracze łapią dzięki niej gwiezdny pył.",
+    "fish": "Rybiarka potrzebuje wody tuż pod sobą, a pochodnia obok nie pozwala jej zamarznąć w śnieżnych krainach. Wędki bierze ze skrzyni i tam też odkłada połów."
+  }
+}
+</script>
+</main>
+
+<footer class="foot"><div class="in">
+  <nav aria-label="Linki w stopce"><a href="/pl/start/">Jak zacząć</a><a href="/pl/wiki/">Wiki</a><a href="/pl/rules/">Zasady</a><a href="/pl/changelog/">Zmiany</a><a href="http://solocraft.dat.gg:17170" rel=noopener>Mapa świata</a><a href="/pl/privacy/">Prywatność</a><a href="/pl/authors/">Autorzy</a><a href="https://vk.ru/solocraft_mc" rel=noopener>VK</a><a href="https://discord.gg/ZYMVwPHPAq" rel=noopener>Discord</a></nav>
+  <p>SoloCraft, serwer Minecraft 26.3 na Javie. Niezwiązany z Mojang ani Microsoft. Tekstury przedmiotów należą do Mojang.</p>
+</div></footer>
+<script src="/assets/site.js?4e1890b8" defer></script>
+<script src="/assets/industry.js?173cd2cd" defer></script>
+<script src="/assets/industry/sim.js?173cd2cd" defer></script>
+<script src="/assets/industry/live.js?173cd2cd" defer></script>
+<script src="/assets/industry/bench.js?173cd2cd" defer></script>
+</body>
+</html>

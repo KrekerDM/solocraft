@@ -1,0 +1,40 @@
+.flight { margin: 0 0 1.8em; }
+.flight-say[hidden] { display: none; }
+.flight canvas { display: block; width: 100%; height: 150px; image-rendering: pixelated; }
+.flight-marks { position: relative; height: 38px; }
+.flight-marks span { position: absolute; top: 4px; transform: translateX(-50%); font: 400 16px/20px var(--pixel); color: var(--muted); }
+.flight .data { margin: 0; }
+.flight td { white-space: nowrap; }
+.flight.live caption { display: none; }
+.flight caption { text-align: left; padding: 0 0 6px; color: var(--muted); }
+.flight td i { display: inline-block; width: 30px; margin: 0 12px 4px 0; border-top: 4px solid var(--link); }
+.flight td i.way-fly { border-color: var(--link); }
+.flight td i.way-soar { border-top: 4px dotted var(--ink); }
+.flight td i.way-dive { border-top: 4px dashed var(--ink); }
+
+.slopes { margin: 0 0 1.8em; }
+.slopes canvas { display: block; width: 100%; image-rendering: pixelated; }
+.slopes .data { margin: 0; table-layout: fixed; }
+.slopes caption { caption-side: bottom; text-align: left; padding: 8px 0 0; color: var(--muted); }
+.slopes th { font: 400 16px/1.3 var(--pixel); padding: 8px 0 7px; }
+.slopes td { font-weight: 600; font-size: 18px; padding-right: 0; }
+@media (max-width: 359px) { .slopes th { letter-spacing: -1px; } }
+
+.hands-say[hidden] { display: none; }
+.hands { position: relative; margin: 0 3px 1.4em; background: #131a2c; box-shadow: 0 0 0 3px #000; overflow: hidden; outline-offset: 5px; }
+.hands.live { height: 240px; }
+.hands canvas { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; cursor: grab; touch-action: pan-y; }
+.hands canvas.held { cursor: grabbing; }
+.hands canvas:focus-visible { outline: 3px solid var(--link); outline-offset: -3px; }
+.doc .hands.live .hands-line { position: absolute; left: 4px; right: 4px; bottom: 70px; margin: 0; }
+.doc .hands-line { margin: 14px 4px; text-align: center; font: 400 16px/22px var(--pixel); color: #fff; text-shadow: 2px 2px 0 #3f3f3f; pointer-events: none; }
+.hands-bar { position: absolute; left: 0; right: 0; bottom: 8px; display: flex; justify-content: center; gap: 14px; pointer-events: none; }
+.hands-bar[hidden] { display: none; }
+.hands-bar > div { display: flex; }
+.hands-slot { appearance: none; position: relative; width: 44px; height: 44px; padding: 0; border: 2px solid #1c1c1c; background: rgba(0, 0, 0, .5); box-shadow: inset 0 0 0 3px #8d8d8d; cursor: pointer; pointer-events: auto; }
+.hands-bar > div .hands-slot + .hands-slot { margin-left: -4px; }
+.hands-slot i { position: absolute; left: 4px; top: 4px; width: 32px; height: 32px; background: url(/assets/wiki/hands.png?173cd2cd) 0 0 / 2048px 96px; image-rendering: pixelated; }
+.hands-slot:hover { background: rgba(70, 70, 70, .6); }
+.hands-slot[aria-pressed="true"] { z-index: 1; box-shadow: inset 0 0 0 3px #fff, 0 0 0 3px #fff; }
+.hands-slot:focus-visible { z-index: 2; outline: 3px solid var(--link); outline-offset: 3px; }
+@media (max-width: 559px) { .hands-bar > div .hands-slot:nth-child(n + 6) { display: none; } }
