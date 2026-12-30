@@ -1,0 +1,69 @@
+.plot-i { display: block; flex: none; width: 32px; height: 32px; background: url(plots.webp) calc(var(--x) * -32px) calc(var(--y) * -32px) / 384px auto; }
+.doc .plot { margin: 0 0 2.2em; }
+.doc :is(.plot, .fight) [hidden] { display: none; }
+.plot > .beast { margin: 0; }
+.plot .beast-view { scroll-margin-top: 84px; }
+
+.plot-peg { position: absolute; left: 0; top: 0; z-index: 1; width: 60px; height: 60px; margin: -52px 0 0 -8px; padding: 0; border: 0; background: none; cursor: grab; touch-action: none; }
+.plot-peg i { position: absolute; left: 6px; top: 4px; width: 48px; height: 48px; background: url(plots.webp) calc(3 * -48px) calc(3 * -48px) / 576px auto; image-rendering: pixelated; rotate: 180deg; filter: drop-shadow(2px 0 #fff) drop-shadow(-2px 0 #fff) drop-shadow(0 2px #fff) drop-shadow(0 -2px #fff); }
+.plot-peg.left { margin-left: -52px; }
+.plot-peg.left i { rotate: 90deg; }
+.plot-peg:hover i { translate: 2px -2px; }
+.plot-peg.left:hover i { translate: -2px -2px; }
+.plot-peg.held { cursor: grabbing; }
+.plot-peg:focus-visible { outline: 3px solid var(--link); outline-offset: -4px; }
+.plot:not(.used) .plot-peg[data-hint]::after { content: attr(data-hint); position: absolute; right: 100%; top: 14px; padding: 5px 8px 4px; background: #17181b; color: #fff; font: 400 16px/1 var(--pixel); white-space: nowrap; }
+
+.plot-sets { display: flex; flex-wrap: wrap; gap: 3px; margin: 14px 0 12px; }
+.plot-sum { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 18px; margin: 0 0 14px; }
+.plot-sum dt { font-size: 15px; line-height: 1.3; color: var(--muted); }
+.plot-sum dd { margin: 4px 0 0; font: 400 22px/1.2 var(--pixel); }
+.doc .plot-chat { margin: 0; padding: 9px 12px; background: #17181b; color: #55ff55; font: 500 15px/1.45 var(--mono); }
+.doc .plot-chat.no { color: #ff7b7b; }
+
+.plot-levels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(0, 1.14fr) minmax(0, 1fr); gap: 6px; margin: 0 2px 10px; }
+.plot-level { display: grid; align-content: center; justify-items: start; gap: 5px; min-height: 58px; padding: 8px 10px; border: 0; background: #6e6e6e; color: #fff; font: 600 15px/1.2 var(--text); text-align: left; cursor: pointer; box-shadow: inset 2px 2px 0 #a8a8a8, inset -2px -2px 0 #4a4a4a, 0 0 0 2px #000; }
+.plot-level code { padding: 0; background: none; color: #e4e0d8; font: 500 13px/1 var(--mono); overflow-wrap: anywhere; }
+.plot-level:hover { background: #7a85bd; }
+.plot-level[aria-pressed="true"] { background: #3f3f3f; color: #ffdc4a; box-shadow: inset 2px 2px 0 #242424, inset -2px -2px 0 #7d7d7d, 0 0 0 2px #000; }
+.plot-level:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+
+.plot-tip { position: absolute; left: 0; top: 0; z-index: 1; padding: 4px 8px; background: #17181b; color: #fff; font: 600 14px/1.2 var(--text); white-space: nowrap; pointer-events: none; }
+.plot-told { min-height: 82px; margin: 10px 0 12px; }
+.doc .plot-need { margin: 0; line-height: 1.5; }
+.doc .plot-chat + .plot-need { margin-top: 8px; }
+.plot-things { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px 8px; }
+.plot-things button { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 2px; border: 0; background: none; color: inherit; font: 500 15px/1.25 var(--text); text-align: left; cursor: pointer; }
+.plot-things .slot { flex: none; }
+.plot-things button:hover .slot { background: #b4b4b4; }
+.plot-things button[aria-pressed="true"] { font-weight: 700; }
+.plot-things button[aria-pressed="true"] .slot { background: #6d79ad; box-shadow: inset 0 0 0 2px #fff, 0 0 0 1px #17181b; }
+.plot-things button:focus-visible { outline: 3px solid var(--link); outline-offset: 1px; }
+
+.plot-row { display: flex; flex-wrap: wrap; gap: 3px; margin: 0 0 7px; }
+.plot-rights td:first-child { width: 190px; }
+.plot-rights td:first-child b { display: inline-block; margin: 0 0 6px; }
+.plot-signs td:first-child { width: 86px; }
+.plot-signs .plot-row { flex-wrap: nowrap; margin: 0; }
+
+.plot-depth { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 16px 20px; margin: 0 0 1.6em; }
+.plot-depth figure { margin: 0; }
+.plot-depth img { display: block; width: 100%; height: auto; aspect-ratio: 320 / 288; object-fit: cover; object-position: left; image-rendering: pixelated; }
+.plot-depth figure + figure img { object-position: right; }
+.plot-depth figcaption { margin: 8px 0 0; font-size: 15px; color: var(--muted); }
+
+.fight .data { table-layout: fixed; }
+.fight .data th:first-child { width: 38%; }
+.fight .no td + td { color: #a3131f; }
+.fight .table-wrap { margin-top: 0; }
+
+@media (max-width: 767px) {
+  .plot-levels { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .plot-level { padding: 8px; }
+  .plot-level code { font-size: 12px; }
+  .plot-sum { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px; }
+  .plot-sum dd { font-size: 20px; }
+  .plot-told { min-height: 118px; }
+  .plot-things { grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); }
+  .doc .plot-rights td + td { margin-top: 10px; }
+}

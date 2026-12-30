@@ -1,0 +1,44 @@
+.doc .err { margin: 0 0 2.4em; }
+.doc .err-top { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 14px; }
+.err-top [data-deal] { margin-left: auto; }
+.err-board {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 18px; padding: 34px 28px 30px;
+  background: #b5824c url("/assets/wiki/cork.png") 0 0 / 192px; image-rendering: pixelated;
+  box-shadow: inset 0 0 0 3px #2b1a0e, inset 0 0 0 9px #5b3a20, inset 0 0 0 12px #3a2414;
+}
+.err-note {
+  position: relative; display: grid; grid-template-columns: 48px minmax(0, 1fr); column-gap: 12px; align-content: start; padding: 20px 14px 14px;
+  color: #33261a; background: #efe3c2 url("/assets/wiki/paper.png") 0 0 / 144px; box-shadow: 3px 3px 0 #7a4f29;
+}
+.err-note::before { content: ""; position: absolute; left: calc(50% - 6px); top: -10px; width: 12px; height: 16px; background: url("/assets/wiki/pins.png") 0 0 / 12px 48px; }
+.err-note[data-level="medium"]::before { background-position-y: -16px; }
+.err-note[data-level="hard"]::before { background-position-y: -32px; }
+.err-note.falls { animation: err-fall .3s steps(4) backwards; }
+@keyframes err-fall { from { transform: translateY(-18px); opacity: 0; } }
+.err-pic { display: inline-block; width: var(--s); height: var(--s); background: url("/assets/wiki/errands.webp") calc(var(--x) * var(--s) * -1) calc(var(--y) * var(--s) * -1) / calc(8 * var(--s)); }
+.err-note .err-pic { grid-row: 1 / 3; }
+.err-note:has(.err-means) .err-pic { grid-row: 1 / 4; }
+.doc .err-note p { margin: 0; }
+.doc .err-note .err-name, .err-name select { font: 400 16px/20px var(--pixel); color: #5a1d14; }
+.err-name select {
+  width: 100%; min-height: 28px; padding: 2px 18px 2px 0; border: 0; border-bottom: 2px solid #b59b6a; border-radius: 0; cursor: pointer; appearance: none; text-overflow: ellipsis;
+  background: url("/assets/wiki/errands-arrow.png") right center / 12px 8px no-repeat;
+}
+.err-name select:hover { border-color: #5a1d14; }
+.err-name select:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.err-name option { font: 400 16px/1.4 var(--text); color: #161616; }
+.err-name option:disabled { color: #8a8a8a; }
+.doc .err-note .err-means { margin-top: 4px; font-size: 15px; line-height: 1.4; color: #6b4f25; }
+.doc .err-note .err-task { margin-top: 4px; font-size: 16px; line-height: 1.4; font-weight: 600; }
+.doc .err-note .err-tip { grid-column: 1 / -1; margin-top: 8px; font-size: 15px; line-height: 1.45; }
+.doc .err-note .err-gift { grid-column: 1 / -1; margin-top: 8px; padding-top: 8px; font-size: 15px; line-height: 1.4; color: #6b4f25; border-top: 2px dotted #c4ad7d; }
+.doc .err-way { margin: 0; }
+.err-list :is(th, td):first-child { width: 30%; }
+.err-list :is(th, td):last-child { width: 27%; }
+.err-cell { display: inline-flex; align-items: center; gap: 10px; }
+.err-list small { display: block; margin-top: 2px; font-size: 15px; line-height: 1.45; font-weight: 400; color: var(--muted); }
+
+@media (max-width: 640px) {
+  .err-board { grid-template-columns: minmax(0, 1fr); gap: 22px; padding: 30px 22px 24px; }
+  .err-list :is(th, td):is(:first-child, :last-child) { width: auto; }
+}

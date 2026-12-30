@@ -1,0 +1,21 @@
+.trifle-icon { display: block; width: 32px; height: 32px; background: url(trifles-things.png) calc(var(--i, 0) * -32px) 0 / auto 32px; image-rendering: pixelated; }
+.trifle-it { display: flex; align-items: center; gap: 10px; }
+.trifle-it .trifle-icon { flex: none; }
+.beast-play:has(.trifle-it)::before { top: 10px; }
+
+.stand { margin: 0 0 1.8em; }
+.doc .stand .beast { margin: 0 0 12px; }
+.doc .stand :is(.stand-do, .stand-poses) { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
+.doc .stand [hidden] { display: none; }
+.stand .stand-near canvas { cursor: pointer; }
+.stand .hud-slot { appearance: none; padding: 0; border-radius: 0; cursor: pointer; pointer-events: auto; }
+.stand .hud-slot:hover { background: rgba(255, 255, 255, .18); }
+.stand .hud-slot:focus-visible { z-index: 2; outline: 3px solid #fff; outline-offset: 2px; }
+
+.trifle-heads td:first-child { white-space: nowrap; font-weight: 400; }
+.trifle-thing td:first-child { width: 190px; }
+
+@media (max-width: 559px) {
+  .trifle-heads td:first-child { white-space: normal; }
+  .trifle-thing td:first-child { width: auto; }
+}

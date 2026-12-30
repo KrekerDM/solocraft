@@ -1,0 +1,58 @@
+.rock { display: block; flex: none; width: 32px; height: 32px; background: url(rock/rock.webp) calc(var(--x) * -32px) calc(var(--y) * -32px) / 512px auto; image-rendering: pixelated; }
+.doc .dig, .doc .bands { margin: 0 0 2.2em; }
+.bands { --rows: 368; --sea: 127; --at: 0; container-type: inline-size; }
+.doc .dig [hidden], .doc .bands [hidden] { display: none; }
+.dig-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 18px; margin: 0 0 12px; }
+.dig-set, .dig-go { display: flex; flex-wrap: wrap; gap: 3px; }
+
+.dig-box { display: flex; gap: 4px; height: 320px; margin: 4px; background: #000; box-shadow: 0 0 0 4px #17181b, 0 0 0 6px #000; }
+.dig-box > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: left; }
+.dig-cut { position: relative; flex: none; width: 256px; overflow: hidden; cursor: ns-resize; touch-action: none; }
+.dig-cut canvas { display: block; width: 256px; height: 320px; image-rendering: pixelated; transform: translateX(var(--shift, 0)); }
+.dig-near { position: relative; flex: 1; min-width: 0; overflow: hidden; }
+.dig-near canvas { display: block; width: 100%; height: 100%; }
+.dig-line { position: absolute; left: 0; right: 0; top: var(--at, 0); height: 2px; background: #ff2b3d; outline: 0; box-shadow: 0 1px 0 #000; }
+.dig-line::before { content: ""; position: absolute; inset: -14px 0; }
+.dig-line span { position: absolute; right: 0; top: 50%; translate: 0 -50%; padding: 4px 7px 3px; background: #c40f20; color: #fff; font: 400 16px/1 var(--pixel); box-shadow: 0 0 0 1px #000; }
+.dig-line:focus-visible span { outline: 3px solid var(--link); outline-offset: 2px; }
+
+.doc .dig-say { min-height: 1.6em; margin: 14px 0 12px; }
+.dig-bag { display: grid; grid-template-columns: repeat(var(--n, 9), minmax(0, 1fr)); gap: 2px; margin: 0 0 10px; }
+.dig-ore { display: grid; justify-items: center; gap: 6px; min-width: 0; padding: 4px 0 6px; border: 0; background: none; color: inherit; font: 400 16px/1 var(--pixel); cursor: pointer; }
+.doc .dig-ore .slot { width: 40px; height: 40px; }
+.dig-ore:hover .slot { background: #b4b4b4; }
+.dig-ore[aria-pressed="true"] .slot { background: #6d79ad; box-shadow: inset 0 0 0 2px #fff; }
+.dig-ore:focus-visible { outline: 3px solid var(--link); outline-offset: -1px; }
+.dig-ore.none .rock { opacity: .32; }
+.dig-ore.none .dig-mean { color: var(--muted); }
+.doc .dig-note { margin: 0 0 14px; font-size: 15px; line-height: 1.5; color: var(--muted); }
+.doc .dig figcaption, .doc .bands figcaption { margin-top: 12px; }
+
+.ore { display: inline-flex; align-items: center; gap: 10px; }
+.ores .rock { width: 32px; }
+
+.bands-in { position: relative; display: grid; grid-template-columns: 44px repeat(9, minmax(0, 1fr)); gap: 0 4px; padding: 40px 0 0; }
+.bands-axis { position: relative; height: calc(var(--rows) * 1px); font: 400 14px/1 var(--pixel); color: var(--muted); }
+.bands-axis i { position: absolute; left: 0; bottom: calc(var(--at) * 1px - 6px); font-style: normal; }
+.bands-in::before { content: ""; position: absolute; left: 44px; right: 0; top: calc(40px + (var(--rows) - var(--sea)) * 1px); border-top: 2px dashed var(--muted); opacity: .55; }
+.band { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; justify-items: center; min-width: 0; text-align: center; }
+.band .rock { position: absolute; top: -40px; }
+.band-box { position: relative; width: 100%; height: calc(var(--rows) * 1px); background: rgba(255, 255, 255, .045); }
+.band svg { display: block; width: 100%; height: 100%; }
+.band[data-ore="coal"] path { stroke: #868b95; stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+.band b { margin: 9px 0 0; font: 400 18px/1 var(--pixel); }
+.band span { margin: 5px 0 0; font-size: 13px; line-height: 1.2; color: var(--muted); hyphens: auto; }
+.bands-line { position: absolute; left: 0; right: 0; top: calc(40px + (var(--rows) - var(--at)) * 1px - 1px); height: 2px; background: #fff; pointer-events: none; }
+.bands-line span { position: absolute; left: 0; top: 50%; translate: 0 -50%; padding: 3px 6px 2px; background: #fff; color: #17181b; font: 400 14px/1 var(--pixel); }
+
+@container (max-width: 640px) { .band span { display: none; } }
+@media (max-width: 767px) {
+  .dig-cut { width: 96px; }
+  .doc .dig-ore .slot { width: 32px; height: 32px; box-shadow: 0 0 0 1px #17181b; }
+  .dig-ore { font-size: 14px; }
+  .bands-in { grid-template-columns: 34px repeat(9, minmax(0, 1fr)); gap: 0 2px; }
+  .bands-in::before { left: 34px; }
+  .band .rock { scale: .78; }
+  .band b { font-size: 14px; }
+  .bands-axis { font-size: 12px; }
+}
